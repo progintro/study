@@ -4,8 +4,8 @@ kind: slides
 title: "Το σφάλμα της δυαδικής αναζήτησης"
 source:
   title: "Διάλεξη 17: Δυαδική Αναζήτηση και Ταξινόμηση, διαφάνεια 16"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec17.pdf
-  years: [2025]
+  url: https://progintro.github.io/assets/pdf/lec17.pdf
+  years: [2025, 2026]
 chapters: [17]
 topics: [searching, integer-representation, undefined-behavior]
 difficulty: 2

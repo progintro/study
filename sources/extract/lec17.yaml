@@ -1,8 +1,10 @@
 lecture: 17
+year: 2026-27                     # updated from the 2025-26 deck (37 pages) on 2026-11-30; same page numbers
+slides: https://progintro.github.io/assets/pdf/lec17.pdf
 pages: 37
 outline:
   - {pages: "1", section: "(τίτλος)"}
-  - {pages: "2", section: "(ανακοινώσεις: γράφημα κατάταξης CTF, χωρίς άλλο περιεχόμενο)"}
+  - {pages: "2", section: "(ανακοινώσεις: κενή· το 2025-26 γράφημα κατάταξης CTF, χωρίς άλλο περιεχόμενο)"}
   - {pages: "3-4", section: "(προηγούμενη φορά / σήμερα)"}
   - {pages: "5-8", section: "Αναζήτηση και η ιδέα της διχοτόμησης"}
   - {pages: "9-11", section: "Γραμμική αναζήτηση"}
@@ -41,6 +43,7 @@ pointers:
   - {page: 36, text: "Quicksort analysis: https://www.khanacademy.org/computing/computer-science/algorithms/quick-sort/a/analysis-of-quicksort"}
 takeaways_slide: null         # p. 36 is a reading list, not a takeaways slide
 issues:
+  - "2026-27 deck vs 2025-26 (both 37 pages, same page numbers, no content changes). p. 2: the announcements slide is now empty (the CTF scoreboard screenshot and ':)' are gone); pp. 3-4 add painting captions. The p. 2 issue below describes the 2025-26 deck."
   - "p. 2: announcements slide is only a CTF scoreboard screenshot with ':)'; nothing carried into the chapter."
   - "p. 8: Guess Who slide is a prompt without a concrete question; folded into the theory (no question file)."
   - "p. 16-17: the slides do not say what the bug is; p. 17 only underlines the fixed line mid = low + (high - low) / 2. The chapter explains it as int overflow of low + high (the standard reading, consistent with the linked Wikipedia/midpoint pages). The -397483648 value is what gcc on x86-64 printed in a test; the overflow is undefined behavior."

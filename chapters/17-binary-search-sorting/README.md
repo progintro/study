@@ -3,9 +3,9 @@ layout: chapter
 chapter: 17
 lecture: 17
 title: "Δυαδική Αναζήτηση και Ταξινόμηση"
-date: 2025-11-28
+date: 2026-11-30
 part: D
-slides: https://github.com/progintro/progintro.github.io/releases/download/2025/lec17.pdf
+slides: https://progintro.github.io/assets/pdf/lec17.pdf
 prev: 16-problem-solving-2
 next: 18-sorting-input-2
 topics: [searching, sorting, complexity, recursion, pointers]
@@ -699,10 +699,11 @@ flowchart TD
 
 ## Διάβασμα
 
-- **Διαφάνειες:** [Διάλεξη 17](https://github.com/progintro/progintro.github.io/releases/download/2025/lec17.pdf),
+- **Διαφάνειες:** [Διάλεξη 17](https://progintro.github.io/assets/pdf/lec17.pdf) (2026-27),
   σελ. 1–37: γρίφοι αναζήτησης 5–8· γραμμική αναζήτηση 9–11· ταξινομημένη ακολουθία
   12· δυαδική αναζήτηση 13–19· swap 20–22· selection sort 23–24· insertion sort
-  25–26· bubblesort 27–28· merge sort 29–32· quicksort 33–35.
+  25–26· bubblesort 27–28· merge sort 29–32· quicksort 33–35. Οι διαφάνειες του 2025-26 έχουν
+  την ίδια αρίθμηση: [Διάλεξη 17 (2025)](https://github.com/progintro/progintro.github.io/releases/download/2025/lec17.pdf).
 - **Σημειώσεις:** η διάλεξη καλύπτει τις σελ. 160–177 των σημειώσεων του κ.
   Σταματόπουλου: [Κεφάλαιο 11: Ταξινόμηση και αναζήτηση](https://progintro.github.io/notes/chapters/11-sorting-searching/),
   ενότητες «Ταξινόμηση πινάκων» (K04, σελ. 160–166), «Μέθοδοι ταξινόμησης» (167–171),
