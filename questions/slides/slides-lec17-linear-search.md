@@ -4,8 +4,8 @@ kind: slides
 title: "Αναζήτηση σε πίνακα 100 ακεραίων"
 source:
   title: "Διάλεξη 17: Δυαδική Αναζήτηση και Ταξινόμηση, διαφάνεια 9"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec17.pdf
-  years: [2025]
+  url: https://progintro.github.io/assets/pdf/lec17.pdf
+  years: [2025, 2026]
 chapters: [17]
 topics: [searching, arrays, functions]
 difficulty: 1

@@ -4,8 +4,8 @@ kind: slides
 title: "Κρυμμένος αριθμός έως 10^9"
 source:
   title: "Διάλεξη 17: Δυαδική Αναζήτηση και Ταξινόμηση, διαφάνεια 6"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec17.pdf
-  years: [2025]
+  url: https://progintro.github.io/assets/pdf/lec17.pdf
+  years: [2025, 2026]
 chapters: [17]
 topics: [searching, complexity]
 difficulty: 1
