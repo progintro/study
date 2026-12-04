@@ -3,9 +3,9 @@ id: slides-lec19-padding-interleaved
 kind: slides
 title: "Padding: η σειρά των πεδίων μετράει"
 source:
-  title: "Διάλεξη 19, διαφάνειες 25–27"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec19.pdf
-  years: [2025]
+  title: "Διάλεξη 18, διαφάνειες 43–45"
+  url: https://progintro.github.io/assets/pdf/lec18.pdf
+  years: [2025, 2026]
 chapters: [19]
 topics: [structs, memory-model]
 difficulty: 2

@@ -784,7 +784,10 @@ Number: 42
   σελ. 1–63: διευκρινίσεις 2· αλγόριθμοι ταξινόμησης 5–21· πηγές εισόδου 22–28·
   `scanf`, `gets`, `%ms` 29–37· αρχεία, `FILE`, `fopen`, `fclose` 38–46· `fread`,
   `fwrite` 47–54· file descriptors 55–56· `fscanf`, `fprintf` και άλλες συναρτήσεις
-  57–61· διάβασμα για την επόμενη φορά 62.
+  57–61· διάβασμα για την επόμενη φορά 62. Το 2026-27 η ταξινόμηση είναι στις σελ. 6–22 της
+  [Διάλεξης 18 (2026-27)](https://progintro.github.io/assets/pdf/lec18.pdf), μαζί με τις δομές
+  ([Κεφάλαιο 19](../19-structs/)), ενώ τα δεδομένα εισόδου και τα αρχεία (σελ. 22–61)
+  δεν ήταν σε αυτή τη διάλεξη.
 - **Σημειώσεις:** η διάλεξη αναφέρει ότι κάλυψε τις σελ. 136–151 και 160–177:
   - [Κεφάλαιο 9: Είσοδος και έξοδος](https://progintro.github.io/notes/chapters/09-io/),
     ενότητες «Είσοδος και έξοδος» (K04, σελ. 136–149) και «Αντιγραφή αρχείων»
@@ -880,7 +883,7 @@ Number: 42
 
 ### Ζέσταμα: από τις διαφάνειες (Α18.1–Α18.6)
 
-- <a id="a18-1"></a>**[Α18.1](../../questions/slides/slides-lec18-2d-sizeof.md)** Μέγεθος δισδιάστατου πίνακα και μιας γραμμής του: Διάλεξη 18, διαφάνεια 2 · ★☆☆ · short-answer · `slides-lec18-2d-sizeof`
+- <a id="a18-1"></a>**[Α18.1](../../questions/slides/slides-lec18-2d-sizeof.md)** Μέγεθος δισδιάστατου πίνακα και μιας γραμμής του: Διάλεξη 18, διαφάνεια 3 · ★☆☆ · short-answer · `slides-lec18-2d-sizeof`
 - <a id="a18-2"></a>**[Α18.2](../../questions/slides/slides-lec18-fopen-fail.md)** Γιατί μπορεί να αποτύχει η fopen;: Διάλεξη 18, διαφάνειες 43–44 · ★☆☆ · short-answer · `slides-lec18-fopen-fail`
 - <a id="a18-3"></a>**[Α18.3](../../questions/slides/slides-lec18-hypotenuse.md)** Υποτείνουσα με scanf: Διάλεξη 18, διαφάνειες 29–30 · ★☆☆ · trace · `slides-lec18-hypotenuse`
 - <a id="a18-4"></a>**[Α18.4](../../questions/slides/slides-lec18-stderr-redirect.md)** Ανακατεύθυνση της stderr: Διάλεξη 18, διαφάνεια 56 · ★☆☆ · tooling · `slides-lec18-stderr-redirect`

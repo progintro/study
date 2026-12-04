@@ -3,9 +3,9 @@ id: slides-lec19-struct-compare
 kind: slides
 title: "Σύγκριση με δομές"
 source:
-  title: "Διάλεξη 19, διαφάνεια 32"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec19.pdf
-  years: [2025]
+  title: "Διάλεξη 18, διαφάνεια 50"
+  url: https://progintro.github.io/assets/pdf/lec18.pdf
+  years: [2025, 2026]
 chapters: [19]
 topics: [structs, operators]
 difficulty: 1

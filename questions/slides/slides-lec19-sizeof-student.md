@@ -3,9 +3,9 @@ id: slides-lec19-sizeof-student
 kind: slides
 title: "Το μέγεθος του struct student"
 source:
-  title: "Διάλεξη 19, διαφάνειες 20–21, 28"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec19.pdf
-  years: [2025]
+  title: "Διάλεξη 18, διαφάνειες 38–39, 46"
+  url: https://progintro.github.io/assets/pdf/lec18.pdf
+  years: [2025, 2026]
 chapters: [19]
 topics: [structs, memory-model, types]
 difficulty: 2

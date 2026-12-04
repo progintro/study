@@ -775,7 +775,7 @@
 
 ### Ζέσταμα: από τις διαφάνειες (Α18.1–Α18.6)
 
-- **[Α18.1](../questions/slides/slides-lec18-2d-sizeof.md)** Μέγεθος δισδιάστατου πίνακα και μιας γραμμής του: Διάλεξη 18, διαφάνεια 2 · ★☆☆ · short-answer · `slides-lec18-2d-sizeof`
+- **[Α18.1](../questions/slides/slides-lec18-2d-sizeof.md)** Μέγεθος δισδιάστατου πίνακα και μιας γραμμής του: Διάλεξη 18, διαφάνεια 3 · ★☆☆ · short-answer · `slides-lec18-2d-sizeof`
 - **[Α18.2](../questions/slides/slides-lec18-fopen-fail.md)** Γιατί μπορεί να αποτύχει η fopen;: Διάλεξη 18, διαφάνειες 43–44 · ★☆☆ · short-answer · `slides-lec18-fopen-fail`
 - **[Α18.3](../questions/slides/slides-lec18-hypotenuse.md)** Υποτείνουσα με scanf: Διάλεξη 18, διαφάνειες 29–30 · ★☆☆ · trace · `slides-lec18-hypotenuse`
 - **[Α18.4](../questions/slides/slides-lec18-stderr-redirect.md)** Ανακατεύθυνση της stderr: Διάλεξη 18, διαφάνεια 56 · ★☆☆ · tooling · `slides-lec18-stderr-redirect`
@@ -824,14 +824,14 @@
 
 ### Ζέσταμα: από τις διαφάνειες (Α19.1–Α19.8)
 
-- **[Α19.1](../questions/slides/slides-lec19-field-assignment.md)** Ανάθεση και χρήση πεδίων δομής: Διάλεξη 19, διαφάνειες 12–13 · ★☆☆ · trace · `slides-lec19-field-assignment`
-- **[Α19.2](../questions/slides/slides-lec19-many-students.md)** Πώς αναπαριστούμε 100 φοιτητές;: Διάλεξη 19, διαφάνειες 6–7 · ★☆☆ · short-answer · `slides-lec19-many-students`
-- **[Α19.3](../questions/slides/slides-lec19-struct-assign.md)** Ανάθεση με δομές: Διάλεξη 19, διαφάνειες 29–30 · ★☆☆ · trace · `slides-lec19-struct-assign`
-- **[Α19.4](../questions/slides/slides-lec19-struct-compare.md)** Σύγκριση με δομές: Διάλεξη 19, διαφάνεια 32 · ★☆☆ · short-answer · `slides-lec19-struct-compare`
-- **[Α19.5](../questions/slides/slides-lec19-date-pointers.md)** Δείκτες σε δομές: διαφορά ημερομηνιών: Διάλεξη 19, διαφάνειες 42–43 · ★★☆ · trace · `slides-lec19-date-pointers`
-- **[Α19.6](../questions/slides/slides-lec19-padding-interleaved.md)** Padding: η σειρά των πεδίων μετράει: Διάλεξη 19, διαφάνειες 25–27 · ★★☆ · trace · `slides-lec19-padding-interleaved`
-- **[Α19.7](../questions/slides/slides-lec19-padding-pixel.md)** Padding: το μέγεθος ενός pixel: Διάλεξη 19, διαφάνειες 22–24 · ★★☆ · trace · `slides-lec19-padding-pixel`
-- **[Α19.8](../questions/slides/slides-lec19-sizeof-student.md)** Το μέγεθος του struct student: Διάλεξη 19, διαφάνειες 20–21, 28 · ★★☆ · trace · `slides-lec19-sizeof-student`
+- **[Α19.1](../questions/slides/slides-lec19-field-assignment.md)** Ανάθεση και χρήση πεδίων δομής: Διάλεξη 18, διαφάνειες 30–31 · ★☆☆ · trace · `slides-lec19-field-assignment`
+- **[Α19.2](../questions/slides/slides-lec19-many-students.md)** Πώς αναπαριστούμε 100 φοιτητές;: Διάλεξη 18, διαφάνειες 24–25 · ★☆☆ · short-answer · `slides-lec19-many-students`
+- **[Α19.3](../questions/slides/slides-lec19-struct-assign.md)** Ανάθεση με δομές: Διάλεξη 18, διαφάνειες 47–48 · ★☆☆ · trace · `slides-lec19-struct-assign`
+- **[Α19.4](../questions/slides/slides-lec19-struct-compare.md)** Σύγκριση με δομές: Διάλεξη 18, διαφάνεια 50 · ★☆☆ · short-answer · `slides-lec19-struct-compare`
+- **[Α19.5](../questions/slides/slides-lec19-date-pointers.md)** Δείκτες σε δομές: διαφορά ημερομηνιών: Διάλεξη 18, διαφάνειες 60–61 · ★★☆ · trace · `slides-lec19-date-pointers`
+- **[Α19.6](../questions/slides/slides-lec19-padding-interleaved.md)** Padding: η σειρά των πεδίων μετράει: Διάλεξη 18, διαφάνειες 43–45 · ★★☆ · trace · `slides-lec19-padding-interleaved`
+- **[Α19.7](../questions/slides/slides-lec19-padding-pixel.md)** Padding: το μέγεθος ενός pixel: Διάλεξη 18, διαφάνειες 40–42 · ★★☆ · trace · `slides-lec19-padding-pixel`
+- **[Α19.8](../questions/slides/slides-lec19-sizeof-student.md)** Το μέγεθος του struct student: Διάλεξη 18, διαφάνειες 38–39, 46 · ★★☆ · trace · `slides-lec19-sizeof-student`
 
 ### Εργαστήριο (Α19.9–Α19.10)
 

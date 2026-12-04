@@ -3,9 +3,9 @@ layout: chapter
 chapter: 19
 lecture: 19
 title: "Δομές"
-date: 2025-12-05
+date: 2026-12-04
 part: D
-slides: https://github.com/progintro/progintro.github.io/releases/download/2025/lec19.pdf
+slides: https://progintro.github.io/assets/pdf/lec18.pdf
 prev: 18-sorting-input-2
 next: 20-advanced-structs
 topics: [structs, memory-model, pointers, dynamic-memory]
@@ -519,10 +519,12 @@ flowchart LR
 
 ## Διάβασμα
 
-- **Διαφάνειες:** [Διάλεξη 19](https://github.com/progintro/progintro.github.io/releases/download/2025/lec19.pdf),
-  σελ. 1–47: δήλωση και προσπέλαση 6–13· αρχικοποίηση 14–16· μνήμη, `sizeof` και
-  padding 17–28· ανάθεση και σύγκριση 29–32· `typedef` 33–37· ένθετες δομές 38–41·
-  δείκτες σε δομές και `->` 42–45.
+- **Διαφάνειες:** [Διάλεξη 18](https://progintro.github.io/assets/pdf/lec18.pdf) (2026-27),
+  σελ. 23–63: δήλωση και προσπέλαση 24–31· αρχικοποίηση 32–34· μνήμη, `sizeof` και
+  padding 35–46· ανάθεση και σύγκριση 47–50· `typedef` 51–55· ένθετες δομές 56–59·
+  δείκτες σε δομές και `->` 60–63. Το 2026-27 οι δομές μπήκαν στην ίδια διάλεξη με
+  την ταξινόμηση· το 2025-26 ήταν η [Διάλεξη 19 (2025)](https://github.com/progintro/progintro.github.io/releases/download/2025/lec19.pdf), όπου οι ίδιες
+  διαφάνειες είναι οι σελ. 5–45 (κατά 18 μικρότερες).
 - **Σημειώσεις:** η διάλεξη καλύπτει τις σελ. 109–119 και 126 των σημειώσεων:
   [Κεφάλαιο 7: Απαριθμήσεις, δομές και ενώσεις](https://progintro.github.io/notes/chapters/07-structs/),
   ενότητες «Δομές» (K04, σελ. 109–116), «Εύρεση τριγώνων μεγίστου και ελαχίστου
@@ -619,14 +621,14 @@ flowchart LR
 
 ### Ζέσταμα: από τις διαφάνειες (Α19.1–Α19.8)
 
-- <a id="a19-1"></a>**[Α19.1](../../questions/slides/slides-lec19-field-assignment.md)** Ανάθεση και χρήση πεδίων δομής: Διάλεξη 19, διαφάνειες 12–13 · ★☆☆ · trace · `slides-lec19-field-assignment`
-- <a id="a19-2"></a>**[Α19.2](../../questions/slides/slides-lec19-many-students.md)** Πώς αναπαριστούμε 100 φοιτητές;: Διάλεξη 19, διαφάνειες 6–7 · ★☆☆ · short-answer · `slides-lec19-many-students`
-- <a id="a19-3"></a>**[Α19.3](../../questions/slides/slides-lec19-struct-assign.md)** Ανάθεση με δομές: Διάλεξη 19, διαφάνειες 29–30 · ★☆☆ · trace · `slides-lec19-struct-assign`
-- <a id="a19-4"></a>**[Α19.4](../../questions/slides/slides-lec19-struct-compare.md)** Σύγκριση με δομές: Διάλεξη 19, διαφάνεια 32 · ★☆☆ · short-answer · `slides-lec19-struct-compare`
-- <a id="a19-5"></a>**[Α19.5](../../questions/slides/slides-lec19-date-pointers.md)** Δείκτες σε δομές: διαφορά ημερομηνιών: Διάλεξη 19, διαφάνειες 42–43 · ★★☆ · trace · `slides-lec19-date-pointers`
-- <a id="a19-6"></a>**[Α19.6](../../questions/slides/slides-lec19-padding-interleaved.md)** Padding: η σειρά των πεδίων μετράει: Διάλεξη 19, διαφάνειες 25–27 · ★★☆ · trace · `slides-lec19-padding-interleaved`
-- <a id="a19-7"></a>**[Α19.7](../../questions/slides/slides-lec19-padding-pixel.md)** Padding: το μέγεθος ενός pixel: Διάλεξη 19, διαφάνειες 22–24 · ★★☆ · trace · `slides-lec19-padding-pixel`
-- <a id="a19-8"></a>**[Α19.8](../../questions/slides/slides-lec19-sizeof-student.md)** Το μέγεθος του struct student: Διάλεξη 19, διαφάνειες 20–21, 28 · ★★☆ · trace · `slides-lec19-sizeof-student`
+- <a id="a19-1"></a>**[Α19.1](../../questions/slides/slides-lec19-field-assignment.md)** Ανάθεση και χρήση πεδίων δομής: Διάλεξη 18, διαφάνειες 30–31 · ★☆☆ · trace · `slides-lec19-field-assignment`
+- <a id="a19-2"></a>**[Α19.2](../../questions/slides/slides-lec19-many-students.md)** Πώς αναπαριστούμε 100 φοιτητές;: Διάλεξη 18, διαφάνειες 24–25 · ★☆☆ · short-answer · `slides-lec19-many-students`
+- <a id="a19-3"></a>**[Α19.3](../../questions/slides/slides-lec19-struct-assign.md)** Ανάθεση με δομές: Διάλεξη 18, διαφάνειες 47–48 · ★☆☆ · trace · `slides-lec19-struct-assign`
+- <a id="a19-4"></a>**[Α19.4](../../questions/slides/slides-lec19-struct-compare.md)** Σύγκριση με δομές: Διάλεξη 18, διαφάνεια 50 · ★☆☆ · short-answer · `slides-lec19-struct-compare`
+- <a id="a19-5"></a>**[Α19.5](../../questions/slides/slides-lec19-date-pointers.md)** Δείκτες σε δομές: διαφορά ημερομηνιών: Διάλεξη 18, διαφάνειες 60–61 · ★★☆ · trace · `slides-lec19-date-pointers`
+- <a id="a19-6"></a>**[Α19.6](../../questions/slides/slides-lec19-padding-interleaved.md)** Padding: η σειρά των πεδίων μετράει: Διάλεξη 18, διαφάνειες 43–45 · ★★☆ · trace · `slides-lec19-padding-interleaved`
+- <a id="a19-7"></a>**[Α19.7](../../questions/slides/slides-lec19-padding-pixel.md)** Padding: το μέγεθος ενός pixel: Διάλεξη 18, διαφάνειες 40–42 · ★★☆ · trace · `slides-lec19-padding-pixel`
+- <a id="a19-8"></a>**[Α19.8](../../questions/slides/slides-lec19-sizeof-student.md)** Το μέγεθος του struct student: Διάλεξη 18, διαφάνειες 38–39, 46 · ★★☆ · trace · `slides-lec19-sizeof-student`
 
 ### Εργαστήριο (Α19.9–Α19.10)
 
