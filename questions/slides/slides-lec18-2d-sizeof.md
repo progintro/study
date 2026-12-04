@@ -3,9 +3,9 @@ id: slides-lec18-2d-sizeof
 kind: slides
 title: "Μέγεθος δισδιάστατου πίνακα και μιας γραμμής του"
 source:
-  title: "Διάλεξη 18, διαφάνεια 2"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec18.pdf
-  years: [2025]
+  title: "Διάλεξη 18, διαφάνεια 3"
+  url: https://progintro.github.io/assets/pdf/lec18.pdf
+  years: [2025, 2026]
 chapters: [18, 12]
 topics: [multidim-arrays, arrays]
 difficulty: 1

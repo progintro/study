@@ -1,4 +1,6 @@
 lecture: 19
+year: 2026-27                     # moved into the 2026-27 lecture 18 deck (65 pages) on 2026-12-04; pages below are 2025-26
+slides: https://progintro.github.io/assets/pdf/lec18.pdf
 pages: 47
 outline:
   - {pages: "1", section: "(τίτλος)"}
@@ -30,6 +32,7 @@ pointers:
   - {page: 46, text: "Arrow operator: https://www.geeksforgeeks.org/arrow-operator-in-c-c-with-examples/"}
 takeaways_slide: null         # p. 28 «Συνοψίζοντας» only summarises sizeof; p. 46 is a reading list
 issues:
+  - "2026-27: the structs material is pp. 23-63 of the lecture 18 deck (Ταξινόμηση και Δομές, assets/pdf/lec18.pdf on the course site), after the sorting pages. 2025-26 lecture 19 pp. 5-45 = 2026-27 lecture 18 pp. 23-63 (+18), with no content changes (pp. 25-27 and 62 only re-flow text). The 2025-26 pp. 1-4 (title, announcements, recap) and p. 46 (reading list) have no 2026-27 counterpart; the lecture 18 reading list (p. 64) adds notes pages 109-119 and 126. The slide questions use the 2026-27 pages; the outline and issues here use 2025-26 pages."
   - "p. 2: announcements (tutorial session in Linux Lab Tue 9 Dec 9-11pm, no office hours that day) are course logistics; not put in the chapter."
   - "p. 4: 'Σήμερα' lists «Επίλυση Προβλημάτων», but no problem-solving slides follow in this PDF (deck ends at p. 47 after pointers to structs)."
   - "p. 17-21: the memory diagram places grade at byte 31260 right after year (no padding), total 268. This matches gcc -m32 (p. 21 output 268); on x86-64/arm64 sizeof(struct student) is 272 with grade at offset 264. The chapter states both."

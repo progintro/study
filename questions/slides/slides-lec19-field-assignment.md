@@ -3,9 +3,9 @@ id: slides-lec19-field-assignment
 kind: slides
 title: "Ανάθεση και χρήση πεδίων δομής"
 source:
-  title: "Διάλεξη 19, διαφάνειες 12–13"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec19.pdf
-  years: [2025]
+  title: "Διάλεξη 18, διαφάνειες 30–31"
+  url: https://progintro.github.io/assets/pdf/lec18.pdf
+  years: [2025, 2026]
 chapters: [19]
 topics: [structs, strings]
 difficulty: 1
