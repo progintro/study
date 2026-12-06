@@ -12,16 +12,16 @@
 
 ## [Κεφάλαιο 6: Εντολές και Ροή Ελέγχου](../chapters/06-control-flow/) (10)
 
-- **[Α6.26](interview/interview-06-control-digit-count.md)** Πλήθος ψηφίων · ★☆☆ · `interview-06-control-digit-count`
-- **[Α6.27](interview/interview-06-control-digit-sum.md)** Άθροισμα ψηφίων · ★☆☆ · `interview-06-control-digit-sum`
-- **[Α6.28](interview/interview-06-control-gcd-lcm.md)** ΜΚΔ και ΕΚΠ · ★☆☆ · `interview-06-control-gcd-lcm`
-- **[Α6.29](interview/interview-06-control-is-prime.md)** Πρώτος αριθμός · ★☆☆ · `interview-06-control-is-prime`
-- **[Α6.30](interview/interview-06-control-palindrome-number.md)** Παλίνδρομος αριθμός · ★☆☆ · `interview-06-control-palindrome-number`
-- **[Α6.31](interview/interview-06-control-times-table.md)** Προπαίδεια σε στήλες · ★☆☆ · `interview-06-control-times-table`
-- **[Α6.32](interview/interview-06-functions-fib-iterative.md)** Αριθμοί Fibonacci · ★☆☆ · `interview-06-functions-fib-iterative`
-- **[Α6.33](interview/interview-06-operators-bit-set.md)** Πλήθος bits που είναι 1 · ★☆☆ · `interview-06-operators-bit-set`
-- **[Α6.34](interview/interview-06-operators-even-parity.md)** Άρτια ισοτιμία bits · ★☆☆ · `interview-06-operators-even-parity`
-- **[Α6.35](interview/interview-06-operators-msb-pos.md)** Θέση του υψηλότερου bit · ★☆☆ · `interview-06-operators-msb-pos`
+- **[Α6.27](interview/interview-06-control-digit-count.md)** Πλήθος ψηφίων · ★☆☆ · `interview-06-control-digit-count`
+- **[Α6.28](interview/interview-06-control-digit-sum.md)** Άθροισμα ψηφίων · ★☆☆ · `interview-06-control-digit-sum`
+- **[Α6.29](interview/interview-06-control-gcd-lcm.md)** ΜΚΔ και ΕΚΠ · ★☆☆ · `interview-06-control-gcd-lcm`
+- **[Α6.30](interview/interview-06-control-is-prime.md)** Πρώτος αριθμός · ★☆☆ · `interview-06-control-is-prime`
+- **[Α6.31](interview/interview-06-control-palindrome-number.md)** Παλίνδρομος αριθμός · ★☆☆ · `interview-06-control-palindrome-number`
+- **[Α6.32](interview/interview-06-control-times-table.md)** Προπαίδεια σε στήλες · ★☆☆ · `interview-06-control-times-table`
+- **[Α6.33](interview/interview-06-functions-fib-iterative.md)** Αριθμοί Fibonacci · ★☆☆ · `interview-06-functions-fib-iterative`
+- **[Α6.34](interview/interview-06-operators-bit-set.md)** Πλήθος bits που είναι 1 · ★☆☆ · `interview-06-operators-bit-set`
+- **[Α6.35](interview/interview-06-operators-even-parity.md)** Άρτια ισοτιμία bits · ★☆☆ · `interview-06-operators-even-parity`
+- **[Α6.36](interview/interview-06-operators-msb-pos.md)** Θέση του υψηλότερου bit · ★☆☆ · `interview-06-operators-msb-pos`
 
 ## [Κεφάλαιο 7: Επίλυση Προβλημάτων](../chapters/07-problem-solving/) (1)
 
@@ -62,9 +62,9 @@
 
 ## [Κεφάλαιο 16: Επίλυση Προβλημάτων #2](../chapters/16-problem-solving-2/) (3)
 
-- **[Α16.27](interview/interview-16-algorithms-find-duplicate.md)** Το διπλό στοιχείο · ★☆☆ · `interview-16-algorithms-find-duplicate`
-- **[Α16.28](interview/interview-16-algorithms-find-unique.md)** Το στοιχείο χωρίς ζευγάρι · ★☆☆ · `interview-16-algorithms-find-unique`
-- **[Α16.29](interview/interview-16-pointers-get-two-chars.md)** Η get_two_chars · ★☆☆ · `interview-16-pointers-get-two-chars`
+- **[Α16.28](interview/interview-16-algorithms-find-duplicate.md)** Το διπλό στοιχείο · ★☆☆ · `interview-16-algorithms-find-duplicate`
+- **[Α16.29](interview/interview-16-algorithms-find-unique.md)** Το στοιχείο χωρίς ζευγάρι · ★☆☆ · `interview-16-algorithms-find-unique`
+- **[Α16.30](interview/interview-16-pointers-get-two-chars.md)** Η get_two_chars · ★☆☆ · `interview-16-pointers-get-two-chars`
 
 ## [Κεφάλαιο 17: Δυαδική Αναζήτηση και Ταξινόμηση](../chapters/17-binary-search-sorting/) (1)
 

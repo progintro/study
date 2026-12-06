@@ -15,8 +15,11 @@ exam-2024-sep-q2: {level: 1, prev: exam-2024-sep-q1, next: exam-2024-sep-q3}
 exam-2024-sep-q3: {level: 1, prev: exam-2024-sep-q2}
 exam-2026-sep-q3: {level: 2, next: exam-2026-jun-q3}
 exam-2026-jun-q3: {level: 2, prev: exam-2026-sep-q3, next: exam-2026-jan-q3}
-exam-2026-jan-q3: {level: 2, prev: exam-2026-jun-q3, next: exam-2025-sep-q3}
-exam-2025-sep-q3: {level: 2, prev: exam-2026-jan-q3, next: exam-2025-jan-q3}
+exam-2026-jan-q3: {level: 2, prev: exam-2026-jun-q3, next: exam-2025-dec-q1}
+exam-2025-dec-q1: {level: 2, prev: exam-2026-jan-q3, next: exam-2025-dec-q2}
+exam-2025-dec-q2: {level: 2, prev: exam-2025-dec-q1, next: exam-2025-dec-q3}
+exam-2025-dec-q3: {level: 2, prev: exam-2025-dec-q2, next: exam-2025-sep-q3}
+exam-2025-sep-q3: {level: 2, prev: exam-2025-dec-q3, next: exam-2025-jan-q3}
 exam-2025-jan-q3: {level: 2, prev: exam-2025-sep-q3, next: exam-2024-dec-q1}
 exam-2024-dec-q1: {level: 2, prev: exam-2025-jan-q3, next: exam-2024-dec-q2}
 exam-2024-dec-q2: {level: 2, prev: exam-2024-dec-q1, next: exam-2024-sep-q4}
@@ -93,8 +96,9 @@ exam-2023-fall-ex14-q3: {level: 3, prev: exam-2023-fall-ex13-q3, next: exam-2023
 exam-2023-fall-ex15-q3: {level: 3, prev: exam-2023-fall-ex14-q3}
 exam-2026-sep-q5: {level: 4, next: exam-2026-jun-q4}
 exam-2026-jun-q4: {level: 4, prev: exam-2026-sep-q5, next: exam-2026-jan-q5}
-exam-2026-jan-q5: {level: 4, prev: exam-2026-jun-q4, next: exam-2025-sep-q5}
-exam-2025-sep-q5: {level: 4, prev: exam-2026-jan-q5, next: exam-2025-jan-q6}
+exam-2026-jan-q5: {level: 4, prev: exam-2026-jun-q4, next: exam-2025-dec-q4}
+exam-2025-dec-q4: {level: 4, prev: exam-2026-jan-q5, next: exam-2025-sep-q5}
+exam-2025-sep-q5: {level: 4, prev: exam-2025-dec-q4, next: exam-2025-jan-q6}
 exam-2025-jan-q6: {level: 4, prev: exam-2025-sep-q5, next: exam-2024-dec-q3}
 exam-2024-dec-q3: {level: 4, prev: exam-2025-jan-q6, next: exam-2024-dec-q4}
 exam-2024-dec-q4: {level: 4, prev: exam-2024-dec-q3, next: exam-2024-sep-q6}

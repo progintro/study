@@ -115,7 +115,7 @@
       <td>6</td>
       <td><a href="chapters/06-control-flow/">Εντολές και Ροή Ελέγχου</a></td>
       <td>Εντολές, if / else / switch, Βρόχοι (while, for, do-while), Ροή ελέγχου (break, continue, goto)</td>
-      <td>44</td>
+      <td>45</td>
       <td><a href="downloads/06-control-flow.pdf">PDF</a></td>
     </tr>
     <tr>
@@ -188,7 +188,7 @@
       <td>15</td>
       <td><a href="chapters/15-complexity-preprocessor/">Πολυπλοκότητα και Προεπεξεργαστής</a></td>
       <td>Πολυπλοκότητα αλγορίθμων, Προεπεξεργαστής (#include,, Αναδρομή, Συμβολοσειρές, Μεταγλώττιση και σύνδεση (gcc)</td>
-      <td>26</td>
+      <td>27</td>
       <td><a href="downloads/15-complexity-preprocessor.pdf">PDF</a></td>
     </tr>
   </tbody>
@@ -205,7 +205,7 @@
       <td>16</td>
       <td><a href="chapters/16-problem-solving-2/">Επίλυση Προβλημάτων #2</a></td>
       <td>Επίλυση προβλημάτων, Πολυπλοκότητα αλγορίθμων, Πίνακες, Δείκτες, Πολυδιάστατοι πίνακες, Δυναμική δέσμευση μνήμης (malloc / free), Αναδρομή, Τελεστές bit</td>
-      <td>29</td>
+      <td>30</td>
       <td><a href="downloads/16-problem-solving-2.pdf">PDF</a></td>
     </tr>
     <tr>
@@ -278,7 +278,7 @@
       <td>25</td>
       <td><a href="chapters/25-problem-solving-3/">Επίλυση Προβλημάτων #3</a></td>
       <td>Επίλυση προβλημάτων, Πολυπλοκότητα αλγορίθμων, Ταξινόμηση, Αναζήτηση (σειριακή, δυαδική), Αναδρομή, Δυναμικός προγραμματισμός, Αποσφαλμάτωση (gdb, valgrind), Δυναμική δέσμευση μνήμης (malloc / free)</td>
-      <td>17</td>
+      <td>18</td>
       <td><a href="downloads/25-problem-solving-3.pdf">PDF</a></td>
     </tr>
   </tbody>

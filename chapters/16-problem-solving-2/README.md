@@ -737,7 +737,7 @@ int main(int argc, char **argv) {
 
 - <a id="a16-18"></a>**[Α16.18](../../questions/homework/hw-2025-bonus0-stergios.md)** Ο Γρίφος του Στέργιου: Bonus #0 (2025-26, προαιρετική) · ★★★ · programming · `hw-2025-bonus0-stergios`
 
-### Θέματα εξετάσεων (Α16.19–Α16.26)
+### Θέματα εξετάσεων (Α16.19–Α16.27)
 
 - <a id="a16-19"></a>**[Α16.19](../../questions/exams/exam-2023-dec-q2.md)** Εαυτοί Αριθμοί: Κατατακτήριες Δεκεμβρίου 2023, Θέμα 2 · ★★☆ · programming · `exam-2023-dec-q2`
 - <a id="a16-20"></a>**[Α16.20](../../questions/exams/exam-2023-fall-ex0-q4.md)** Αγαπήσιμοι Αριθμοί: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #0 (Valentine's Themed), Θέμα 4 · ★★☆ · programming · `exam-2023-fall-ex0-q4`
@@ -745,18 +745,20 @@ int main(int argc, char **argv) {
 - <a id="a16-22"></a>**[Α16.22](../../questions/exams/exam-2023-fall-ex12-q4.md)** Εαυτοί Αριθμοί: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #12, Θέμα 4 · ★★☆ · programming · `exam-2023-fall-ex12-q4`
 - <a id="a16-23"></a>**[Α16.23](../../questions/exams/exam-2023-fall-ex13-q4.md)** Τυχεροί Αριθμοί: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #13, Θέμα 4 · ★★☆ · programming · `exam-2023-fall-ex13-q4`
 - <a id="a16-24"></a>**[Α16.24](../../questions/exams/exam-2024-dec-q2.md)** Οι Καλύτεροι Αριθμοί, Παμψηφεί: Κατατακτήριες Δεκεμβρίου 2024, Θέμα 2 · ★★☆ · programming · `exam-2024-dec-q2`
-- <a id="a16-25"></a>**[Α16.25](../../questions/exams/exam-2023-fall-ex3-q4.md)** Χτίζοντας έναν Χιονάνθρωπο: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #3 (Frozen Themed), Θέμα 4 · ★★★ · programming · `exam-2023-fall-ex3-q4`
-- <a id="a16-26"></a>**[Α16.26](../../questions/exams/exam-2025-jan-q6.md)** Μετρώντας τα Αστέρια - stars: Εξέταση Ιανουαρίου 2025, Θέμα 6 · ★★★ · programming · `exam-2025-jan-q6`
+- <a id="a16-25"></a>**[Α16.25](../../questions/exams/exam-2025-dec-q2.md)** Οι Αριθμοί Kaprekar - kaprekar: Κατατακτήριες Δεκεμβρίου 2025, Θέμα 2 · ★★☆ · programming · `exam-2025-dec-q2`
+- <a id="a16-26"></a>**[Α16.26](../../questions/exams/exam-2023-fall-ex3-q4.md)** Χτίζοντας έναν Χιονάνθρωπο: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #3 (Frozen Themed), Θέμα 4 · ★★★ · programming · `exam-2023-fall-ex3-q4`
+- <a id="a16-27"></a>**[Α16.27](../../questions/exams/exam-2025-jan-q6.md)** Μετρώντας τα Αστέρια - stars: Εξέταση Ιανουαρίου 2025, Θέμα 6 · ★★★ · programming · `exam-2025-jan-q6`
 
-### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α16.27–Α16.29)
+### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α16.28–Α16.30)
 
-- <a id="a16-27"></a>**[Α16.27](../../questions/interview/interview-16-algorithms-find-duplicate.md)** Το διπλό στοιχείο: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-16-algorithms-find-duplicate`
-- <a id="a16-28"></a>**[Α16.28](../../questions/interview/interview-16-algorithms-find-unique.md)** Το στοιχείο χωρίς ζευγάρι: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-16-algorithms-find-unique`
-- <a id="a16-29"></a>**[Α16.29](../../questions/interview/interview-16-pointers-get-two-chars.md)** Η get_two_chars: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-16-pointers-get-two-chars`
+- <a id="a16-28"></a>**[Α16.28](../../questions/interview/interview-16-algorithms-find-duplicate.md)** Το διπλό στοιχείο: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-16-algorithms-find-duplicate`
+- <a id="a16-29"></a>**[Α16.29](../../questions/interview/interview-16-algorithms-find-unique.md)** Το στοιχείο χωρίς ζευγάρι: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-16-algorithms-find-unique`
+- <a id="a16-30"></a>**[Α16.30](../../questions/interview/interview-16-pointers-get-two-chars.md)** Η get_two_chars: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-16-pointers-get-two-chars`
 
 ### Σχετικές ασκήσεις από άλλα κεφάλαια
 
 - **[Α11.20](../../questions/homework/hw-2023-hw1-flawless.md)** Άψογα Τετράγωνα (Bonus): Εργασία 1 (2023-24), Άσκηση 3 (Bonus) · ★★★ · programming · `hw-2023-hw1-flawless`
+- **[Α15.18](../../questions/exams/exam-2025-dec-q3.md)** Υπολογίζοντας Δυναμοσύνολα - powerset: Κατατακτήριες Δεκεμβρίου 2025, Θέμα 3 · ★★☆ · programming · `exam-2025-dec-q3`
 - **[Α15.17](../../questions/homework/hw-2024-hw1-factor.md)** Παραγοντοποίηση ημιπρώτων (factor): Εργασία 1 (2024-25), Άσκηση 3 (Bonus) · ★★★ · programming · `hw-2024-hw1-factor`
 - **[Α25.5](../../questions/exams/exam-2023-dec-q3.md)** Σκαλί-Σκαλί: Κατατακτήριες Δεκεμβρίου 2023, Θέμα 3 · ★★☆ · programming · `exam-2023-dec-q3`
 - **[Α25.10](../../questions/exams/exam-2023-fall-ex14-q4.md)** Τρόποι να Φάμε Παϊδάκια: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #14, Θέμα 4 · ★★★ · programming · `exam-2023-fall-ex14-q4`
