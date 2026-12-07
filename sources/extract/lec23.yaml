@@ -26,6 +26,7 @@ pointers:
   - {page: 26, text: "Linux Kernel surpasses 40MLOC: https://www.stackscale.com/blog/linux-kernel-surpasses-40-million-lines-code/"}
 takeaways_slide: null
 issues:
+  - "2026-27: pp. 5-21 are pp. 38-54 of the lecture 19 deck (Προχωρημένες Δομές & Οργάνωση Κώδικα, assets/pdf/lec19.pdf on the course site), with new sloccount figures on p. 43 (150,508 SLOC instead of 67,826); the chapter uses the new figures. pp. 22-27 (const, references) are not in that deck. The slide questions on pp. 11-21 use the 2026-27 pages."
   - "No explicit key-takeaways slide; Κύρια σημεία were derived from the lecture content."
   - "p. 2: announcement of Εργασία #2 (deadline 23:59, Σάββατο 10 Ιανουαρίου 2026) is course policy, not put in the chapter."
   - "p. 4 lists 'Δηλώσεις μεταβλητών και συναρτήσεων', but the slides only show function prototypes. The chapter section «Δηλώσεις και ορισμοί σε πολλά αρχεία» (definition vs declaration, extern, static at file scope, \"\" vs <> in #include, include guards) comes from notes 04-functions «Εμβέλεια και χρόνος ζωής μεταβλητών», notes 10-preprocessor and the lab10 appendix, not from the slides."

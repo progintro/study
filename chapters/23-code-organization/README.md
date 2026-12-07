@@ -63,7 +63,7 @@ Game of Life του Conway (1970) θέλει περίπου 100–200 LOC. Άλ�
 | Windows Vista | 2006 | 50 MLOC |
 | Πυρήνας του Linux | σήμερα | πάνω από 40 MLOC |
 
-Ακόμα και οι εργασίες του μαθήματος, όλες μαζί, ξεπερνούν τις 67.000 γραμμές (δείτε
+Ακόμα και οι εργασίες του μαθήματος, όλες μαζί, ξεπερνούν τις 150.000 γραμμές (δείτε
 το παράδειγμα «Πόσες γραμμές γράψαμε στις εργασίες»).
 
 <a id="s23-2"></a><a id="λύση-1-όλος-ο-κώδικας-σε-ένα-αρχείο"></a>
@@ -353,19 +353,19 @@ COCOMO, εκτιμά πόσο κόστος και χρόνο θα ήθελε η 
 
 ```text
 $ sloccount hw-submissions/
-Total Physical Source Lines of Code (SLOC)                = 67,826
-Development Effort Estimate, Person-Years (Person-Months) = 16.75 (200.99)
+Total Physical Source Lines of Code (SLOC)                = 150,508
+Development Effort Estimate, Person-Years (Person-Months) = 38.68 (464.14)
  (Basic COCOMO model, Person-Months = 2.4 * (KSLOC**1.05))
-Schedule Estimate, Years (Months)                         = 1.56 (18.76)
+Schedule Estimate, Years (Months)                         = 2.15 (25.78)
  (Basic COCOMO model, Months = 2.5 * (person-months**0.38))
-Estimated Average Number of Developers (Effort/Schedule)  = 10.72
-Total Estimated Cost to Develop                           = $ 2,262,599
+Estimated Average Number of Developers (Effort/Schedule)  = 18.00
+Total Estimated Cost to Develop                           = $ 5,224,914
  (average salary = $56,286/year, overhead = 2.40).
 SLOCCount, Copyright (C) 2001-2004 David A. Wheeler
 Please credit this data as "generated using David A. Wheeler's 'SLOCCount'."
 ```
 
-Σχεδόν 68 KLOC: όλες οι εργασίες μαζί είναι μισό Apollo 11.
+Πάνω από 150 KLOC: όλες οι εργασίες μαζί ξεπερνούν το Apollo 11.
 
 <a id="s23-14"></a><a id="χωριστή-μεταγλώττιση-των-errc-και-initc"></a>
 
@@ -574,7 +574,10 @@ Segmentation fault
 
 - **Διαφάνειες:** [Διάλεξη 23](https://github.com/progintro/progintro.github.io/releases/download/2025/lec23.pdf),
   σελ. 1–27: γραμμές κώδικα 5–10· ένα ή πολλά αρχεία 11–14· εξαρτήσεις και χωριστή
-  μεταγλώττιση 15–18· πρωτότυπα 19–21· `const` 22–25· αναφορές 26.
+  μεταγλώττιση 15–18· πρωτότυπα 19–21· `const` 22–25· αναφορές 26. Το 2026-27 οι σελ. 5–21
+  είναι οι σελ. 38–54 της [Διάλεξης 19 (2026-27)](https://progintro.github.io/assets/pdf/lec19.pdf), μετά τις προχωρημένες δομές
+  ([Κεφάλαιο 20](../20-advanced-structs/)), ενώ το `const` (σελ. 22–25) δεν ήταν σε αυτή τη
+  διάλεξη.
 - **Σημειώσεις:** η διάλεξη σημειώνει ότι με αυτήν έχει καλυφθεί όλη η ύλη των
   διαφανειών του κ. Σταματόπουλου. Για τα θέματα της διάλεξης:
   - [Κεφάλαιο 4](https://progintro.github.io/notes/chapters/04-functions/): «Δομή ενός
@@ -645,10 +648,10 @@ Segmentation fault
 
 ### Ζέσταμα: από τις διαφάνειες (Α23.1–Α23.4)
 
-- <a id="a23-1"></a>**[Α23.1](../../questions/slides/slides-lec23-implicit-declaration.md)** Κλήση πριν από τον ορισμό: Διάλεξη 23, διαφάνειες 19-21 · ★☆☆ · debug · `slides-lec23-implicit-declaration`
-- <a id="a23-2"></a>**[Α23.2](../../questions/slides/slides-lec23-organize-40kloc.md)** Ένα σύστημα 40.000 γραμμών: Διαλέξεις 23–24, διαφάνειες 11 και 14 (διάλεξη 24: διαφάνειες 12 και 15) · ★☆☆ · short-answer · `slides-lec23-organize-40kloc`
+- <a id="a23-1"></a>**[Α23.1](../../questions/slides/slides-lec23-implicit-declaration.md)** Κλήση πριν από τον ορισμό: Διάλεξη 19, διαφάνειες 52-54 · ★☆☆ · debug · `slides-lec23-implicit-declaration`
+- <a id="a23-2"></a>**[Α23.2](../../questions/slides/slides-lec23-organize-40kloc.md)** Ένα σύστημα 40.000 γραμμών: Διάλεξη 19, διαφάνειες 44 και 47 · ★☆☆ · short-answer · `slides-lec23-organize-40kloc`
 - <a id="a23-3"></a>**[Α23.3](../../questions/slides/slides-lec23-const-violations.md)** Αλλάζοντας κάτι const: Διάλεξη 23, διαφάνειες 23-24 · ★★☆ · trace · `slides-lec23-const-violations`
-- <a id="a23-4"></a>**[Α23.4](../../questions/slides/slides-lec23-dependencies.md)** Εξαρτήσεις ανάμεσα σε αρχεία: Διαλέξεις 23–24, διαφάνεια 15 (διάλεξη 24: διαφάνεια 16) · ★★☆ · short-answer · `slides-lec23-dependencies`
+- <a id="a23-4"></a>**[Α23.4](../../questions/slides/slides-lec23-dependencies.md)** Εξαρτήσεις ανάμεσα σε αρχεία: Διάλεξη 19, διαφάνεια 48 · ★★☆ · short-answer · `slides-lec23-dependencies`
 
 ### Εργαστήριο (Α23.5)
 

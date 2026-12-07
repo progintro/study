@@ -3,9 +3,9 @@ id: slides-lec20-union-size
 kind: slides
 title: "Χρήση ένωσης και μέγεθος"
 source:
-  title: "Διάλεξη 20, διαφάνεια 19"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec20.pdf
-  years: [2025]
+  title: "Διάλεξη 19, διαφάνεια 28"
+  url: https://progintro.github.io/assets/pdf/lec19.pdf
+  years: [2025, 2026]
 chapters: [20]
 topics: [unions-enums, memory-model]
 difficulty: 2

@@ -861,17 +861,17 @@
 
 ### Ζέσταμα: από τις διαφάνειες (Α20.1–Α20.12)
 
-- **[Α20.1](../questions/slides/slides-lec20-bitfield-sizeof.md)** Μέγεθος δομής με πεδία bit: Διάλεξη 20, διαφάνεια 7 · ★☆☆ · trace · `slides-lec20-bitfield-sizeof`
-- **[Α20.2](../questions/slides/slides-lec20-enum-loop.md)** Βρόχος με απαρίθμηση: Διάλεξη 20, διαφάνεια 27 · ★☆☆ · trace · `slides-lec20-enum-loop`
-- **[Α20.3](../questions/slides/slides-lec20-enum-values.md)** Τιμές απαρίθμησης: Διάλεξη 20, διαφάνεια 25 · ★☆☆ · trace · `slides-lec20-enum-values`
+- **[Α20.1](../questions/slides/slides-lec20-bitfield-sizeof.md)** Μέγεθος δομής με πεδία bit: Διάλεξη 19, διαφάνεια 16 · ★☆☆ · trace · `slides-lec20-bitfield-sizeof`
+- **[Α20.2](../questions/slides/slides-lec20-enum-loop.md)** Βρόχος με απαρίθμηση: Διάλεξη 19, διαφάνεια 36 · ★☆☆ · trace · `slides-lec20-enum-loop`
+- **[Α20.3](../questions/slides/slides-lec20-enum-values.md)** Τιμές απαρίθμησης: Διάλεξη 19, διαφάνεια 34 · ★☆☆ · trace · `slides-lec20-enum-values`
 - **[Α20.4](../questions/slides/slides-lec20-family-tree.md)** Γενεαλογικό δέντρο: Διάλεξη 20, διαφάνεια 43 · ★☆☆ · short-answer · `slides-lec20-family-tree`
 - **[Α20.5](../questions/slides/slides-lec20-folder-parent.md)** Γονικοί φάκελοι: Διάλεξη 20, διαφάνεια 33 · ★☆☆ · trace · `slides-lec20-folder-parent`
 - **[Α20.6](../questions/slides/slides-lec20-folder-struct.md)** Δομή για φάκελο: Διάλεξη 20, διαφάνεια 31 · ★☆☆ · short-answer · `slides-lec20-folder-struct`
 - **[Α20.7](../questions/slides/slides-lec20-list-layout.md)** Η διάταξη των φακέλων: Διάλεξη 20, διαφάνεια 38 · ★☆☆ · short-answer · `slides-lec20-list-layout`
-- **[Α20.8](../questions/slides/slides-lec20-bitfield-assign.md)** Ανάθεση σε πεδία bit: Διάλεξη 20, διαφάνεια 12 · ★★☆ · trace · `slides-lec20-bitfield-assign`
+- **[Α20.8](../questions/slides/slides-lec20-bitfield-assign.md)** Ανάθεση σε πεδία bit: Διάλεξη 19, διαφάνεια 21 · ★★☆ · trace · `slides-lec20-bitfield-assign`
 - **[Α20.9](../questions/slides/slides-lec20-filesystem-children.md)** Σύστημα αρχείων με υποφακέλους: Διάλεξη 20, διαφάνεια 47 · ★★☆ · short-answer · `slides-lec20-filesystem-children`
 - **[Α20.10](../questions/slides/slides-lec20-folder-iterate.md)** Διάσχιση φακέλων: Διάλεξη 20, διαφάνεια 35 · ★★☆ · trace · `slides-lec20-folder-iterate`
-- **[Α20.11](../questions/slides/slides-lec20-union-size.md)** Χρήση ένωσης και μέγεθος: Διάλεξη 20, διαφάνεια 19 · ★★☆ · trace · `slides-lec20-union-size`
+- **[Α20.11](../questions/slides/slides-lec20-union-size.md)** Χρήση ένωσης και μέγεθος: Διάλεξη 19, διαφάνεια 28 · ★★☆ · trace · `slides-lec20-union-size`
 - **[Α20.12](../questions/slides/slides-lec20-graph-map.md)** Χάρτης ως γράφος: Διάλεξη 20, διαφάνεια 46 · ★★★ · short-answer · `slides-lec20-graph-map`
 
 ## [Κεφάλαιο 21: Λίστες και Δέντρα](../chapters/21-lists-trees/)
@@ -951,10 +951,10 @@
 
 ### Ζέσταμα: από τις διαφάνειες (Α23.1–Α23.4)
 
-- **[Α23.1](../questions/slides/slides-lec23-implicit-declaration.md)** Κλήση πριν από τον ορισμό: Διάλεξη 23, διαφάνειες 19-21 · ★☆☆ · debug · `slides-lec23-implicit-declaration`
-- **[Α23.2](../questions/slides/slides-lec23-organize-40kloc.md)** Ένα σύστημα 40.000 γραμμών: Διαλέξεις 23–24, διαφάνειες 11 και 14 (διάλεξη 24: διαφάνειες 12 και 15) · ★☆☆ · short-answer · `slides-lec23-organize-40kloc`
+- **[Α23.1](../questions/slides/slides-lec23-implicit-declaration.md)** Κλήση πριν από τον ορισμό: Διάλεξη 19, διαφάνειες 52-54 · ★☆☆ · debug · `slides-lec23-implicit-declaration`
+- **[Α23.2](../questions/slides/slides-lec23-organize-40kloc.md)** Ένα σύστημα 40.000 γραμμών: Διάλεξη 19, διαφάνειες 44 και 47 · ★☆☆ · short-answer · `slides-lec23-organize-40kloc`
 - **[Α23.3](../questions/slides/slides-lec23-const-violations.md)** Αλλάζοντας κάτι const: Διάλεξη 23, διαφάνειες 23-24 · ★★☆ · trace · `slides-lec23-const-violations`
-- **[Α23.4](../questions/slides/slides-lec23-dependencies.md)** Εξαρτήσεις ανάμεσα σε αρχεία: Διαλέξεις 23–24, διαφάνεια 15 (διάλεξη 24: διαφάνεια 16) · ★★☆ · short-answer · `slides-lec23-dependencies`
+- **[Α23.4](../questions/slides/slides-lec23-dependencies.md)** Εξαρτήσεις ανάμεσα σε αρχεία: Διάλεξη 19, διαφάνεια 48 · ★★☆ · short-answer · `slides-lec23-dependencies`
 
 ### Εργαστήριο (Α23.5)
 

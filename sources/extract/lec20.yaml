@@ -1,4 +1,6 @@
 lecture: 20
+year: 2026-27                     # 2026-27 lecture 19 deck (56 pages) on 2026-12-07; pages below are 2025-26
+slides: https://progintro.github.io/assets/pdf/lec19.pdf
 pages: 49
 outline:
   - {pages: "1", section: "(τίτλος)"}
@@ -30,6 +32,7 @@ pointers:
   - {page: 48, text: "Binary Tree: https://en.wikipedia.org/wiki/Binary_tree"}
 takeaways_slide: null         # p. 48 is a reading assignment, not a takeaways slide
 issues:
+  - "2026-27: lecture 19 «Προχωρημένες Δομές & Οργάνωση Κώδικα» (assets/pdf/lec19.pdf on the course site, 56 pages). pp. 5-13 repeat 2025-26 lecture 19 pp. 37-45 (typedef, nested structs, pointers to structs); pp. 14-37 = 2025-26 lecture 20 pp. 5-28 (+9), no content changes; pp. 38-54 = 2025-26 lecture 23 pp. 5-21 (+33). The 2025-26 pp. 29-47 (self-reference, lists, trees, open questions) are not in this deck. The reading list (p. 55) now suggests notes pages 108-127 and links LOC pages instead of the list/tree ones. The slide questions on pp. 5-28 use the 2026-27 pages; the outline and issues here use 2025-26 pages."
   - "p. 2: announcements (Εργασία #1 deadline 'την Τετάρτη', tutorial in Linux Lab Tuesday 9 Dec 9-11, Εργασία #2 release) are course policy and were left out of the chapter."
   - "p. 48: 'σελίδες 108, 120-135' of the K04 slides. These are printed page numbers; by k04-map.tsv p. 108 is 07-structs «Απαριθμήσεις», 120-127 is «Αυτο-αναφορικές δομές» through «Ενώσεις και πεδία bit», and 128-135 is 08-lists-trees. The earlier off-by-one was the map's old PDF numbering; the chapter cites 108, 120-127, 128-135."
   - "p. 11: the bit picture draws the byte as '1 001 1010' with registered leftmost. On gcc/x86-64 the actual byte is 0xA3 (registered is the least significant bit). The chapter shows the three bit groups in a table and says the bit order is up to the compiler."
