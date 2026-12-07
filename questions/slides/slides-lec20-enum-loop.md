@@ -3,9 +3,9 @@ id: slides-lec20-enum-loop
 kind: slides
 title: "Βρόχος με απαρίθμηση"
 source:
-  title: "Διάλεξη 20, διαφάνεια 27"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec20.pdf
-  years: [2025]
+  title: "Διάλεξη 19, διαφάνεια 36"
+  url: https://progintro.github.io/assets/pdf/lec19.pdf
+  years: [2025, 2026]
 chapters: [20]
 topics: [unions-enums, loops]
 difficulty: 1

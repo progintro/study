@@ -3,9 +3,9 @@ id: slides-lec23-dependencies
 kind: slides
 title: "Εξαρτήσεις ανάμεσα σε αρχεία"
 source:
-  title: "Διαλέξεις 23–24, διαφάνεια 15 (διάλεξη 24: διαφάνεια 16)"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec23.pdf
-  years: [2025]
+  title: "Διάλεξη 19, διαφάνεια 48"
+  url: https://progintro.github.io/assets/pdf/lec19.pdf
+  years: [2025, 2026]
 chapters: [23, 24]
 topics: [code-organization, compilation, make]
 difficulty: 2

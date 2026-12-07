@@ -3,9 +3,9 @@ id: slides-lec20-bitfield-sizeof
 kind: slides
 title: "Μέγεθος δομής με πεδία bit"
 source:
-  title: "Διάλεξη 20, διαφάνεια 7"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec20.pdf
-  years: [2025]
+  title: "Διάλεξη 19, διαφάνεια 16"
+  url: https://progintro.github.io/assets/pdf/lec19.pdf
+  years: [2025, 2026]
 chapters: [20]
 topics: [structs, unions-enums]
 difficulty: 1

@@ -3,9 +3,9 @@ id: slides-lec23-implicit-declaration
 kind: slides
 title: "Κλήση πριν από τον ορισμό"
 source:
-  title: "Διάλεξη 23, διαφάνειες 19-21"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec23.pdf
-  years: [2025]
+  title: "Διάλεξη 19, διαφάνειες 52-54"
+  url: https://progintro.github.io/assets/pdf/lec19.pdf
+  years: [2025, 2026]
 chapters: [23, 3]
 topics: [functions, compilation]
 difficulty: 1

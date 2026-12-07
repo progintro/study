@@ -3,9 +3,9 @@ layout: chapter
 chapter: 20
 lecture: 20
 title: "Προχωρημένες Δομές"
-date: 2025-12-08
+date: 2026-12-07
 part: D
-slides: https://github.com/progintro/progintro.github.io/releases/download/2025/lec20.pdf
+slides: https://progintro.github.io/assets/pdf/lec19.pdf
 prev: 19-structs
 next: 21-lists-trees
 topics: [structs, unions-enums, linked-lists, trees, memory-model]
@@ -579,7 +579,7 @@ folder: /
 Ο δείκτης `iterator` ξεκινά από τον `newton` και σε κάθε βήμα γίνεται ο γονέας του.
 Η συνθήκη `iterator` είναι ψευδής μόνο όταν ο δείκτης γίνει `NULL`, δηλαδή μετά τη
 ρίζα. Στη μνήμη οι πέντε δομές κάθονται στη στοίβα η μία δίπλα στην άλλη με
-οποιαδήποτε σειρά διαλέξει ο μεταγλωττιστής (στη διαφάνεια 37 π.χ. ο `hw0` είναι
+οποιαδήποτε σειρά διαλέξει ο μεταγλωττιστής (στη διαφάνεια 37 της [Διάλεξης 20 (2025)](https://github.com/progintro/progintro.github.io/releases/download/2025/lec20.pdf) π.χ. ο `hw0` είναι
 πάνω από τον `home`)· οι δείκτες τις συνδέουν ανεξάρτητα από τη θέση τους. Αυτό
 ακριβώς το μοτίβο, «ξεκίνα από την αρχή, ακολούθα το `next` μέχρι το `NULL`», είναι η
 διάσχιση μιας συνδεδεμένης λίστας ([Κεφάλαιο 21](../21-lists-trees/)).
@@ -630,12 +630,14 @@ folder: /
 
 ## Διάβασμα
 
-- **Διαφάνειες:** [Διάλεξη 20](https://github.com/progintro/progintro.github.io/releases/download/2025/lec20.pdf),
-  σελ. 1–49: πεδία bit 5–15· ενώσεις 16–22· απαριθμήσεις 23–28· αυτοαναφορά και
-  αυτοαναφορικές δομές 29–37, 42–43· συνδεδεμένη λίστα 38–41· δυαδικό δέντρο 44–45·
-  ανοιχτά ερωτήματα (γράφος, σύστημα αρχείων) 46–47.
-- **Σημειώσεις:** η διάλεξη προτείνει τις σελ. 108 και 120–135 των διαφανειών του κ.
-  Σταματόπουλου:
+- **Διαφάνειες:** [Διάλεξη 19](https://progintro.github.io/assets/pdf/lec19.pdf) (2026-27),
+  σελ. 14–37: πεδία bit 14–24· ενώσεις 25–31· απαριθμήσεις 32–37. Η διάλεξη ξεκινά με
+  επανάληψη των ένθετων δομών και των δεικτών σε δομές (σελ. 5–13, [Κεφάλαιο 19](../19-structs/))
+  και συνεχίζει με την οργάνωση κώδικα (σελ. 38–54, [Κεφάλαιο 23](../23-code-organization/)).
+  Η αυτοαναφορά, η συνδεδεμένη λίστα, το δυαδικό δέντρο και τα ανοιχτά ερωτήματα είναι
+  στις σελ. 29–47 της [Διάλεξης 20 (2025)](https://github.com/progintro/progintro.github.io/releases/download/2025/lec20.pdf) και δεν ήταν σε αυτή τη διάλεξη.
+- **Σημειώσεις:** η διάλεξη προτείνει τις σελ. 108–127 των διαφανειών του κ.
+  Σταματόπουλου (οι σελ. 109–119 είναι οι δομές του [Κεφαλαίου 19](../19-structs/)):
   - [Κεφάλαιο 7: Απαριθμήσεις, δομές και ενώσεις](https://progintro.github.io/notes/chapters/07-structs/):
     «Απαριθμήσεις» (K04, σελ. 108), «Αυτο-αναφορικές δομές» (120–125), «Δημιουργία
     νέων ονομάτων τύπων» (126), «Ενώσεις και πεδία bit» (127).
@@ -733,17 +735,17 @@ folder: /
 
 ### Ζέσταμα: από τις διαφάνειες (Α20.1–Α20.12)
 
-- <a id="a20-1"></a>**[Α20.1](../../questions/slides/slides-lec20-bitfield-sizeof.md)** Μέγεθος δομής με πεδία bit: Διάλεξη 20, διαφάνεια 7 · ★☆☆ · trace · `slides-lec20-bitfield-sizeof`
-- <a id="a20-2"></a>**[Α20.2](../../questions/slides/slides-lec20-enum-loop.md)** Βρόχος με απαρίθμηση: Διάλεξη 20, διαφάνεια 27 · ★☆☆ · trace · `slides-lec20-enum-loop`
-- <a id="a20-3"></a>**[Α20.3](../../questions/slides/slides-lec20-enum-values.md)** Τιμές απαρίθμησης: Διάλεξη 20, διαφάνεια 25 · ★☆☆ · trace · `slides-lec20-enum-values`
+- <a id="a20-1"></a>**[Α20.1](../../questions/slides/slides-lec20-bitfield-sizeof.md)** Μέγεθος δομής με πεδία bit: Διάλεξη 19, διαφάνεια 16 · ★☆☆ · trace · `slides-lec20-bitfield-sizeof`
+- <a id="a20-2"></a>**[Α20.2](../../questions/slides/slides-lec20-enum-loop.md)** Βρόχος με απαρίθμηση: Διάλεξη 19, διαφάνεια 36 · ★☆☆ · trace · `slides-lec20-enum-loop`
+- <a id="a20-3"></a>**[Α20.3](../../questions/slides/slides-lec20-enum-values.md)** Τιμές απαρίθμησης: Διάλεξη 19, διαφάνεια 34 · ★☆☆ · trace · `slides-lec20-enum-values`
 - <a id="a20-4"></a>**[Α20.4](../../questions/slides/slides-lec20-family-tree.md)** Γενεαλογικό δέντρο: Διάλεξη 20, διαφάνεια 43 · ★☆☆ · short-answer · `slides-lec20-family-tree`
 - <a id="a20-5"></a>**[Α20.5](../../questions/slides/slides-lec20-folder-parent.md)** Γονικοί φάκελοι: Διάλεξη 20, διαφάνεια 33 · ★☆☆ · trace · `slides-lec20-folder-parent`
 - <a id="a20-6"></a>**[Α20.6](../../questions/slides/slides-lec20-folder-struct.md)** Δομή για φάκελο: Διάλεξη 20, διαφάνεια 31 · ★☆☆ · short-answer · `slides-lec20-folder-struct`
 - <a id="a20-7"></a>**[Α20.7](../../questions/slides/slides-lec20-list-layout.md)** Η διάταξη των φακέλων: Διάλεξη 20, διαφάνεια 38 · ★☆☆ · short-answer · `slides-lec20-list-layout`
-- <a id="a20-8"></a>**[Α20.8](../../questions/slides/slides-lec20-bitfield-assign.md)** Ανάθεση σε πεδία bit: Διάλεξη 20, διαφάνεια 12 · ★★☆ · trace · `slides-lec20-bitfield-assign`
+- <a id="a20-8"></a>**[Α20.8](../../questions/slides/slides-lec20-bitfield-assign.md)** Ανάθεση σε πεδία bit: Διάλεξη 19, διαφάνεια 21 · ★★☆ · trace · `slides-lec20-bitfield-assign`
 - <a id="a20-9"></a>**[Α20.9](../../questions/slides/slides-lec20-filesystem-children.md)** Σύστημα αρχείων με υποφακέλους: Διάλεξη 20, διαφάνεια 47 · ★★☆ · short-answer · `slides-lec20-filesystem-children`
 - <a id="a20-10"></a>**[Α20.10](../../questions/slides/slides-lec20-folder-iterate.md)** Διάσχιση φακέλων: Διάλεξη 20, διαφάνεια 35 · ★★☆ · trace · `slides-lec20-folder-iterate`
-- <a id="a20-11"></a>**[Α20.11](../../questions/slides/slides-lec20-union-size.md)** Χρήση ένωσης και μέγεθος: Διάλεξη 20, διαφάνεια 19 · ★★☆ · trace · `slides-lec20-union-size`
+- <a id="a20-11"></a>**[Α20.11](../../questions/slides/slides-lec20-union-size.md)** Χρήση ένωσης και μέγεθος: Διάλεξη 19, διαφάνεια 28 · ★★☆ · trace · `slides-lec20-union-size`
 - <a id="a20-12"></a>**[Α20.12](../../questions/slides/slides-lec20-graph-map.md)** Χάρτης ως γράφος: Διάλεξη 20, διαφάνεια 46 · ★★★ · short-answer · `slides-lec20-graph-map`
 
 ### Σχετικές ασκήσεις από άλλα κεφάλαια

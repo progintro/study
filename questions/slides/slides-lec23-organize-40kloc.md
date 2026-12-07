@@ -3,9 +3,9 @@ id: slides-lec23-organize-40kloc
 kind: slides
 title: "Ένα σύστημα 40.000 γραμμών"
 source:
-  title: "Διαλέξεις 23–24, διαφάνειες 11 και 14 (διάλεξη 24: διαφάνειες 12 και 15)"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec23.pdf
-  years: [2025]
+  title: "Διάλεξη 19, διαφάνειες 44 και 47"
+  url: https://progintro.github.io/assets/pdf/lec19.pdf
+  years: [2025, 2026]
 chapters: [23, 24]
 topics: [code-organization, good-practice]
 difficulty: 1
