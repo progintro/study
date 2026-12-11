@@ -707,7 +707,7 @@ while ((ch = getchar()) != EOF) {
 - <a id="a9-16"></a>**[Α9.16](../../questions/homework/hw-2024-hw0-trolley.md)** Το Πρόβλημα του Τρόλεϊ (trolley): Εργασία 0 (2024-25), Άσκηση 3 · ★★☆ · programming · `hw-2024-hw0-trolley`
 - <a id="a9-17"></a>**[Α9.17](../../questions/homework/hw-2025-hw1-soundwave.md)** Επεξεργασία Ήχου (soundwave): Εργασία 1 (2025-26), Άσκηση 1 · ★★★ · programming · `hw-2025-hw1-soundwave`
 
-### Θέματα εξετάσεων (Α9.18–Α9.31)
+### Θέματα εξετάσεων (Α9.18–Α9.38)
 
 - <a id="a9-18"></a>**[Α9.18](../../questions/exams/exam-2023-fall-ex0-q1.md)** Ραβασάκι: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #0 (Valentine's Themed), Θέμα 1 · ★☆☆ · programming · `exam-2023-fall-ex0-q1`
 - <a id="a9-19"></a>**[Α9.19](../../questions/exams/exam-2023-fall-ex1-q1.md)** Δεκαεξαδικοί: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #1 (Coreutils Themed), Θέμα 1 · ★☆☆ · programming · `exam-2023-fall-ex1-q1`
@@ -717,16 +717,23 @@ while ((ch = getchar()) != EOF) {
 - <a id="a9-23"></a>**[Α9.23](../../questions/exams/exam-2023-fall-ex6-q2.md)** Μήνυμα από τον Καίσαρα: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #6 (Crypto Themed), Θέμα 2 · ★☆☆ · programming · `exam-2023-fall-ex6-q2`
 - <a id="a9-24"></a>**[Α9.24](../../questions/exams/exam-2023-fall-ex7-q1.md)** Ανάβεις Φωτιές: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #7 (Star Wars Themed), Θέμα 1 · ★☆☆ · programming · `exam-2023-fall-ex7-q1`
 - <a id="a9-25"></a>**[Α9.25](../../questions/exams/exam-2024-jul-q1.md)** ASCII Encoding: Εξέταση Ιουλίου 2024, Θέμα 1 · ★☆☆ · programming · `exam-2024-jul-q1`
-- <a id="a9-26"></a>**[Α9.26](../../questions/exams/exam-2023-fall-ex10-q1.md)** Αφαίρεση Μη Λατινικών Χαρακτήρων: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #10, Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex10-q1`
-- <a id="a9-27"></a>**[Α9.27](../../questions/exams/exam-2023-fall-ex11-q1.md)** Αναζητώντας τον Blinky: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #11, Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex11-q1`
-- <a id="a9-28"></a>**[Α9.28](../../questions/exams/exam-2023-fall-ex2-q1.md)** Pikaκίστικα: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #2 (Pokémon Themed), Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex2-q1`
-- <a id="a9-29"></a>**[Α9.29](../../questions/exams/exam-2023-fall-ex3-q1.md)** Προσθήκη Νιφάδων: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #3 (Frozen Themed), Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex3-q1`
-- <a id="a9-30"></a>**[Α9.30](../../questions/exams/exam-2023-fall-ex8-q2.md)** Αποκωδικοποίηση: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #8, Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex8-q2`
-- <a id="a9-31"></a>**[Α9.31](../../questions/exams/exam-2024-sep-q4.md)** Μετρητής λέξεων: Εξέταση Σεπτεμβρίου 2024, Θέμα 4 · ★★☆ · programming · `exam-2024-sep-q4`
+- <a id="a9-26"></a>**[Α9.26](../../questions/exams/exam-2026-midterm-ex2-q2.md)** Αποχρώσεις του γκρι: Πρόοδος Δεκεμβρίου 2026, Σειρά 2, Θέμα 2 · ★☆☆ · programming · `exam-2026-midterm-ex2-q2`
+- <a id="a9-27"></a>**[Α9.27](../../questions/exams/exam-2026-midterm-ex4-q2.md)** Το φωτεινότερο σημείο: Πρόοδος Δεκεμβρίου 2026, Σειρά 4, Θέμα 2 · ★☆☆ · programming · `exam-2026-midterm-ex4-q2`
+- <a id="a9-28"></a>**[Α9.28](../../questions/exams/exam-2026-midterm-ex6-q2.md)** Φωτεινά εικονοστοιχεία: Πρόοδος Δεκεμβρίου 2026, Σειρά 6, Θέμα 2 · ★☆☆ · programming · `exam-2026-midterm-ex6-q2`
+- <a id="a9-29"></a>**[Α9.29](../../questions/exams/exam-2026-midterm-ex8-q2.md)** Φωτεινότητα ανά γραμμή: Πρόοδος Δεκεμβρίου 2026, Σειρά 8, Θέμα 2 · ★☆☆ · programming · `exam-2026-midterm-ex8-q2`
+- <a id="a9-30"></a>**[Α9.30](../../questions/exams/exam-2023-fall-ex10-q1.md)** Αφαίρεση Μη Λατινικών Χαρακτήρων: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #10, Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex10-q1`
+- <a id="a9-31"></a>**[Α9.31](../../questions/exams/exam-2023-fall-ex11-q1.md)** Αναζητώντας τον Blinky: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #11, Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex11-q1`
+- <a id="a9-32"></a>**[Α9.32](../../questions/exams/exam-2023-fall-ex2-q1.md)** Pikaκίστικα: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #2 (Pokémon Themed), Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex2-q1`
+- <a id="a9-33"></a>**[Α9.33](../../questions/exams/exam-2023-fall-ex3-q1.md)** Προσθήκη Νιφάδων: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #3 (Frozen Themed), Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex3-q1`
+- <a id="a9-34"></a>**[Α9.34](../../questions/exams/exam-2023-fall-ex8-q2.md)** Αποκωδικοποίηση: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #8, Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex8-q2`
+- <a id="a9-35"></a>**[Α9.35](../../questions/exams/exam-2024-sep-q4.md)** Μετρητής λέξεων: Εξέταση Σεπτεμβρίου 2024, Θέμα 4 · ★★☆ · programming · `exam-2024-sep-q4`
+- <a id="a9-36"></a>**[Α9.36](../../questions/exams/exam-2026-midterm-ex3-q1.md)** Η scanf όταν αποτυγχάνει: Πρόοδος Δεκεμβρίου 2026, Σειρά 3, Θέμα 1 · ★★☆ · trace · `exam-2026-midterm-ex3-q1`
+- <a id="a9-37"></a>**[Α9.37](../../questions/exams/exam-2026-midterm-ex7-q3.md)** Αφαίρεση σχολίων: Πρόοδος Δεκεμβρίου 2026, Σειρά 7, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex7-q3`
+- <a id="a9-38"></a>**[Α9.38](../../questions/exams/exam-2026-midterm-ex8-q3.md)** Αρίθμηση γραμμών: Πρόοδος Δεκεμβρίου 2026, Σειρά 8, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex8-q3`
 
-### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α9.32)
+### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α9.39)
 
-- <a id="a9-32"></a>**[Α9.32](../../questions/interview/interview-09-io-capitalize.md)** Μετατροπή σε κεφαλαία: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-09-io-capitalize`
+- <a id="a9-39"></a>**[Α9.39](../../questions/interview/interview-09-io-capitalize.md)** Μετατροπή σε κεφαλαία: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-09-io-capitalize`
 
 ### Σχετικές ασκήσεις από άλλα κεφάλαια
 
@@ -737,7 +744,7 @@ while ((ch = getchar()) != EOF) {
 - **[Α10.1](../../questions/slides/slides-lec10-addnums.md)** Πρόσθεση δύο αριθμών από την είσοδο: Διάλεξη 10, διαφάνεια 5 · ★☆☆ · programming · `slides-lec10-addnums`
 - **[Α10.11](../../questions/slides/slides-lec10-getinteger.md)** Τι κάνει η getinteger;: Διάλεξη 10, διαφάνεια 17 · ★★☆ · trace · `slides-lec10-getinteger`
 - **[Α12.13](../../questions/exams/exam-2023-fall-ex13-q2.md)** Αλλαγή Τέρματος: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #13, Θέμα 2 · ★☆☆ · programming · `exam-2023-fall-ex13-q2`
-- **[Α12.22](../../questions/exams/exam-2026-sep-q3.md)** Το μεγαλύτερο άλμα - polevault: Εξέταση Σεπτεμβρίου 2026, Θέμα 3 · ★★☆ · programming · `exam-2026-sep-q3`
+- **[Α12.23](../../questions/exams/exam-2026-sep-q3.md)** Το μεγαλύτερο άλμα - polevault: Εξέταση Σεπτεμβρίου 2026, Θέμα 3 · ★★☆ · programming · `exam-2026-sep-q3`
 - **[Α13.11](../../questions/exams/exam-2023-fall-ex9-q4.md)** Κάδρο: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #9, Θέμα 4 · ★★★ · programming · `exam-2023-fall-ex9-q4`
 - **[Α14.19](../../questions/exams/exam-2023-fall-ex4-q2.md)** Τα Πάνω Κάτω: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #4 (Rick Astley Themed), Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex4-q2`
 - **[Α15.7](../../questions/slides/slides-lec15-getchar-count.md)** Τι κάνει το πρόγραμμα με την getchar: Διάλεξη 15, διαφάνεια 20 · ★☆☆ · trace · `slides-lec15-getchar-count`

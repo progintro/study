@@ -802,16 +802,17 @@ flowchart TD
 - <a id="a17-8"></a>**[Α17.8](../../questions/slides/slides-lec17-binary-search-bug.md)** Το σφάλμα της δυαδικής αναζήτησης: Διάλεξη 17: Δυαδική Αναζήτηση και Ταξινόμηση, διαφάνεια 16 · ★★☆ · debug · `slides-lec17-binary-search-bug`
 - <a id="a17-9"></a>**[Α17.9](../../questions/slides/slides-lec17-guess-100.md)** Ο γρίφος του κρυμμένου αριθμού: Διάλεξη 17: Δυαδική Αναζήτηση και Ταξινόμηση, διαφάνεια 5 · ★★☆ · short-answer · `slides-lec17-guess-100`
 
-### Θέματα εξετάσεων (Α17.10–Α17.13)
+### Θέματα εξετάσεων (Α17.10–Α17.14)
 
 - <a id="a17-10"></a>**[Α17.10](../../questions/exams/exam-2024-sep-q2.md)** Η συνάρτηση what: Εξέταση Σεπτεμβρίου 2024, Θέμα 2 · ★☆☆ · trace · `exam-2024-sep-q2`
 - <a id="a17-11"></a>**[Α17.11](../../questions/exams/exam-2023-fall-ex10-q4.md)** Πλησιάζοντας στον Στόχο: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #10, Θέμα 4 · ★★☆ · programming · `exam-2023-fall-ex10-q4`
 - <a id="a17-12"></a>**[Α17.12](../../questions/exams/exam-2024-sep-q3.md)** Εύρεση μηδενός σε πίνακα: Εξέταση Σεπτεμβρίου 2024, Θέμα 3 · ★★☆ · programming · `exam-2024-sep-q3`
 - <a id="a17-13"></a>**[Α17.13](../../questions/exams/exam-2026-jan-q2.md)** Η συνάρτηση compute: Εξέταση Ιανουαρίου 2026, Θέμα 2 · ★★☆ · trace · `exam-2026-jan-q2`
+- <a id="a17-14"></a>**[Α17.14](../../questions/exams/exam-2026-midterm-ex7-q2.md)** Ταξινόμηση 0, 1 και 2: Πρόοδος Δεκεμβρίου 2026, Σειρά 7, Θέμα 2 · ★★☆ · programming · `exam-2026-midterm-ex7-q2`
 
-### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α17.14)
+### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α17.15)
 
-- <a id="a17-14"></a>**[Α17.14](../../questions/interview/interview-17-algorithms-popular-element.md)** Δημοφιλές στοιχείο: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-17-algorithms-popular-element`
+- <a id="a17-15"></a>**[Α17.15](../../questions/interview/interview-17-algorithms-popular-element.md)** Δημοφιλές στοιχείο: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-17-algorithms-popular-element`
 
 ### Σχετικές ασκήσεις από άλλα κεφάλαια
 

@@ -625,7 +625,7 @@ $ ./int
 
 - <a id="a12-12"></a>**[Α12.12](../../questions/homework/hw-2023-hw2-fauxtoshop.md)** FauxtoShop: περιστροφή εικόνας BMP: Εργασία 2 (2023-24), Άσκηση 1 · ★★★ · programming · `hw-2023-hw2-fauxtoshop`
 
-### Θέματα εξετάσεων (Α12.13–Α12.22)
+### Θέματα εξετάσεων (Α12.13–Α12.23)
 
 - <a id="a12-13"></a>**[Α12.13](../../questions/exams/exam-2023-fall-ex13-q2.md)** Αλλαγή Τέρματος: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #13, Θέμα 2 · ★☆☆ · programming · `exam-2023-fall-ex13-q2`
 - <a id="a12-14"></a>**[Α12.14](../../questions/exams/exam-2023-fall-ex2-q2.md)** Τουρνουά: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #2 (Pokémon Themed), Θέμα 2 · ★☆☆ · programming · `exam-2023-fall-ex2-q2`
@@ -636,12 +636,13 @@ $ ./int
 - <a id="a12-19"></a>**[Α12.19](../../questions/exams/exam-2023-fall-ex9-q3.md)** Πολύτιμοι Πίνακες: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #9, Θέμα 3 · ★★☆ · programming · `exam-2023-fall-ex9-q3`
 - <a id="a12-20"></a>**[Α12.20](../../questions/exams/exam-2024-jul-q2.md)** Στατιστικές: Εξέταση Ιουλίου 2024, Θέμα 2 · ★★☆ · programming · `exam-2024-jul-q2`
 - <a id="a12-21"></a>**[Α12.21](../../questions/exams/exam-2025-jan-q3.md)** Κινούμενος Μέσος Όρος - sma: Εξέταση Ιανουαρίου 2025, Θέμα 3 · ★★☆ · programming · `exam-2025-jan-q3`
-- <a id="a12-22"></a>**[Α12.22](../../questions/exams/exam-2026-sep-q3.md)** Το μεγαλύτερο άλμα - polevault: Εξέταση Σεπτεμβρίου 2026, Θέμα 3 · ★★☆ · programming · `exam-2026-sep-q3`
+- <a id="a12-22"></a>**[Α12.22](../../questions/exams/exam-2026-midterm-ex4-q1.md)** Δείκτες και ++: Πρόοδος Δεκεμβρίου 2026, Σειρά 4, Θέμα 1 · ★★☆ · trace · `exam-2026-midterm-ex4-q1`
+- <a id="a12-23"></a>**[Α12.23](../../questions/exams/exam-2026-sep-q3.md)** Το μεγαλύτερο άλμα - polevault: Εξέταση Σεπτεμβρίου 2026, Θέμα 3 · ★★☆ · programming · `exam-2026-sep-q3`
 
 ### Σχετικές ασκήσεις από άλλα κεφάλαια
 
 - **[Α4.13](../../questions/exams/exam-2023-fall-ex8-q1.md)** Άρτια Bits: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #8, Θέμα 1 · ★☆☆ · programming · `exam-2023-fall-ex8-q1`
-- **[Α6.25](../../questions/exams/exam-2023-fall-ex9-q2.md)** Πετυχαίνοντας τον Στόχο: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #9, Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex9-q2`
+- **[Α6.28](../../questions/exams/exam-2023-fall-ex9-q2.md)** Πετυχαίνοντας τον Στόχο: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #9, Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex9-q2`
 - **[Α9.17](../../questions/homework/hw-2025-hw1-soundwave.md)** Επεξεργασία Ήχου (soundwave): Εργασία 1 (2025-26), Άσκηση 1 · ★★★ · programming · `hw-2025-hw1-soundwave`
 - **[Α10.20](../../questions/exams/exam-2023-fall-ex11-q2.md)** Τοποθέτηση του Pacman: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #11, Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex11-q2`
 - **[Α10.21](../../questions/exams/exam-2023-fall-ex3-q2.md)** Φορτωμένο Έλκηθρο: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #3 (Frozen Themed), Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex3-q2`
@@ -654,8 +655,10 @@ $ ./int
 - **[Α13.4](../../questions/slides/slides-lec13-dynamic-2d.md)** Δυναμικός δισδιάστατος πίνακας MxN: Διάλεξη 14, διαφάνειες 56–58 · ★★☆ · programming · `slides-lec13-dynamic-2d`
 - **[Α14.13](../../questions/exams/exam-2023-fall-ex0-q2.md)** Ταιριαστές Καρδιές: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #0 (Valentine's Themed), Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex0-q2`
 - **[Α14.14](../../questions/exams/exam-2023-fall-ex1-q2.md)** Εντοπισμός Διπλών Ορισμάτων: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #1 (Coreutils Themed), Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex1-q2`
-- **[Α14.22](../../questions/exams/exam-2023-fall-ex5-q4.md)** Μεταμορφώσιμες Προτάσεις: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #5 (HP Themed), Θέμα 4 · ★★★ · programming · `exam-2023-fall-ex5-q4`
+- **[Α14.30](../../questions/exams/exam-2023-fall-ex5-q4.md)** Μεταμορφώσιμες Προτάσεις: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #5 (HP Themed), Θέμα 4 · ★★★ · programming · `exam-2023-fall-ex5-q4`
 - **[Α14.12](../../questions/exams/exam-2025-sep-q2.md)** Η συνάρτηση transform: Εξέταση Σεπτεμβρίου 2025, Θέμα 2 · ★☆☆ · trace · `exam-2025-sep-q2`
+- **[Α14.28](../../questions/exams/exam-2026-midterm-ex6-q3.md)** Αφαίρεση κενών από τα άκρα: Πρόοδος Δεκεμβρίου 2026, Σειρά 6, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex6-q3`
+- **[Α14.29](../../questions/exams/exam-2026-midterm-ex7-q1.md)** Η συνάρτηση clone: Πρόοδος Δεκεμβρίου 2026, Σειρά 7, Θέμα 1 · ★★☆ · debug · `exam-2026-midterm-ex7-q1`
 - **[Α14.9](../../questions/labs/lab-lab08-string.md)** Επεξεργασία συμβολοσειρών: Εργαστήριο 8, Άσκηση 1 · ★★☆ · programming · `lab-lab08-string`
 - **[Α14.1](../../questions/slides/slides-lec14-check-boo.md)** Είναι το πρώτο όρισμα "--boo";: Διάλεξη 13, διαφάνεια 42 · ★☆☆ · programming · `slides-lec14-check-boo`
 - **[Α15.18](../../questions/exams/exam-2025-dec-q3.md)** Υπολογίζοντας Δυναμοσύνολα - powerset: Κατατακτήριες Δεκεμβρίου 2025, Θέμα 3 · ★★☆ · programming · `exam-2025-dec-q3`

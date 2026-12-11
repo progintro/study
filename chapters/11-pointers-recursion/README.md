@@ -737,16 +737,19 @@ int main(int argc, char **argv) {
 - <a id="a11-20"></a>**[Α11.20](../../questions/homework/hw-2023-hw1-flawless.md)** Άψογα Τετράγωνα (Bonus): Εργασία 1 (2023-24), Άσκηση 3 (Bonus) · ★★★ · programming · `hw-2023-hw1-flawless`
 - <a id="a11-21"></a>**[Α11.21](../../questions/homework/hw-2024-hw1-rsa.md)** Ο Αλγόριθμος RSA (rsa): Εργασία 1 (2024-25), Άσκηση 2 · ★★★ · programming · `hw-2024-hw1-rsa`
 
-### Θέματα εξετάσεων (Α11.22)
+### Θέματα εξετάσεων (Α11.22–Α11.24)
 
 - <a id="a11-22"></a>**[Α11.22](../../questions/exams/exam-2026-jan-q6.md)** Ο Στέργιος Ξαναχτυπά: Εξέταση Ιανουαρίου 2026, Θέμα 6 · ★☆☆ · trace · `exam-2026-jan-q6`
+- <a id="a11-23"></a>**[Α11.23](../../questions/exams/exam-2026-midterm-ex2-q1.md)** Η συνάρτηση echo: Πρόοδος Δεκεμβρίου 2026, Σειρά 2, Θέμα 1 · ★☆☆ · trace · `exam-2026-midterm-ex2-q1`
+- <a id="a11-24"></a>**[Α11.24](../../questions/exams/exam-2026-midterm-ex8-q1.md)** Mystery (αναδρομή): Πρόοδος Δεκεμβρίου 2026, Σειρά 8, Θέμα 1 · ★★☆ · trace · `exam-2026-midterm-ex8-q1`
 
-### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α11.23)
+### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α11.25)
 
-- <a id="a11-23"></a>**[Α11.23](../../questions/interview/interview-11-functions-factorial-recursive.md)** Αναδρομικό παραγοντικό: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-11-functions-factorial-recursive`
+- <a id="a11-25"></a>**[Α11.25](../../questions/interview/interview-11-functions-factorial-recursive.md)** Αναδρομικό παραγοντικό: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-11-functions-factorial-recursive`
 
 ### Σχετικές ασκήσεις από άλλα κεφάλαια
 
+- **[Α6.21](../../questions/exams/exam-2026-midterm-ex1-q2.md)** Δυαδική αναπαράσταση: Πρόοδος Δεκεμβρίου 2026, Σειρά 1, Θέμα 2 · ★☆☆ · programming · `exam-2026-midterm-ex1-q2`
 - **[Α10.15](../../questions/labs/lab-lab06-judgement.md)** Πίνακες και συναρτήσεις: Εργαστήριο 6, Άσκηση 4 · ★☆☆ · programming · `lab-lab06-judgement`
 - **[Α10.14](../../questions/slides/slides-lec10-scanf-no-ampersand.md)** scanf χωρίς &: Διάλεξη 10, διαφάνεια 11 · ★★☆ · debug · `slides-lec10-scanf-no-ampersand`
 - **[Α12.7](../../questions/slides/slides-lec12-pointer-copy-loop.md)** Περιεχόμενα του x μετά από βρόχο με δείκτη: Διάλεξη 12, διαφάνεια 25 · ★★☆ · trace · `slides-lec12-pointer-copy-loop`

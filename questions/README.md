@@ -207,11 +207,12 @@
 
 - **[Α5.8](../questions/labs/lab-lab03-birthdate.md)** Υπολογισμός ημέρας μίας δεδομένης ημερομηνίας: Εργαστήριο 3, Άσκηση 3 · ★☆☆ · programming · `lab-lab03-birthdate`
 
-### Θέματα εξετάσεων (Α5.9–Α5.11)
+### Θέματα εξετάσεων (Α5.9–Α5.12)
 
 - **[Α5.9](../questions/exams/exam-2025-jan-q1.md)** Mystery: Εξέταση Ιανουαρίου 2025, Θέμα 1 · ★☆☆ · trace · `exam-2025-jan-q1`
 - **[Α5.10](../questions/exams/exam-2026-jan-q1.md)** Mystery: Εξέταση Ιανουαρίου 2026, Θέμα 1 · ★☆☆ · trace · `exam-2026-jan-q1`
 - **[Α5.11](../questions/exams/exam-2026-jun-q1.md)** Η συνάρτηση mystery: Εξέταση Ιουνίου 2026, Θέμα 1 · ★☆☆ · trace · `exam-2026-jun-q1`
+- **[Α5.12](../questions/exams/exam-2026-midterm-ex5-q1.md)** Mystery (|| και &&): Πρόοδος Δεκεμβρίου 2026, Σειρά 5, Θέμα 1 · ★★☆ · trace · `exam-2026-midterm-ex5-q1`
 
 ## [Κεφάλαιο 6: Εντολές και Ροή Ελέγχου](../chapters/06-control-flow/)
 
@@ -251,32 +252,35 @@
 - **[Α6.14](../questions/homework/hw-2023-hw0-collatz.md)** Η εικασία Collatz: Εργασία 0 (2023-24), Άσκηση 3 · ★★☆ · programming · `hw-2023-hw0-collatz`
 - **[Α6.15](../questions/homework/hw-2025-hw0-aliquot.md)** Οι Ακολουθίες Aliquot: Εργασία 0 (2025-26), Άσκηση 3 · ★★☆ · programming · `hw-2025-hw0-aliquot`
 
-### Θέματα εξετάσεων (Α6.16–Α6.26)
+### Θέματα εξετάσεων (Α6.16–Α6.29)
 
 - **[Α6.16](../questions/exams/exam-2023-fall-ex6-q1.md)** Μέγιστος Κοινός Διαιρέτης: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #6 (Crypto Themed), Θέμα 1 · ★☆☆ · programming · `exam-2023-fall-ex6-q1`
 - **[Α6.17](../questions/exams/exam-2024-dec-q1.md)** Προσεγγίζοντας το π: Κατατακτήριες Δεκεμβρίου 2024, Θέμα 1 · ★☆☆ · programming · `exam-2024-dec-q1`
 - **[Α6.18](../questions/exams/exam-2025-dec-q1.md)** Μια Μονάδα την Φορά - leibniz: Κατατακτήριες Δεκεμβρίου 2025, Θέμα 1 · ★☆☆ · programming · `exam-2025-dec-q1`
 - **[Α6.19](../questions/exams/exam-2025-sep-q1.md)** Mystery: Εξέταση Σεπτεμβρίου 2025, Θέμα 1 · ★☆☆ · trace · `exam-2025-sep-q1`
-- **[Α6.20](../questions/exams/exam-2026-sep-q1.md)** Mystery: Εξέταση Σεπτεμβρίου 2026, Θέμα 1 · ★☆☆ · trace · `exam-2026-sep-q1`
-- **[Α6.21](../questions/exams/exam-2023-dec-q1.md)** Κάντο όπως ο Βιετά: Κατατακτήριες Δεκεμβρίου 2023, Θέμα 1 · ★★☆ · programming · `exam-2023-dec-q1`
-- **[Α6.22](../questions/exams/exam-2023-fall-ex10-q2.md)** Ασημένιο Κλάσμα: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #10, Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex10-q2`
-- **[Α6.23](../questions/exams/exam-2023-fall-ex13-q1.md)** Κάντο όπως ο Βιετά: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #13, Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex13-q1`
-- **[Α6.24](../questions/exams/exam-2023-fall-ex15-q2.md)** Τυπώνοντας τον Πίνακα ASCII: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #15, Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex15-q2`
-- **[Α6.25](../questions/exams/exam-2023-fall-ex9-q2.md)** Πετυχαίνοντας τον Στόχο: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #9, Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex9-q2`
-- **[Α6.26](../questions/exams/exam-2026-jan-q3.md)** Εύρεση Πρώτων Παραγόντων - factor: Εξέταση Ιανουαρίου 2026, Θέμα 3 · ★★☆ · programming · `exam-2026-jan-q3`
+- **[Α6.20](../questions/exams/exam-2026-midterm-ex1-q1.md)** Mystery (switch): Πρόοδος Δεκεμβρίου 2026, Σειρά 1, Θέμα 1 · ★☆☆ · trace · `exam-2026-midterm-ex1-q1`
+- **[Α6.21](../questions/exams/exam-2026-midterm-ex1-q2.md)** Δυαδική αναπαράσταση: Πρόοδος Δεκεμβρίου 2026, Σειρά 1, Θέμα 2 · ★☆☆ · programming · `exam-2026-midterm-ex1-q2`
+- **[Α6.22](../questions/exams/exam-2026-midterm-ex3-q2.md)** Πρώτοι αριθμοί: Πρόοδος Δεκεμβρίου 2026, Σειρά 3, Θέμα 2 · ★☆☆ · programming · `exam-2026-midterm-ex3-q2`
+- **[Α6.23](../questions/exams/exam-2026-sep-q1.md)** Mystery: Εξέταση Σεπτεμβρίου 2026, Θέμα 1 · ★☆☆ · trace · `exam-2026-sep-q1`
+- **[Α6.24](../questions/exams/exam-2023-dec-q1.md)** Κάντο όπως ο Βιετά: Κατατακτήριες Δεκεμβρίου 2023, Θέμα 1 · ★★☆ · programming · `exam-2023-dec-q1`
+- **[Α6.25](../questions/exams/exam-2023-fall-ex10-q2.md)** Ασημένιο Κλάσμα: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #10, Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex10-q2`
+- **[Α6.26](../questions/exams/exam-2023-fall-ex13-q1.md)** Κάντο όπως ο Βιετά: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #13, Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex13-q1`
+- **[Α6.27](../questions/exams/exam-2023-fall-ex15-q2.md)** Τυπώνοντας τον Πίνακα ASCII: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #15, Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex15-q2`
+- **[Α6.28](../questions/exams/exam-2023-fall-ex9-q2.md)** Πετυχαίνοντας τον Στόχο: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #9, Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex9-q2`
+- **[Α6.29](../questions/exams/exam-2026-jan-q3.md)** Εύρεση Πρώτων Παραγόντων - factor: Εξέταση Ιανουαρίου 2026, Θέμα 3 · ★★☆ · programming · `exam-2026-jan-q3`
 
-### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α6.27–Α6.36)
+### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α6.30–Α6.39)
 
-- **[Α6.27](../questions/interview/interview-06-control-digit-count.md)** Πλήθος ψηφίων: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-control-digit-count`
-- **[Α6.28](../questions/interview/interview-06-control-digit-sum.md)** Άθροισμα ψηφίων: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-control-digit-sum`
-- **[Α6.29](../questions/interview/interview-06-control-gcd-lcm.md)** ΜΚΔ και ΕΚΠ: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-control-gcd-lcm`
-- **[Α6.30](../questions/interview/interview-06-control-is-prime.md)** Πρώτος αριθμός: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-control-is-prime`
-- **[Α6.31](../questions/interview/interview-06-control-palindrome-number.md)** Παλίνδρομος αριθμός: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-control-palindrome-number`
-- **[Α6.32](../questions/interview/interview-06-control-times-table.md)** Προπαίδεια σε στήλες: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-control-times-table`
-- **[Α6.33](../questions/interview/interview-06-functions-fib-iterative.md)** Αριθμοί Fibonacci: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-functions-fib-iterative`
-- **[Α6.34](../questions/interview/interview-06-operators-bit-set.md)** Πλήθος bits που είναι 1: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-operators-bit-set`
-- **[Α6.35](../questions/interview/interview-06-operators-even-parity.md)** Άρτια ισοτιμία bits: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-operators-even-parity`
-- **[Α6.36](../questions/interview/interview-06-operators-msb-pos.md)** Θέση του υψηλότερου bit: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-operators-msb-pos`
+- **[Α6.30](../questions/interview/interview-06-control-digit-count.md)** Πλήθος ψηφίων: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-control-digit-count`
+- **[Α6.31](../questions/interview/interview-06-control-digit-sum.md)** Άθροισμα ψηφίων: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-control-digit-sum`
+- **[Α6.32](../questions/interview/interview-06-control-gcd-lcm.md)** ΜΚΔ και ΕΚΠ: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-control-gcd-lcm`
+- **[Α6.33](../questions/interview/interview-06-control-is-prime.md)** Πρώτος αριθμός: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-control-is-prime`
+- **[Α6.34](../questions/interview/interview-06-control-palindrome-number.md)** Παλίνδρομος αριθμός: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-control-palindrome-number`
+- **[Α6.35](../questions/interview/interview-06-control-times-table.md)** Προπαίδεια σε στήλες: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-control-times-table`
+- **[Α6.36](../questions/interview/interview-06-functions-fib-iterative.md)** Αριθμοί Fibonacci: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-functions-fib-iterative`
+- **[Α6.37](../questions/interview/interview-06-operators-bit-set.md)** Πλήθος bits που είναι 1: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-operators-bit-set`
+- **[Α6.38](../questions/interview/interview-06-operators-even-parity.md)** Άρτια ισοτιμία bits: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-operators-even-parity`
+- **[Α6.39](../questions/interview/interview-06-operators-msb-pos.md)** Θέση του υψηλότερου bit: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-06-operators-msb-pos`
 
 ## [Κεφάλαιο 7: Επίλυση Προβλημάτων](../chapters/07-problem-solving/)
 
@@ -360,7 +364,7 @@
 - **[Α9.16](../questions/homework/hw-2024-hw0-trolley.md)** Το Πρόβλημα του Τρόλεϊ (trolley): Εργασία 0 (2024-25), Άσκηση 3 · ★★☆ · programming · `hw-2024-hw0-trolley`
 - **[Α9.17](../questions/homework/hw-2025-hw1-soundwave.md)** Επεξεργασία Ήχου (soundwave): Εργασία 1 (2025-26), Άσκηση 1 · ★★★ · programming · `hw-2025-hw1-soundwave`
 
-### Θέματα εξετάσεων (Α9.18–Α9.31)
+### Θέματα εξετάσεων (Α9.18–Α9.38)
 
 - **[Α9.18](../questions/exams/exam-2023-fall-ex0-q1.md)** Ραβασάκι: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #0 (Valentine's Themed), Θέμα 1 · ★☆☆ · programming · `exam-2023-fall-ex0-q1`
 - **[Α9.19](../questions/exams/exam-2023-fall-ex1-q1.md)** Δεκαεξαδικοί: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #1 (Coreutils Themed), Θέμα 1 · ★☆☆ · programming · `exam-2023-fall-ex1-q1`
@@ -370,16 +374,23 @@
 - **[Α9.23](../questions/exams/exam-2023-fall-ex6-q2.md)** Μήνυμα από τον Καίσαρα: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #6 (Crypto Themed), Θέμα 2 · ★☆☆ · programming · `exam-2023-fall-ex6-q2`
 - **[Α9.24](../questions/exams/exam-2023-fall-ex7-q1.md)** Ανάβεις Φωτιές: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #7 (Star Wars Themed), Θέμα 1 · ★☆☆ · programming · `exam-2023-fall-ex7-q1`
 - **[Α9.25](../questions/exams/exam-2024-jul-q1.md)** ASCII Encoding: Εξέταση Ιουλίου 2024, Θέμα 1 · ★☆☆ · programming · `exam-2024-jul-q1`
-- **[Α9.26](../questions/exams/exam-2023-fall-ex10-q1.md)** Αφαίρεση Μη Λατινικών Χαρακτήρων: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #10, Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex10-q1`
-- **[Α9.27](../questions/exams/exam-2023-fall-ex11-q1.md)** Αναζητώντας τον Blinky: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #11, Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex11-q1`
-- **[Α9.28](../questions/exams/exam-2023-fall-ex2-q1.md)** Pikaκίστικα: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #2 (Pokémon Themed), Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex2-q1`
-- **[Α9.29](../questions/exams/exam-2023-fall-ex3-q1.md)** Προσθήκη Νιφάδων: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #3 (Frozen Themed), Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex3-q1`
-- **[Α9.30](../questions/exams/exam-2023-fall-ex8-q2.md)** Αποκωδικοποίηση: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #8, Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex8-q2`
-- **[Α9.31](../questions/exams/exam-2024-sep-q4.md)** Μετρητής λέξεων: Εξέταση Σεπτεμβρίου 2024, Θέμα 4 · ★★☆ · programming · `exam-2024-sep-q4`
+- **[Α9.26](../questions/exams/exam-2026-midterm-ex2-q2.md)** Αποχρώσεις του γκρι: Πρόοδος Δεκεμβρίου 2026, Σειρά 2, Θέμα 2 · ★☆☆ · programming · `exam-2026-midterm-ex2-q2`
+- **[Α9.27](../questions/exams/exam-2026-midterm-ex4-q2.md)** Το φωτεινότερο σημείο: Πρόοδος Δεκεμβρίου 2026, Σειρά 4, Θέμα 2 · ★☆☆ · programming · `exam-2026-midterm-ex4-q2`
+- **[Α9.28](../questions/exams/exam-2026-midterm-ex6-q2.md)** Φωτεινά εικονοστοιχεία: Πρόοδος Δεκεμβρίου 2026, Σειρά 6, Θέμα 2 · ★☆☆ · programming · `exam-2026-midterm-ex6-q2`
+- **[Α9.29](../questions/exams/exam-2026-midterm-ex8-q2.md)** Φωτεινότητα ανά γραμμή: Πρόοδος Δεκεμβρίου 2026, Σειρά 8, Θέμα 2 · ★☆☆ · programming · `exam-2026-midterm-ex8-q2`
+- **[Α9.30](../questions/exams/exam-2023-fall-ex10-q1.md)** Αφαίρεση Μη Λατινικών Χαρακτήρων: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #10, Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex10-q1`
+- **[Α9.31](../questions/exams/exam-2023-fall-ex11-q1.md)** Αναζητώντας τον Blinky: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #11, Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex11-q1`
+- **[Α9.32](../questions/exams/exam-2023-fall-ex2-q1.md)** Pikaκίστικα: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #2 (Pokémon Themed), Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex2-q1`
+- **[Α9.33](../questions/exams/exam-2023-fall-ex3-q1.md)** Προσθήκη Νιφάδων: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #3 (Frozen Themed), Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex3-q1`
+- **[Α9.34](../questions/exams/exam-2023-fall-ex8-q2.md)** Αποκωδικοποίηση: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #8, Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex8-q2`
+- **[Α9.35](../questions/exams/exam-2024-sep-q4.md)** Μετρητής λέξεων: Εξέταση Σεπτεμβρίου 2024, Θέμα 4 · ★★☆ · programming · `exam-2024-sep-q4`
+- **[Α9.36](../questions/exams/exam-2026-midterm-ex3-q1.md)** Η scanf όταν αποτυγχάνει: Πρόοδος Δεκεμβρίου 2026, Σειρά 3, Θέμα 1 · ★★☆ · trace · `exam-2026-midterm-ex3-q1`
+- **[Α9.37](../questions/exams/exam-2026-midterm-ex7-q3.md)** Αφαίρεση σχολίων: Πρόοδος Δεκεμβρίου 2026, Σειρά 7, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex7-q3`
+- **[Α9.38](../questions/exams/exam-2026-midterm-ex8-q3.md)** Αρίθμηση γραμμών: Πρόοδος Δεκεμβρίου 2026, Σειρά 8, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex8-q3`
 
-### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α9.32)
+### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α9.39)
 
-- **[Α9.32](../questions/interview/interview-09-io-capitalize.md)** Μετατροπή σε κεφαλαία: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-09-io-capitalize`
+- **[Α9.39](../questions/interview/interview-09-io-capitalize.md)** Μετατροπή σε κεφαλαία: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-09-io-capitalize`
 
 ## [Κεφάλαιο 10: Πίνακες](../chapters/10-arrays/)
 
@@ -419,7 +430,7 @@
 - **[Α10.16](../questions/labs/lab-lab06-sieve.md)** Το κόσκινο του Ερατοσθένη: Εργαστήριο 6, Άσκηση 2 · ★☆☆ · programming · `lab-lab06-sieve`
 - **[Α10.17](../questions/labs/lab-lab07-my_prog.md)** Εντοπισμός σφάλματος μνήμης με τον gdb: Εργαστήριο 7, Άσκηση 6 · ★☆☆ · debug · `lab-lab07-my_prog`
 
-### Θέματα εξετάσεων (Α10.18–Α10.24)
+### Θέματα εξετάσεων (Α10.18–Α10.25)
 
 - **[Α10.18](../questions/exams/exam-2023-fall-ex5-q1.md)** Αναποδογύρισμα: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #5 (HP Themed), Θέμα 1 · ★☆☆ · programming · `exam-2023-fall-ex5-q1`
 - **[Α10.19](../questions/exams/exam-2026-sep-q2.md)** Η συνάρτηση cons: Εξέταση Σεπτεμβρίου 2026, Θέμα 2 · ★☆☆ · trace · `exam-2026-sep-q2`
@@ -428,15 +439,16 @@
 - **[Α10.22](../questions/exams/exam-2023-fall-ex4-q1.md)** Αναγράμματα: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #4 (Rick Astley Themed), Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex4-q1`
 - **[Α10.23](../questions/exams/exam-2023-fall-ex5-q2.md)** Μαγικό Ζευγάρι: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #5 (HP Themed), Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex5-q2`
 - **[Α10.24](../questions/exams/exam-2026-jun-q2.md)** Η συνάρτηση paws: Εξέταση Ιουνίου 2026, Θέμα 2 · ★★☆ · debug · `exam-2026-jun-q2`
+- **[Α10.25](../questions/exams/exam-2026-midterm-ex5-q2.md)** Μέγιστο κέρδος: Πρόοδος Δεκεμβρίου 2026, Σειρά 5, Θέμα 2 · ★★☆ · programming · `exam-2026-midterm-ex5-q2`
 
-### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α10.25–Α10.30)
+### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α10.26–Α10.31)
 
-- **[Α10.25](../questions/interview/interview-10-arrays-array-sum.md)** Άθροισμα πίνακα: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-arrays-array-sum`
-- **[Α10.26](../questions/interview/interview-10-arrays-max-distance.md)** Μέγιστη απόσταση διαδοχικών στοιχείων: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-arrays-max-distance`
-- **[Α10.27](../questions/interview/interview-10-arrays-max-element.md)** Μέγιστο και δεύτερο μεγαλύτερο στοιχείο: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-arrays-max-element`
-- **[Α10.28](../questions/interview/interview-10-arrays-opposite.md)** Αντίθετα στοιχεία: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-arrays-opposite`
-- **[Α10.29](../questions/interview/interview-10-control-freq-dig.md)** Συχνότητες ψηφίων: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-control-freq-dig`
-- **[Α10.30](../questions/interview/interview-10-io-read-token.md)** Διάβασμα μέχρι την τελεία: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-io-read-token`
+- **[Α10.26](../questions/interview/interview-10-arrays-array-sum.md)** Άθροισμα πίνακα: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-arrays-array-sum`
+- **[Α10.27](../questions/interview/interview-10-arrays-max-distance.md)** Μέγιστη απόσταση διαδοχικών στοιχείων: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-arrays-max-distance`
+- **[Α10.28](../questions/interview/interview-10-arrays-max-element.md)** Μέγιστο και δεύτερο μεγαλύτερο στοιχείο: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-arrays-max-element`
+- **[Α10.29](../questions/interview/interview-10-arrays-opposite.md)** Αντίθετα στοιχεία: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-arrays-opposite`
+- **[Α10.30](../questions/interview/interview-10-control-freq-dig.md)** Συχνότητες ψηφίων: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-control-freq-dig`
+- **[Α10.31](../questions/interview/interview-10-io-read-token.md)** Διάβασμα μέχρι την τελεία: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-io-read-token`
 
 ## [Κεφάλαιο 11: Δείκτες και Αναδρομή](../chapters/11-pointers-recursion/)
 
@@ -487,13 +499,15 @@
 - **[Α11.20](../questions/homework/hw-2023-hw1-flawless.md)** Άψογα Τετράγωνα (Bonus): Εργασία 1 (2023-24), Άσκηση 3 (Bonus) · ★★★ · programming · `hw-2023-hw1-flawless`
 - **[Α11.21](../questions/homework/hw-2024-hw1-rsa.md)** Ο Αλγόριθμος RSA (rsa): Εργασία 1 (2024-25), Άσκηση 2 · ★★★ · programming · `hw-2024-hw1-rsa`
 
-### Θέματα εξετάσεων (Α11.22)
+### Θέματα εξετάσεων (Α11.22–Α11.24)
 
 - **[Α11.22](../questions/exams/exam-2026-jan-q6.md)** Ο Στέργιος Ξαναχτυπά: Εξέταση Ιανουαρίου 2026, Θέμα 6 · ★☆☆ · trace · `exam-2026-jan-q6`
+- **[Α11.23](../questions/exams/exam-2026-midterm-ex2-q1.md)** Η συνάρτηση echo: Πρόοδος Δεκεμβρίου 2026, Σειρά 2, Θέμα 1 · ★☆☆ · trace · `exam-2026-midterm-ex2-q1`
+- **[Α11.24](../questions/exams/exam-2026-midterm-ex8-q1.md)** Mystery (αναδρομή): Πρόοδος Δεκεμβρίου 2026, Σειρά 8, Θέμα 1 · ★★☆ · trace · `exam-2026-midterm-ex8-q1`
 
-### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α11.23)
+### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α11.25)
 
-- **[Α11.23](../questions/interview/interview-11-functions-factorial-recursive.md)** Αναδρομικό παραγοντικό: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-11-functions-factorial-recursive`
+- **[Α11.25](../questions/interview/interview-11-functions-factorial-recursive.md)** Αναδρομικό παραγοντικό: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-11-functions-factorial-recursive`
 
 ## [Κεφάλαιο 12: Δείκτες και Πίνακες](../chapters/12-pointers-arrays/)
 
@@ -530,7 +544,7 @@
 
 - **[Α12.12](../questions/homework/hw-2023-hw2-fauxtoshop.md)** FauxtoShop: περιστροφή εικόνας BMP: Εργασία 2 (2023-24), Άσκηση 1 · ★★★ · programming · `hw-2023-hw2-fauxtoshop`
 
-### Θέματα εξετάσεων (Α12.13–Α12.22)
+### Θέματα εξετάσεων (Α12.13–Α12.23)
 
 - **[Α12.13](../questions/exams/exam-2023-fall-ex13-q2.md)** Αλλαγή Τέρματος: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #13, Θέμα 2 · ★☆☆ · programming · `exam-2023-fall-ex13-q2`
 - **[Α12.14](../questions/exams/exam-2023-fall-ex2-q2.md)** Τουρνουά: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #2 (Pokémon Themed), Θέμα 2 · ★☆☆ · programming · `exam-2023-fall-ex2-q2`
@@ -541,7 +555,8 @@
 - **[Α12.19](../questions/exams/exam-2023-fall-ex9-q3.md)** Πολύτιμοι Πίνακες: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #9, Θέμα 3 · ★★☆ · programming · `exam-2023-fall-ex9-q3`
 - **[Α12.20](../questions/exams/exam-2024-jul-q2.md)** Στατιστικές: Εξέταση Ιουλίου 2024, Θέμα 2 · ★★☆ · programming · `exam-2024-jul-q2`
 - **[Α12.21](../questions/exams/exam-2025-jan-q3.md)** Κινούμενος Μέσος Όρος - sma: Εξέταση Ιανουαρίου 2025, Θέμα 3 · ★★☆ · programming · `exam-2025-jan-q3`
-- **[Α12.22](../questions/exams/exam-2026-sep-q3.md)** Το μεγαλύτερο άλμα - polevault: Εξέταση Σεπτεμβρίου 2026, Θέμα 3 · ★★☆ · programming · `exam-2026-sep-q3`
+- **[Α12.22](../questions/exams/exam-2026-midterm-ex4-q1.md)** Δείκτες και ++: Πρόοδος Δεκεμβρίου 2026, Σειρά 4, Θέμα 1 · ★★☆ · trace · `exam-2026-midterm-ex4-q1`
+- **[Α12.23](../questions/exams/exam-2026-sep-q3.md)** Το μεγαλύτερο άλμα - polevault: Εξέταση Σεπτεμβρίου 2026, Θέμα 3 · ★★☆ · programming · `exam-2026-sep-q3`
 
 ## [Κεφάλαιο 13: Μνήμη](../chapters/13-memory/)
 
@@ -619,7 +634,7 @@
 
 - **[Α14.10](../questions/homework/hw-2024-hw2-jason.md)** Το Δικό σου Chatbot (jason): Εργασία 2 (2024-25), Άσκηση 3 · ★★★ · programming · `hw-2024-hw2-jason`
 
-### Θέματα εξετάσεων (Α14.11–Α14.22)
+### Θέματα εξετάσεων (Α14.11–Α14.30)
 
 - **[Α14.11](../questions/exams/exam-2025-jan-q2.md)** Η συνάρτηση dog: Εξέταση Ιανουαρίου 2025, Θέμα 2 · ★☆☆ · trace · `exam-2025-jan-q2`
 - **[Α14.12](../questions/exams/exam-2025-sep-q2.md)** Η συνάρτηση transform: Εξέταση Σεπτεμβρίου 2025, Θέμα 2 · ★☆☆ · trace · `exam-2025-sep-q2`
@@ -632,15 +647,23 @@
 - **[Α14.19](../questions/exams/exam-2023-fall-ex4-q2.md)** Τα Πάνω Κάτω: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #4 (Rick Astley Themed), Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex4-q2`
 - **[Α14.20](../questions/exams/exam-2023-fall-ex6-q3.md)** Σπάσε το PIN: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #6 (Crypto Themed), Θέμα 3 · ★★☆ · programming · `exam-2023-fall-ex6-q3`
 - **[Α14.21](../questions/exams/exam-2025-jan-q5.md)** Συνένωση Αλφαριθμητικών - join: Εξέταση Ιανουαρίου 2025, Θέμα 5 · ★★☆ · programming · `exam-2025-jan-q5`
-- **[Α14.22](../questions/exams/exam-2023-fall-ex5-q4.md)** Μεταμορφώσιμες Προτάσεις: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #5 (HP Themed), Θέμα 4 · ★★★ · programming · `exam-2023-fall-ex5-q4`
+- **[Α14.22](../questions/exams/exam-2026-midterm-ex1-q3.md)** Αφαίρεση χαρακτήρα: Πρόοδος Δεκεμβρίου 2026, Σειρά 1, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex1-q3`
+- **[Α14.23](../questions/exams/exam-2026-midterm-ex2-q3.md)** Μέτρηση λέξεων: Πρόοδος Δεκεμβρίου 2026, Σειρά 2, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex2-q3`
+- **[Α14.24](../questions/exams/exam-2026-midterm-ex3-q3.md)** Αναγραμματισμοί: Πρόοδος Δεκεμβρίου 2026, Σειρά 3, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex3-q3`
+- **[Α14.25](../questions/exams/exam-2026-midterm-ex4-q3.md)** Ισορροπημένες παρενθέσεις: Πρόοδος Δεκεμβρίου 2026, Σειρά 4, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex4-q3`
+- **[Α14.26](../questions/exams/exam-2026-midterm-ex5-q3.md)** Η δική σας strcmp: Πρόοδος Δεκεμβρίου 2026, Σειρά 5, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex5-q3`
+- **[Α14.27](../questions/exams/exam-2026-midterm-ex6-q1.md)** Mystery (static): Πρόοδος Δεκεμβρίου 2026, Σειρά 6, Θέμα 1 · ★★☆ · trace · `exam-2026-midterm-ex6-q1`
+- **[Α14.28](../questions/exams/exam-2026-midterm-ex6-q3.md)** Αφαίρεση κενών από τα άκρα: Πρόοδος Δεκεμβρίου 2026, Σειρά 6, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex6-q3`
+- **[Α14.29](../questions/exams/exam-2026-midterm-ex7-q1.md)** Η συνάρτηση clone: Πρόοδος Δεκεμβρίου 2026, Σειρά 7, Θέμα 1 · ★★☆ · debug · `exam-2026-midterm-ex7-q1`
+- **[Α14.30](../questions/exams/exam-2023-fall-ex5-q4.md)** Μεταμορφώσιμες Προτάσεις: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #5 (HP Themed), Θέμα 4 · ★★★ · programming · `exam-2023-fall-ex5-q4`
 
-### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α14.23–Α14.27)
+### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α14.31–Α14.35)
 
-- **[Α14.23](../questions/interview/interview-14-arrays-concat-string.md)** Συνένωση strings: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-14-arrays-concat-string`
-- **[Α14.24](../questions/interview/interview-14-arrays-freq-letter.md)** Συχνότητες γραμμάτων: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-14-arrays-freq-letter`
-- **[Α14.25](../questions/interview/interview-14-arrays-mystrcpy.md)** Η δική σας strcpy: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-14-arrays-mystrcpy`
-- **[Α14.26](../questions/interview/interview-14-arrays-mystrlen.md)** Η δική σας strlen: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-14-arrays-mystrlen`
-- **[Α14.27](../questions/interview/interview-14-arrays-reverse-string.md)** Αντιστροφή string: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-14-arrays-reverse-string`
+- **[Α14.31](../questions/interview/interview-14-arrays-concat-string.md)** Συνένωση strings: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-14-arrays-concat-string`
+- **[Α14.32](../questions/interview/interview-14-arrays-freq-letter.md)** Συχνότητες γραμμάτων: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-14-arrays-freq-letter`
+- **[Α14.33](../questions/interview/interview-14-arrays-mystrcpy.md)** Η δική σας strcpy: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-14-arrays-mystrcpy`
+- **[Α14.34](../questions/interview/interview-14-arrays-mystrlen.md)** Η δική σας strlen: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-14-arrays-mystrlen`
+- **[Α14.35](../questions/interview/interview-14-arrays-reverse-string.md)** Αντιστροφή string: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-14-arrays-reverse-string`
 
 ## [Κεφάλαιο 15: Πολυπλοκότητα και Προεπεξεργαστής](../chapters/15-complexity-preprocessor/)
 
@@ -755,16 +778,17 @@
 - **[Α17.8](../questions/slides/slides-lec17-binary-search-bug.md)** Το σφάλμα της δυαδικής αναζήτησης: Διάλεξη 17: Δυαδική Αναζήτηση και Ταξινόμηση, διαφάνεια 16 · ★★☆ · debug · `slides-lec17-binary-search-bug`
 - **[Α17.9](../questions/slides/slides-lec17-guess-100.md)** Ο γρίφος του κρυμμένου αριθμού: Διάλεξη 17: Δυαδική Αναζήτηση και Ταξινόμηση, διαφάνεια 5 · ★★☆ · short-answer · `slides-lec17-guess-100`
 
-### Θέματα εξετάσεων (Α17.10–Α17.13)
+### Θέματα εξετάσεων (Α17.10–Α17.14)
 
 - **[Α17.10](../questions/exams/exam-2024-sep-q2.md)** Η συνάρτηση what: Εξέταση Σεπτεμβρίου 2024, Θέμα 2 · ★☆☆ · trace · `exam-2024-sep-q2`
 - **[Α17.11](../questions/exams/exam-2023-fall-ex10-q4.md)** Πλησιάζοντας στον Στόχο: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #10, Θέμα 4 · ★★☆ · programming · `exam-2023-fall-ex10-q4`
 - **[Α17.12](../questions/exams/exam-2024-sep-q3.md)** Εύρεση μηδενός σε πίνακα: Εξέταση Σεπτεμβρίου 2024, Θέμα 3 · ★★☆ · programming · `exam-2024-sep-q3`
 - **[Α17.13](../questions/exams/exam-2026-jan-q2.md)** Η συνάρτηση compute: Εξέταση Ιανουαρίου 2026, Θέμα 2 · ★★☆ · trace · `exam-2026-jan-q2`
+- **[Α17.14](../questions/exams/exam-2026-midterm-ex7-q2.md)** Ταξινόμηση 0, 1 και 2: Πρόοδος Δεκεμβρίου 2026, Σειρά 7, Θέμα 2 · ★★☆ · programming · `exam-2026-midterm-ex7-q2`
 
-### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α17.14)
+### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α17.15)
 
-- **[Α17.14](../questions/interview/interview-17-algorithms-popular-element.md)** Δημοφιλές στοιχείο: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-17-algorithms-popular-element`
+- **[Α17.15](../questions/interview/interview-17-algorithms-popular-element.md)** Δημοφιλές στοιχείο: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-17-algorithms-popular-element`
 
 ## [Κεφάλαιο 18: Ταξινόμηση και Δεδομένα Εισόδου #2](../chapters/18-sorting-input-2/)
 
