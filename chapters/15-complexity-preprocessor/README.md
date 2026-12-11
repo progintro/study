@@ -872,8 +872,17 @@ int main() {
 
 ### Σχετικές ασκήσεις από άλλα κεφάλαια
 
+- **[Α9.37](../../questions/exams/exam-2026-midterm-ex7-q3.md)** Αφαίρεση σχολίων: Πρόοδος Δεκεμβρίου 2026, Σειρά 7, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex7-q3`
+- **[Α9.38](../../questions/exams/exam-2026-midterm-ex8-q3.md)** Αρίθμηση γραμμών: Πρόοδος Δεκεμβρίου 2026, Σειρά 8, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex8-q3`
+- **[Α10.25](../../questions/exams/exam-2026-midterm-ex5-q2.md)** Μέγιστο κέρδος: Πρόοδος Δεκεμβρίου 2026, Σειρά 5, Θέμα 2 · ★★☆ · programming · `exam-2026-midterm-ex5-q2`
 - **[Α11.16](../../questions/labs/lab-lab05-fib.md)** Η ακολουθία Fibonacci: Εργαστήριο 5, Άσκηση 2 · ★★☆ · programming · `lab-lab05-fib`
 - **[Α14.21](../../questions/exams/exam-2025-jan-q5.md)** Συνένωση Αλφαριθμητικών - join: Εξέταση Ιανουαρίου 2025, Θέμα 5 · ★★☆ · programming · `exam-2025-jan-q5`
+- **[Α14.22](../../questions/exams/exam-2026-midterm-ex1-q3.md)** Αφαίρεση χαρακτήρα: Πρόοδος Δεκεμβρίου 2026, Σειρά 1, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex1-q3`
+- **[Α14.23](../../questions/exams/exam-2026-midterm-ex2-q3.md)** Μέτρηση λέξεων: Πρόοδος Δεκεμβρίου 2026, Σειρά 2, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex2-q3`
+- **[Α14.24](../../questions/exams/exam-2026-midterm-ex3-q3.md)** Αναγραμματισμοί: Πρόοδος Δεκεμβρίου 2026, Σειρά 3, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex3-q3`
+- **[Α14.25](../../questions/exams/exam-2026-midterm-ex4-q3.md)** Ισορροπημένες παρενθέσεις: Πρόοδος Δεκεμβρίου 2026, Σειρά 4, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex4-q3`
+- **[Α14.26](../../questions/exams/exam-2026-midterm-ex5-q3.md)** Η δική σας strcmp: Πρόοδος Δεκεμβρίου 2026, Σειρά 5, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex5-q3`
+- **[Α14.28](../../questions/exams/exam-2026-midterm-ex6-q3.md)** Αφαίρεση κενών από τα άκρα: Πρόοδος Δεκεμβρίου 2026, Σειρά 6, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex6-q3`
 - **[Α17.12](../../questions/exams/exam-2024-sep-q3.md)** Εύρεση μηδενός σε πίνακα: Εξέταση Σεπτεμβρίου 2024, Θέμα 3 · ★★☆ · programming · `exam-2024-sep-q3`
 - **[Α21.8](../../questions/exams/exam-2024-sep-q5.md)** Αντιστροφή λίστας: Εξέταση Σεπτεμβρίου 2024, Θέμα 5 · ★★☆ · programming · `exam-2024-sep-q5`
 - **[Α21.9](../../questions/exams/exam-2025-sep-q4.md)** Μεσαίο Στοιχείο Λίστας: Εξέταση Σεπτεμβρίου 2025, Θέμα 4 · ★★☆ · programming · `exam-2025-sep-q4`

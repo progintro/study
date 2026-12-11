@@ -628,6 +628,10 @@ switch (month) {
 
 ### Σχετικές ασκήσεις από άλλα κεφάλαια
 
+- **[Α9.26](../../questions/exams/exam-2026-midterm-ex2-q2.md)** Αποχρώσεις του γκρι: Πρόοδος Δεκεμβρίου 2026, Σειρά 2, Θέμα 2 · ★☆☆ · programming · `exam-2026-midterm-ex2-q2`
+- **[Α9.27](../../questions/exams/exam-2026-midterm-ex4-q2.md)** Το φωτεινότερο σημείο: Πρόοδος Δεκεμβρίου 2026, Σειρά 4, Θέμα 2 · ★☆☆ · programming · `exam-2026-midterm-ex4-q2`
+- **[Α9.28](../../questions/exams/exam-2026-midterm-ex6-q2.md)** Φωτεινά εικονοστοιχεία: Πρόοδος Δεκεμβρίου 2026, Σειρά 6, Θέμα 2 · ★☆☆ · programming · `exam-2026-midterm-ex6-q2`
+- **[Α9.29](../../questions/exams/exam-2026-midterm-ex8-q2.md)** Φωτεινότητα ανά γραμμή: Πρόοδος Δεκεμβρίου 2026, Σειρά 8, Θέμα 2 · ★☆☆ · programming · `exam-2026-midterm-ex8-q2`
 - **[Α9.15](../../questions/homework/hw-2023-hw2-coop.md)** Συνεργασία (Prisoner's Dilemma): Εργασία 2 (2023-24), Άσκηση 3 · ★★☆ · programming · `hw-2023-hw2-coop`
 - **[Α11.21](../../questions/homework/hw-2024-hw1-rsa.md)** Ο Αλγόριθμος RSA (rsa): Εργασία 1 (2024-25), Άσκηση 2 · ★★★ · programming · `hw-2024-hw1-rsa`
 - **[Α12.14](../../questions/exams/exam-2023-fall-ex2-q2.md)** Τουρνουά: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #2 (Pokémon Themed), Θέμα 2 · ★☆☆ · programming · `exam-2023-fall-ex2-q2`

@@ -12,16 +12,16 @@
 
 ## [Κεφάλαιο 6: Εντολές και Ροή Ελέγχου](../chapters/06-control-flow/) (10)
 
-- **[Α6.27](interview/interview-06-control-digit-count.md)** Πλήθος ψηφίων · ★☆☆ · `interview-06-control-digit-count`
-- **[Α6.28](interview/interview-06-control-digit-sum.md)** Άθροισμα ψηφίων · ★☆☆ · `interview-06-control-digit-sum`
-- **[Α6.29](interview/interview-06-control-gcd-lcm.md)** ΜΚΔ και ΕΚΠ · ★☆☆ · `interview-06-control-gcd-lcm`
-- **[Α6.30](interview/interview-06-control-is-prime.md)** Πρώτος αριθμός · ★☆☆ · `interview-06-control-is-prime`
-- **[Α6.31](interview/interview-06-control-palindrome-number.md)** Παλίνδρομος αριθμός · ★☆☆ · `interview-06-control-palindrome-number`
-- **[Α6.32](interview/interview-06-control-times-table.md)** Προπαίδεια σε στήλες · ★☆☆ · `interview-06-control-times-table`
-- **[Α6.33](interview/interview-06-functions-fib-iterative.md)** Αριθμοί Fibonacci · ★☆☆ · `interview-06-functions-fib-iterative`
-- **[Α6.34](interview/interview-06-operators-bit-set.md)** Πλήθος bits που είναι 1 · ★☆☆ · `interview-06-operators-bit-set`
-- **[Α6.35](interview/interview-06-operators-even-parity.md)** Άρτια ισοτιμία bits · ★☆☆ · `interview-06-operators-even-parity`
-- **[Α6.36](interview/interview-06-operators-msb-pos.md)** Θέση του υψηλότερου bit · ★☆☆ · `interview-06-operators-msb-pos`
+- **[Α6.30](interview/interview-06-control-digit-count.md)** Πλήθος ψηφίων · ★☆☆ · `interview-06-control-digit-count`
+- **[Α6.31](interview/interview-06-control-digit-sum.md)** Άθροισμα ψηφίων · ★☆☆ · `interview-06-control-digit-sum`
+- **[Α6.32](interview/interview-06-control-gcd-lcm.md)** ΜΚΔ και ΕΚΠ · ★☆☆ · `interview-06-control-gcd-lcm`
+- **[Α6.33](interview/interview-06-control-is-prime.md)** Πρώτος αριθμός · ★☆☆ · `interview-06-control-is-prime`
+- **[Α6.34](interview/interview-06-control-palindrome-number.md)** Παλίνδρομος αριθμός · ★☆☆ · `interview-06-control-palindrome-number`
+- **[Α6.35](interview/interview-06-control-times-table.md)** Προπαίδεια σε στήλες · ★☆☆ · `interview-06-control-times-table`
+- **[Α6.36](interview/interview-06-functions-fib-iterative.md)** Αριθμοί Fibonacci · ★☆☆ · `interview-06-functions-fib-iterative`
+- **[Α6.37](interview/interview-06-operators-bit-set.md)** Πλήθος bits που είναι 1 · ★☆☆ · `interview-06-operators-bit-set`
+- **[Α6.38](interview/interview-06-operators-even-parity.md)** Άρτια ισοτιμία bits · ★☆☆ · `interview-06-operators-even-parity`
+- **[Α6.39](interview/interview-06-operators-msb-pos.md)** Θέση του υψηλότερου bit · ★☆☆ · `interview-06-operators-msb-pos`
 
 ## [Κεφάλαιο 7: Επίλυση Προβλημάτων](../chapters/07-problem-solving/) (1)
 
@@ -29,20 +29,20 @@
 
 ## [Κεφάλαιο 9: Δεδομένα Εισόδου](../chapters/09-input/) (1)
 
-- **[Α9.32](interview/interview-09-io-capitalize.md)** Μετατροπή σε κεφαλαία · ★☆☆ · `interview-09-io-capitalize`
+- **[Α9.39](interview/interview-09-io-capitalize.md)** Μετατροπή σε κεφαλαία · ★☆☆ · `interview-09-io-capitalize`
 
 ## [Κεφάλαιο 10: Πίνακες](../chapters/10-arrays/) (6)
 
-- **[Α10.25](interview/interview-10-arrays-array-sum.md)** Άθροισμα πίνακα · ★☆☆ · `interview-10-arrays-array-sum`
-- **[Α10.26](interview/interview-10-arrays-max-distance.md)** Μέγιστη απόσταση διαδοχικών στοιχείων · ★☆☆ · `interview-10-arrays-max-distance`
-- **[Α10.27](interview/interview-10-arrays-max-element.md)** Μέγιστο και δεύτερο μεγαλύτερο στοιχείο · ★☆☆ · `interview-10-arrays-max-element`
-- **[Α10.28](interview/interview-10-arrays-opposite.md)** Αντίθετα στοιχεία · ★☆☆ · `interview-10-arrays-opposite`
-- **[Α10.29](interview/interview-10-control-freq-dig.md)** Συχνότητες ψηφίων · ★☆☆ · `interview-10-control-freq-dig`
-- **[Α10.30](interview/interview-10-io-read-token.md)** Διάβασμα μέχρι την τελεία · ★☆☆ · `interview-10-io-read-token`
+- **[Α10.26](interview/interview-10-arrays-array-sum.md)** Άθροισμα πίνακα · ★☆☆ · `interview-10-arrays-array-sum`
+- **[Α10.27](interview/interview-10-arrays-max-distance.md)** Μέγιστη απόσταση διαδοχικών στοιχείων · ★☆☆ · `interview-10-arrays-max-distance`
+- **[Α10.28](interview/interview-10-arrays-max-element.md)** Μέγιστο και δεύτερο μεγαλύτερο στοιχείο · ★☆☆ · `interview-10-arrays-max-element`
+- **[Α10.29](interview/interview-10-arrays-opposite.md)** Αντίθετα στοιχεία · ★☆☆ · `interview-10-arrays-opposite`
+- **[Α10.30](interview/interview-10-control-freq-dig.md)** Συχνότητες ψηφίων · ★☆☆ · `interview-10-control-freq-dig`
+- **[Α10.31](interview/interview-10-io-read-token.md)** Διάβασμα μέχρι την τελεία · ★☆☆ · `interview-10-io-read-token`
 
 ## [Κεφάλαιο 11: Δείκτες και Αναδρομή](../chapters/11-pointers-recursion/) (1)
 
-- **[Α11.23](interview/interview-11-functions-factorial-recursive.md)** Αναδρομικό παραγοντικό · ★☆☆ · `interview-11-functions-factorial-recursive`
+- **[Α11.25](interview/interview-11-functions-factorial-recursive.md)** Αναδρομικό παραγοντικό · ★☆☆ · `interview-11-functions-factorial-recursive`
 
 ## [Κεφάλαιο 13: Μνήμη](../chapters/13-memory/) (5)
 
@@ -54,11 +54,11 @@
 
 ## [Κεφάλαιο 14: Εμβέλεια, Μνήμη και Συμβολοσειρές](../chapters/14-scope-strings/) (5)
 
-- **[Α14.23](interview/interview-14-arrays-concat-string.md)** Συνένωση strings · ★☆☆ · `interview-14-arrays-concat-string`
-- **[Α14.24](interview/interview-14-arrays-freq-letter.md)** Συχνότητες γραμμάτων · ★☆☆ · `interview-14-arrays-freq-letter`
-- **[Α14.25](interview/interview-14-arrays-mystrcpy.md)** Η δική σας strcpy · ★☆☆ · `interview-14-arrays-mystrcpy`
-- **[Α14.26](interview/interview-14-arrays-mystrlen.md)** Η δική σας strlen · ★☆☆ · `interview-14-arrays-mystrlen`
-- **[Α14.27](interview/interview-14-arrays-reverse-string.md)** Αντιστροφή string · ★☆☆ · `interview-14-arrays-reverse-string`
+- **[Α14.31](interview/interview-14-arrays-concat-string.md)** Συνένωση strings · ★☆☆ · `interview-14-arrays-concat-string`
+- **[Α14.32](interview/interview-14-arrays-freq-letter.md)** Συχνότητες γραμμάτων · ★☆☆ · `interview-14-arrays-freq-letter`
+- **[Α14.33](interview/interview-14-arrays-mystrcpy.md)** Η δική σας strcpy · ★☆☆ · `interview-14-arrays-mystrcpy`
+- **[Α14.34](interview/interview-14-arrays-mystrlen.md)** Η δική σας strlen · ★☆☆ · `interview-14-arrays-mystrlen`
+- **[Α14.35](interview/interview-14-arrays-reverse-string.md)** Αντιστροφή string · ★☆☆ · `interview-14-arrays-reverse-string`
 
 ## [Κεφάλαιο 16: Επίλυση Προβλημάτων #2](../chapters/16-problem-solving-2/) (3)
 
@@ -68,4 +68,4 @@
 
 ## [Κεφάλαιο 17: Δυαδική Αναζήτηση και Ταξινόμηση](../chapters/17-binary-search-sorting/) (1)
 
-- **[Α17.14](interview/interview-17-algorithms-popular-element.md)** Δημοφιλές στοιχείο · ★☆☆ · `interview-17-algorithms-popular-element`
+- **[Α17.15](interview/interview-17-algorithms-popular-element.md)** Δημοφιλές στοιχείο · ★☆☆ · `interview-17-algorithms-popular-element`

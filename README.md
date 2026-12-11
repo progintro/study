@@ -108,14 +108,14 @@
       <td>5</td>
       <td><a href="chapters/05-operators-statements/">Τελεστές και Εντολές</a></td>
       <td>Τελεστές και παραστάσεις, Τελεστές bit, Προτεραιότητα και προσεταιριστικότητα, Τύποι δεδομένων, Εντολές, if / else / switch</td>
-      <td>14</td>
+      <td>15</td>
       <td><a href="downloads/05-operators-statements.pdf">PDF</a></td>
     </tr>
     <tr>
       <td>6</td>
       <td><a href="chapters/06-control-flow/">Εντολές και Ροή Ελέγχου</a></td>
       <td>Εντολές, if / else / switch, Βρόχοι (while, for, do-while), Ροή ελέγχου (break, continue, goto)</td>
-      <td>45</td>
+      <td>48</td>
       <td><a href="downloads/06-control-flow.pdf">PDF</a></td>
     </tr>
     <tr>
@@ -136,7 +136,7 @@
       <td>9</td>
       <td><a href="chapters/09-input/">Δεδομένα Εισόδου</a></td>
       <td>Είσοδος / έξοδος (printf, scanf, getchar), Έλεγχος και ανάγνωση εισόδου, Αριθμοί κινητής υποδιαστολής, Καλές πρακτικές</td>
-      <td>41</td>
+      <td>48</td>
       <td><a href="downloads/09-input.pdf">PDF</a></td>
     </tr>
   </tbody>
@@ -153,21 +153,21 @@
       <td>10</td>
       <td><a href="chapters/10-arrays/">Πίνακες</a></td>
       <td>Πίνακες, Είσοδος / έξοδος (printf, scanf, getchar), Έλεγχος και ανάγνωση εισόδου, Μοντέλο μνήμης (διευθύνσεις, στοίβα, σωρός), Συμβολοσειρές, Συναρτήσεις, Αναζήτηση (σειριακή, δυαδική), Απροσδιόριστη συμπεριφορά</td>
-      <td>40</td>
+      <td>41</td>
       <td><a href="downloads/10-arrays.pdf">PDF</a></td>
     </tr>
     <tr>
       <td>11</td>
       <td><a href="chapters/11-pointers-recursion/">Δείκτες και Αναδρομή</a></td>
       <td>Δείκτες, Αριθμητική δεικτών, Μοντέλο μνήμης (διευθύνσεις, στοίβα, σωρός), Πίνακες, Αναδρομή, Αναπαράσταση ακεραίων, υπερχείλιση</td>
-      <td>37</td>
+      <td>39</td>
       <td><a href="downloads/11-pointers-recursion.pdf">PDF</a></td>
     </tr>
     <tr>
       <td>12</td>
       <td><a href="chapters/12-pointers-arrays/">Δείκτες και Πίνακες</a></td>
       <td>Πίνακες, Πολυδιάστατοι πίνακες, Δείκτες, Αριθμητική δεικτών, Ορίσματα γραμμής εντολών (argc / argv), Δυναμική δέσμευση μνήμης (malloc / free), Μοντέλο μνήμης (διευθύνσεις, στοίβα, σωρός)</td>
-      <td>31</td>
+      <td>32</td>
       <td><a href="downloads/12-pointers-arrays.pdf">PDF</a></td>
     </tr>
     <tr>
@@ -181,7 +181,7 @@
       <td>14</td>
       <td><a href="chapters/14-scope-strings/">Εμβέλεια, Μνήμη και Συμβολοσειρές</a></td>
       <td>Εμβέλεια και χρόνος ζωής, Μοντέλο μνήμης (διευθύνσεις, στοίβα, σωρός), Συμβολοσειρές, Δείκτες, Αριθμητική δεικτών, Προτεραιότητα και προσεταιριστικότητα, Ορίσματα γραμμής εντολών (argc / argv)</td>
-      <td>35</td>
+      <td>43</td>
       <td><a href="downloads/14-scope-strings.pdf">PDF</a></td>
     </tr>
     <tr>
@@ -212,7 +212,7 @@
       <td>17</td>
       <td><a href="chapters/17-binary-search-sorting/">Δυαδική Αναζήτηση και Ταξινόμηση</a></td>
       <td>Αναζήτηση (σειριακή, δυαδική), Ταξινόμηση, Πολυπλοκότητα αλγορίθμων, Αναδρομή, Δείκτες</td>
-      <td>22</td>
+      <td>23</td>
       <td><a href="downloads/17-binary-search-sorting.pdf">PDF</a></td>
     </tr>
     <tr>

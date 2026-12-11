@@ -771,7 +771,7 @@ $0 \to 4 \to 47 \to 472$.
 - <a id="a10-16"></a>**[Α10.16](../../questions/labs/lab-lab06-sieve.md)** Το κόσκινο του Ερατοσθένη: Εργαστήριο 6, Άσκηση 2 · ★☆☆ · programming · `lab-lab06-sieve`
 - <a id="a10-17"></a>**[Α10.17](../../questions/labs/lab-lab07-my_prog.md)** Εντοπισμός σφάλματος μνήμης με τον gdb: Εργαστήριο 7, Άσκηση 6 · ★☆☆ · debug · `lab-lab07-my_prog`
 
-### Θέματα εξετάσεων (Α10.18–Α10.24)
+### Θέματα εξετάσεων (Α10.18–Α10.25)
 
 - <a id="a10-18"></a>**[Α10.18](../../questions/exams/exam-2023-fall-ex5-q1.md)** Αναποδογύρισμα: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #5 (HP Themed), Θέμα 1 · ★☆☆ · programming · `exam-2023-fall-ex5-q1`
 - <a id="a10-19"></a>**[Α10.19](../../questions/exams/exam-2026-sep-q2.md)** Η συνάρτηση cons: Εξέταση Σεπτεμβρίου 2026, Θέμα 2 · ★☆☆ · trace · `exam-2026-sep-q2`
@@ -780,15 +780,16 @@ $0 \to 4 \to 47 \to 472$.
 - <a id="a10-22"></a>**[Α10.22](../../questions/exams/exam-2023-fall-ex4-q1.md)** Αναγράμματα: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #4 (Rick Astley Themed), Θέμα 1 · ★★☆ · programming · `exam-2023-fall-ex4-q1`
 - <a id="a10-23"></a>**[Α10.23](../../questions/exams/exam-2023-fall-ex5-q2.md)** Μαγικό Ζευγάρι: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #5 (HP Themed), Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex5-q2`
 - <a id="a10-24"></a>**[Α10.24](../../questions/exams/exam-2026-jun-q2.md)** Η συνάρτηση paws: Εξέταση Ιουνίου 2026, Θέμα 2 · ★★☆ · debug · `exam-2026-jun-q2`
+- <a id="a10-25"></a>**[Α10.25](../../questions/exams/exam-2026-midterm-ex5-q2.md)** Μέγιστο κέρδος: Πρόοδος Δεκεμβρίου 2026, Σειρά 5, Θέμα 2 · ★★☆ · programming · `exam-2026-midterm-ex5-q2`
 
-### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α10.25–Α10.30)
+### Τράπεζα θεμάτων τεχνικής συνέντευξης (Α10.26–Α10.31)
 
-- <a id="a10-25"></a>**[Α10.25](../../questions/interview/interview-10-arrays-array-sum.md)** Άθροισμα πίνακα: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-arrays-array-sum`
-- <a id="a10-26"></a>**[Α10.26](../../questions/interview/interview-10-arrays-max-distance.md)** Μέγιστη απόσταση διαδοχικών στοιχείων: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-arrays-max-distance`
-- <a id="a10-27"></a>**[Α10.27](../../questions/interview/interview-10-arrays-max-element.md)** Μέγιστο και δεύτερο μεγαλύτερο στοιχείο: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-arrays-max-element`
-- <a id="a10-28"></a>**[Α10.28](../../questions/interview/interview-10-arrays-opposite.md)** Αντίθετα στοιχεία: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-arrays-opposite`
-- <a id="a10-29"></a>**[Α10.29](../../questions/interview/interview-10-control-freq-dig.md)** Συχνότητες ψηφίων: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-control-freq-dig`
-- <a id="a10-30"></a>**[Α10.30](../../questions/interview/interview-10-io-read-token.md)** Διάβασμα μέχρι την τελεία: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-io-read-token`
+- <a id="a10-26"></a>**[Α10.26](../../questions/interview/interview-10-arrays-array-sum.md)** Άθροισμα πίνακα: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-arrays-array-sum`
+- <a id="a10-27"></a>**[Α10.27](../../questions/interview/interview-10-arrays-max-distance.md)** Μέγιστη απόσταση διαδοχικών στοιχείων: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-arrays-max-distance`
+- <a id="a10-28"></a>**[Α10.28](../../questions/interview/interview-10-arrays-max-element.md)** Μέγιστο και δεύτερο μεγαλύτερο στοιχείο: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-arrays-max-element`
+- <a id="a10-29"></a>**[Α10.29](../../questions/interview/interview-10-arrays-opposite.md)** Αντίθετα στοιχεία: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-arrays-opposite`
+- <a id="a10-30"></a>**[Α10.30](../../questions/interview/interview-10-control-freq-dig.md)** Συχνότητες ψηφίων: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-control-freq-dig`
+- <a id="a10-31"></a>**[Α10.31](../../questions/interview/interview-10-io-read-token.md)** Διάβασμα μέχρι την τελεία: Τράπεζα θεμάτων τεχνικής συνέντευξης 2026 · ★☆☆ · programming · `interview-10-io-read-token`
 
 ### Σχετικές ασκήσεις από άλλα κεφάλαια
 
@@ -799,11 +800,13 @@ $0 \to 4 \to 47 \to 472$.
 - **[Α12.20](../../questions/exams/exam-2024-jul-q2.md)** Στατιστικές: Εξέταση Ιουλίου 2024, Θέμα 2 · ★★☆ · programming · `exam-2024-jul-q2`
 - **[Α12.21](../../questions/exams/exam-2025-jan-q3.md)** Κινούμενος Μέσος Όρος - sma: Εξέταση Ιανουαρίου 2025, Θέμα 3 · ★★☆ · programming · `exam-2025-jan-q3`
 - **[Α14.15](../../questions/exams/exam-2023-fall-ex12-q2.md)** Προσεγγίζοντας την Λέξη: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #12, Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex12-q2`
+- **[Α14.24](../../questions/exams/exam-2026-midterm-ex3-q3.md)** Αναγραμματισμοί: Πρόοδος Δεκεμβρίου 2026, Σειρά 3, Θέμα 3 · ★★☆ · programming · `exam-2026-midterm-ex3-q3`
 - **[Α15.19](../../questions/exams/exam-2023-fall-ex7-q3.md)** Δίδυμοι Πρώτοι: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #7 (Star Wars Themed), Θέμα 3 · ★★★ · programming · `exam-2023-fall-ex7-q3`
 - **[Α15.1](../../questions/slides/slides-lec15-complexity-atoi.md)** Πολυπλοκότητα της atoi: Διάλεξη 15, διαφάνεια 18 · ★☆☆ · short-answer · `slides-lec15-complexity-atoi`
 - **[Α16.22](../../questions/exams/exam-2023-fall-ex12-q4.md)** Εαυτοί Αριθμοί: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #12, Θέμα 4 · ★★☆ · programming · `exam-2023-fall-ex12-q4`
 - **[Α16.1](../../questions/slides/slides-lec16-average-complexity.md)** Μέσος όρος πίνακα και πολυπλοκότητα: Διάλεξη 16, διαφάνειες 8–9 · ★☆☆ · programming · `slides-lec16-average-complexity`
 - **[Α16.2](../../questions/slides/slides-lec16-find-complexity.md)** Αναζήτηση σε πίνακα και πολυπλοκότητα: Διάλεξη 16, διαφάνειες 10 και 15 · ★☆☆ · programming · `slides-lec16-find-complexity`
+- **[Α17.14](../../questions/exams/exam-2026-midterm-ex7-q2.md)** Ταξινόμηση 0, 1 και 2: Πρόοδος Δεκεμβρίου 2026, Σειρά 7, Θέμα 2 · ★★☆ · programming · `exam-2026-midterm-ex7-q2`
 
 <!-- /exercises -->
 

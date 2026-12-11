@@ -57,7 +57,7 @@ LEVELS = {  # exam questions only, see STYLE.md
     3: "Δομές δεδομένων και δυναμική μνήμη",
     4: "Τα δυσκολότερα θέματα",
 }
-MONTHS = {"jan": 1, "jun": 6, "jul": 7, "sep": 9, "dec": 12, "fall": 12}
+MONTHS = {"jan": 1, "jun": 6, "jul": 7, "sep": 9, "dec": 12, "fall": 12, "midterm": 12}
 BEGIN, END = "<!-- exercises -->", "<!-- /exercises -->"
 MISC = ("<!-- misconceptions -->", "<!-- /misconceptions -->")
 KAHOOT = ("<!-- kahoot -->", "<!-- /kahoot -->")

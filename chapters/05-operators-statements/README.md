@@ -775,11 +775,12 @@ else
 
 - <a id="a5-8"></a>**[Α5.8](../../questions/labs/lab-lab03-birthdate.md)** Υπολογισμός ημέρας μίας δεδομένης ημερομηνίας: Εργαστήριο 3, Άσκηση 3 · ★☆☆ · programming · `lab-lab03-birthdate`
 
-### Θέματα εξετάσεων (Α5.9–Α5.11)
+### Θέματα εξετάσεων (Α5.9–Α5.12)
 
 - <a id="a5-9"></a>**[Α5.9](../../questions/exams/exam-2025-jan-q1.md)** Mystery: Εξέταση Ιανουαρίου 2025, Θέμα 1 · ★☆☆ · trace · `exam-2025-jan-q1`
 - <a id="a5-10"></a>**[Α5.10](../../questions/exams/exam-2026-jan-q1.md)** Mystery: Εξέταση Ιανουαρίου 2026, Θέμα 1 · ★☆☆ · trace · `exam-2026-jan-q1`
 - <a id="a5-11"></a>**[Α5.11](../../questions/exams/exam-2026-jun-q1.md)** Η συνάρτηση mystery: Εξέταση Ιουνίου 2026, Θέμα 1 · ★☆☆ · trace · `exam-2026-jun-q1`
+- <a id="a5-12"></a>**[Α5.12](../../questions/exams/exam-2026-midterm-ex5-q1.md)** Mystery (|| και &&): Πρόοδος Δεκεμβρίου 2026, Σειρά 5, Θέμα 1 · ★★☆ · trace · `exam-2026-midterm-ex5-q1`
 
 ### Σχετικές ασκήσεις από άλλα κεφάλαια
 
@@ -789,8 +790,9 @@ else
 - **[Α6.2](../../questions/slides/slides-lec06-expression-statements.md)** Τιμές μετά από εντολές έκφρασης: Διάλεξη 6: Εντολές και Ροή Ελέγχου, διαφάνεια 7 · ★☆☆ · trace · `slides-lec06-expression-statements`
 - **[Α6.5](../../questions/slides/slides-lec06-if-else-max.md)** Μέγιστο με if-else και εναλλακτικές: Διάλεξη 6: Εντολές και Ροή Ελέγχου, διαφάνεια 13 · ★☆☆ · short-answer · `slides-lec06-if-else-max`
 - **[Α9.23](../../questions/exams/exam-2023-fall-ex6-q2.md)** Μήνυμα από τον Καίσαρα: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #6 (Crypto Themed), Θέμα 2 · ★☆☆ · programming · `exam-2023-fall-ex6-q2`
-- **[Α9.31](../../questions/exams/exam-2024-sep-q4.md)** Μετρητής λέξεων: Εξέταση Σεπτεμβρίου 2024, Θέμα 4 · ★★☆ · programming · `exam-2024-sep-q4`
+- **[Α9.35](../../questions/exams/exam-2024-sep-q4.md)** Μετρητής λέξεων: Εξέταση Σεπτεμβρίου 2024, Θέμα 4 · ★★☆ · programming · `exam-2024-sep-q4`
 - **[Α9.17](../../questions/homework/hw-2025-hw1-soundwave.md)** Επεξεργασία Ήχου (soundwave): Εργασία 1 (2025-26), Άσκηση 1 · ★★★ · programming · `hw-2025-hw1-soundwave`
+- **[Α12.22](../../questions/exams/exam-2026-midterm-ex4-q1.md)** Δείκτες και ++: Πρόοδος Δεκεμβρίου 2026, Σειρά 4, Θέμα 1 · ★★☆ · trace · `exam-2026-midterm-ex4-q1`
 - **[Α14.8](../../questions/slides/slides-lec14-str-plus-plus.md)** Η έκφραση *str++: Διάλεξη 13, διαφάνεια 34 · ★★☆ · short-answer · `slides-lec14-str-plus-plus`
 - **[Α15.3](../../questions/slides/slides-lec15-complexity-grade.md)** Πολυπλοκότητα υπολογισμού βαθμολογίας: Διάλεξη 15, διαφάνεια 24 · ★☆☆ · short-answer · `slides-lec15-complexity-grade`
 - **[Α18.12](../../questions/exams/exam-2023-fall-ex7-q2.md)** Κρυφό Μήνυμα: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #7 (Star Wars Themed), Θέμα 2 · ★☆☆ · programming · `exam-2023-fall-ex7-q2`
