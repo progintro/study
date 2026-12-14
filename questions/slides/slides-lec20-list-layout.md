@@ -3,9 +3,9 @@ id: slides-lec20-list-layout
 kind: slides
 title: "Η διάταξη των φακέλων"
 source:
-  title: "Διάλεξη 20, διαφάνεια 38"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec20.pdf
-  years: [2025]
+  title: "Διάλεξη 20, διαφάνεια 17"
+  url: https://progintro.github.io/assets/pdf/lec20.pdf
+  years: [2025, 2026]
 chapters: [20,21]
 topics: [linked-lists, structs]
 difficulty: 1

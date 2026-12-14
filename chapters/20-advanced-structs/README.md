@@ -204,6 +204,13 @@ enum όνομα { επιλογή1, επιλογή2, ... };
 Εδώ τη συναντάμε στα δεδομένα: μια δομή που περιγράφεται με τη βοήθεια του εαυτού
 της.
 
+Δύο ακόμα παραδείγματα από τη διάλεξη. Το **θεώρημα της μη πληρότητας** του Kurt Gödel
+(Βιέννη, 1930) χτίζεται πάνω σε μια παρόμοια πρόταση, «Αυτή η πρόταση δεν είναι
+αποδείξιμη»: κάθε συνεπές σύστημα αξιωμάτων που εκφράζει την αριθμητική περιέχει
+αληθείς προτάσεις που δεν αποδεικνύονται μέσα σε αυτό, και δεν μπορεί να αποδείξει τη
+δική του συνέπεια. Ένα **quine** είναι ένα πρόγραμμα που, χωρίς να πάρει καμία είσοδο,
+τυπώνει τον κώδικά του· η διάλεξη το αφήνει ως άσκηση για το σπίτι.
+
 <a id="s20-9"></a><a id="αυτοαναφορικές-δομές"></a>
 
 ### §20.9 Αυτοαναφορικές δομές
@@ -579,7 +586,7 @@ folder: /
 Ο δείκτης `iterator` ξεκινά από τον `newton` και σε κάθε βήμα γίνεται ο γονέας του.
 Η συνθήκη `iterator` είναι ψευδής μόνο όταν ο δείκτης γίνει `NULL`, δηλαδή μετά τη
 ρίζα. Στη μνήμη οι πέντε δομές κάθονται στη στοίβα η μία δίπλα στην άλλη με
-οποιαδήποτε σειρά διαλέξει ο μεταγλωττιστής (στη διαφάνεια 37 της [Διάλεξης 20 (2025)](https://github.com/progintro/progintro.github.io/releases/download/2025/lec20.pdf) π.χ. ο `hw0` είναι
+οποιαδήποτε σειρά διαλέξει ο μεταγλωττιστής (στη διαφάνεια 16 της [Διάλεξης 20](https://progintro.github.io/assets/pdf/lec20.pdf) π.χ. ο `hw0` είναι
 πάνω από τον `home`)· οι δείκτες τις συνδέουν ανεξάρτητα από τη θέση τους. Αυτό
 ακριβώς το μοτίβο, «ξεκίνα από την αρχή, ακολούθα το `next` μέχρι το `NULL`», είναι η
 διάσχιση μιας συνδεδεμένης λίστας ([Κεφάλαιο 21](../21-lists-trees/)).
@@ -634,8 +641,10 @@ folder: /
   σελ. 14–37: πεδία bit 14–24· ενώσεις 25–31· απαριθμήσεις 32–37. Η διάλεξη ξεκινά με
   επανάληψη των ένθετων δομών και των δεικτών σε δομές (σελ. 5–13, [Κεφάλαιο 19](../19-structs/))
   και συνεχίζει με την οργάνωση κώδικα (σελ. 38–54, [Κεφάλαιο 23](../23-code-organization/)).
-  Η αυτοαναφορά, η συνδεδεμένη λίστα, το δυαδικό δέντρο και τα ανοιχτά ερωτήματα είναι
-  στις σελ. 29–47 της [Διάλεξης 20 (2025)](https://github.com/progintro/progintro.github.io/releases/download/2025/lec20.pdf) και δεν ήταν σε αυτή τη διάλεξη.
+  Η αυτοαναφορά, η συνδεδεμένη λίστα, το δυαδικό δέντρο και τα ανοιχτά ερωτήματα
+  (σελ. 29–47 της [Διάλεξης 20 (2025)](https://github.com/progintro/progintro.github.io/releases/download/2025/lec20.pdf)) είναι στις σελ. 5–26 της
+  [Διάλεξης 20 (2026-27)](https://progintro.github.io/assets/pdf/lec20.pdf): quine 5· αυτοαναφορά 6–8· αυτοαναφορικές δομές 9–17, 21–22·
+  συνδεδεμένη λίστα 18–20· δυαδικό δέντρο 23–24· ανοιχτά ερωτήματα 25–26.
 - **Σημειώσεις:** η διάλεξη προτείνει τις σελ. 108–127 των διαφανειών του κ.
   Σταματόπουλου (οι σελ. 109–119 είναι οι δομές του [Κεφαλαίου 19](../19-structs/)):
   - [Κεφάλαιο 7: Απαριθμήσεις, δομές και ενώσεις](https://progintro.github.io/notes/chapters/07-structs/):
@@ -733,20 +742,21 @@ folder: /
 
 <!-- exercises -->
 
-### Ζέσταμα: από τις διαφάνειες (Α20.1–Α20.12)
+### Ζέσταμα: από τις διαφάνειες (Α20.1–Α20.13)
 
 - <a id="a20-1"></a>**[Α20.1](../../questions/slides/slides-lec20-bitfield-sizeof.md)** Μέγεθος δομής με πεδία bit: Διάλεξη 19, διαφάνεια 16 · ★☆☆ · trace · `slides-lec20-bitfield-sizeof`
 - <a id="a20-2"></a>**[Α20.2](../../questions/slides/slides-lec20-enum-loop.md)** Βρόχος με απαρίθμηση: Διάλεξη 19, διαφάνεια 36 · ★☆☆ · trace · `slides-lec20-enum-loop`
 - <a id="a20-3"></a>**[Α20.3](../../questions/slides/slides-lec20-enum-values.md)** Τιμές απαρίθμησης: Διάλεξη 19, διαφάνεια 34 · ★☆☆ · trace · `slides-lec20-enum-values`
-- <a id="a20-4"></a>**[Α20.4](../../questions/slides/slides-lec20-family-tree.md)** Γενεαλογικό δέντρο: Διάλεξη 20, διαφάνεια 43 · ★☆☆ · short-answer · `slides-lec20-family-tree`
-- <a id="a20-5"></a>**[Α20.5](../../questions/slides/slides-lec20-folder-parent.md)** Γονικοί φάκελοι: Διάλεξη 20, διαφάνεια 33 · ★☆☆ · trace · `slides-lec20-folder-parent`
-- <a id="a20-6"></a>**[Α20.6](../../questions/slides/slides-lec20-folder-struct.md)** Δομή για φάκελο: Διάλεξη 20, διαφάνεια 31 · ★☆☆ · short-answer · `slides-lec20-folder-struct`
-- <a id="a20-7"></a>**[Α20.7](../../questions/slides/slides-lec20-list-layout.md)** Η διάταξη των φακέλων: Διάλεξη 20, διαφάνεια 38 · ★☆☆ · short-answer · `slides-lec20-list-layout`
+- <a id="a20-4"></a>**[Α20.4](../../questions/slides/slides-lec20-family-tree.md)** Γενεαλογικό δέντρο: Διάλεξη 20, διαφάνεια 22 · ★☆☆ · short-answer · `slides-lec20-family-tree`
+- <a id="a20-5"></a>**[Α20.5](../../questions/slides/slides-lec20-folder-parent.md)** Γονικοί φάκελοι: Διάλεξη 20, διαφάνεια 12 · ★☆☆ · trace · `slides-lec20-folder-parent`
+- <a id="a20-6"></a>**[Α20.6](../../questions/slides/slides-lec20-folder-struct.md)** Δομή για φάκελο: Διάλεξη 20, διαφάνεια 10 · ★☆☆ · short-answer · `slides-lec20-folder-struct`
+- <a id="a20-7"></a>**[Α20.7](../../questions/slides/slides-lec20-list-layout.md)** Η διάταξη των φακέλων: Διάλεξη 20, διαφάνεια 17 · ★☆☆ · short-answer · `slides-lec20-list-layout`
 - <a id="a20-8"></a>**[Α20.8](../../questions/slides/slides-lec20-bitfield-assign.md)** Ανάθεση σε πεδία bit: Διάλεξη 19, διαφάνεια 21 · ★★☆ · trace · `slides-lec20-bitfield-assign`
-- <a id="a20-9"></a>**[Α20.9](../../questions/slides/slides-lec20-filesystem-children.md)** Σύστημα αρχείων με υποφακέλους: Διάλεξη 20, διαφάνεια 47 · ★★☆ · short-answer · `slides-lec20-filesystem-children`
-- <a id="a20-10"></a>**[Α20.10](../../questions/slides/slides-lec20-folder-iterate.md)** Διάσχιση φακέλων: Διάλεξη 20, διαφάνεια 35 · ★★☆ · trace · `slides-lec20-folder-iterate`
+- <a id="a20-9"></a>**[Α20.9](../../questions/slides/slides-lec20-filesystem-children.md)** Σύστημα αρχείων με υποφακέλους: Διάλεξη 20, διαφάνεια 26 · ★★☆ · short-answer · `slides-lec20-filesystem-children`
+- <a id="a20-10"></a>**[Α20.10](../../questions/slides/slides-lec20-folder-iterate.md)** Διάσχιση φακέλων: Διάλεξη 20, διαφάνεια 14 · ★★☆ · trace · `slides-lec20-folder-iterate`
 - <a id="a20-11"></a>**[Α20.11](../../questions/slides/slides-lec20-union-size.md)** Χρήση ένωσης και μέγεθος: Διάλεξη 19, διαφάνεια 28 · ★★☆ · trace · `slides-lec20-union-size`
-- <a id="a20-12"></a>**[Α20.12](../../questions/slides/slides-lec20-graph-map.md)** Χάρτης ως γράφος: Διάλεξη 20, διαφάνεια 46 · ★★★ · short-answer · `slides-lec20-graph-map`
+- <a id="a20-12"></a>**[Α20.12](../../questions/slides/slides-lec20-graph-map.md)** Χάρτης ως γράφος: Διάλεξη 20, διαφάνεια 25 · ★★★ · short-answer · `slides-lec20-graph-map`
+- <a id="a20-13"></a>**[Α20.13](../../questions/slides/slides-lec20-quine.md)** Ένα πρόγραμμα που τυπώνει τον εαυτό του (quine): Διάλεξη 20, διαφάνεια 5 · ★★★ · programming · `slides-lec20-quine`
 
 ### Σχετικές ασκήσεις από άλλα κεφάλαια
 

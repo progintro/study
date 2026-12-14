@@ -3,9 +3,9 @@ id: slides-lec20-filesystem-children
 kind: slides
 title: "Σύστημα αρχείων με υποφακέλους"
 source:
-  title: "Διάλεξη 20, διαφάνεια 47"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec20.pdf
-  years: [2025]
+  title: "Διάλεξη 20, διαφάνεια 26"
+  url: https://progintro.github.io/assets/pdf/lec20.pdf
+  years: [2025, 2026]
 chapters: [20]
 topics: [structs, trees, pointers]
 difficulty: 2

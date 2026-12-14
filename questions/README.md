@@ -883,20 +883,21 @@
 - **[Κ20.7](../questions/kahoot/kahoot-bitfield-limits.md)** Περιορισμοί πεδίων bit: Kahoot «Προχωρημένες Δομές» (διάλεξη 20), «Προχωρημένες Δομές #2» · ★★☆ · multiple-choice · 44% σωστές απαντήσεις · `kahoot-bitfield-limits`
 - **[Κ20.8](../questions/kahoot/kahoot-union-size.md)** Μέγεθος ένωσης: Kahoot «Προχωρημένες Δομές» (διάλεξη 20), «Προχωρημένες Δομές #2» · ★★★ · multiple-choice · 36% σωστές απαντήσεις · `kahoot-union-size`
 
-### Ζέσταμα: από τις διαφάνειες (Α20.1–Α20.12)
+### Ζέσταμα: από τις διαφάνειες (Α20.1–Α20.13)
 
 - **[Α20.1](../questions/slides/slides-lec20-bitfield-sizeof.md)** Μέγεθος δομής με πεδία bit: Διάλεξη 19, διαφάνεια 16 · ★☆☆ · trace · `slides-lec20-bitfield-sizeof`
 - **[Α20.2](../questions/slides/slides-lec20-enum-loop.md)** Βρόχος με απαρίθμηση: Διάλεξη 19, διαφάνεια 36 · ★☆☆ · trace · `slides-lec20-enum-loop`
 - **[Α20.3](../questions/slides/slides-lec20-enum-values.md)** Τιμές απαρίθμησης: Διάλεξη 19, διαφάνεια 34 · ★☆☆ · trace · `slides-lec20-enum-values`
-- **[Α20.4](../questions/slides/slides-lec20-family-tree.md)** Γενεαλογικό δέντρο: Διάλεξη 20, διαφάνεια 43 · ★☆☆ · short-answer · `slides-lec20-family-tree`
-- **[Α20.5](../questions/slides/slides-lec20-folder-parent.md)** Γονικοί φάκελοι: Διάλεξη 20, διαφάνεια 33 · ★☆☆ · trace · `slides-lec20-folder-parent`
-- **[Α20.6](../questions/slides/slides-lec20-folder-struct.md)** Δομή για φάκελο: Διάλεξη 20, διαφάνεια 31 · ★☆☆ · short-answer · `slides-lec20-folder-struct`
-- **[Α20.7](../questions/slides/slides-lec20-list-layout.md)** Η διάταξη των φακέλων: Διάλεξη 20, διαφάνεια 38 · ★☆☆ · short-answer · `slides-lec20-list-layout`
+- **[Α20.4](../questions/slides/slides-lec20-family-tree.md)** Γενεαλογικό δέντρο: Διάλεξη 20, διαφάνεια 22 · ★☆☆ · short-answer · `slides-lec20-family-tree`
+- **[Α20.5](../questions/slides/slides-lec20-folder-parent.md)** Γονικοί φάκελοι: Διάλεξη 20, διαφάνεια 12 · ★☆☆ · trace · `slides-lec20-folder-parent`
+- **[Α20.6](../questions/slides/slides-lec20-folder-struct.md)** Δομή για φάκελο: Διάλεξη 20, διαφάνεια 10 · ★☆☆ · short-answer · `slides-lec20-folder-struct`
+- **[Α20.7](../questions/slides/slides-lec20-list-layout.md)** Η διάταξη των φακέλων: Διάλεξη 20, διαφάνεια 17 · ★☆☆ · short-answer · `slides-lec20-list-layout`
 - **[Α20.8](../questions/slides/slides-lec20-bitfield-assign.md)** Ανάθεση σε πεδία bit: Διάλεξη 19, διαφάνεια 21 · ★★☆ · trace · `slides-lec20-bitfield-assign`
-- **[Α20.9](../questions/slides/slides-lec20-filesystem-children.md)** Σύστημα αρχείων με υποφακέλους: Διάλεξη 20, διαφάνεια 47 · ★★☆ · short-answer · `slides-lec20-filesystem-children`
-- **[Α20.10](../questions/slides/slides-lec20-folder-iterate.md)** Διάσχιση φακέλων: Διάλεξη 20, διαφάνεια 35 · ★★☆ · trace · `slides-lec20-folder-iterate`
+- **[Α20.9](../questions/slides/slides-lec20-filesystem-children.md)** Σύστημα αρχείων με υποφακέλους: Διάλεξη 20, διαφάνεια 26 · ★★☆ · short-answer · `slides-lec20-filesystem-children`
+- **[Α20.10](../questions/slides/slides-lec20-folder-iterate.md)** Διάσχιση φακέλων: Διάλεξη 20, διαφάνεια 14 · ★★☆ · trace · `slides-lec20-folder-iterate`
 - **[Α20.11](../questions/slides/slides-lec20-union-size.md)** Χρήση ένωσης και μέγεθος: Διάλεξη 19, διαφάνεια 28 · ★★☆ · trace · `slides-lec20-union-size`
-- **[Α20.12](../questions/slides/slides-lec20-graph-map.md)** Χάρτης ως γράφος: Διάλεξη 20, διαφάνεια 46 · ★★★ · short-answer · `slides-lec20-graph-map`
+- **[Α20.12](../questions/slides/slides-lec20-graph-map.md)** Χάρτης ως γράφος: Διάλεξη 20, διαφάνεια 25 · ★★★ · short-answer · `slides-lec20-graph-map`
+- **[Α20.13](../questions/slides/slides-lec20-quine.md)** Ένα πρόγραμμα που τυπώνει τον εαυτό του (quine): Διάλεξη 20, διαφάνεια 5 · ★★★ · programming · `slides-lec20-quine`
 
 ## [Κεφάλαιο 21: Λίστες και Δέντρα](../chapters/21-lists-trees/)
 
@@ -908,12 +909,12 @@
 
 ### Ζέσταμα: από τις διαφάνειες (Α21.1–Α21.6)
 
-- **[Α21.1](../questions/slides/slides-lec21-insert-how.md)** Προσθήκη στοιχείου σε λίστα: Διάλεξη 21, διαφάνειες 11–12 · ★☆☆ · short-answer · `slides-lec21-insert-how`
-- **[Α21.2](../questions/slides/slides-lec21-insert-output.md)** Τι τυπώνει η εισαγωγή σε λίστα;: Διάλεξη 21, διαφάνειες 13–16 · ★☆☆ · trace · `slides-lec21-insert-output`
-- **[Α21.3](../questions/slides/slides-lec21-recursive-length.md)** Αναδρομικό μήκος λίστας: Διάλεξη 21, διαφάνεια 18 · ★☆☆ · programming · `slides-lec21-recursive-length`
-- **[Α21.4](../questions/slides/slides-lec21-delete-how.md)** Αφαίρεση στοιχείου από λίστα: Διάλεξη 21, διαφάνειες 23–25 · ★★☆ · short-answer · `slides-lec21-delete-how`
-- **[Α21.5](../questions/slides/slides-lec21-find-output.md)** Τι τυπώνει η find σε λίστα;: Διάλεξη 21, διαφάνειες 21–22 · ★★☆ · trace · `slides-lec21-find-output`
-- **[Α21.6](../questions/slides/slides-lec21-length-complexity.md)** Πολυπλοκότητα του μήκους λίστας: Διάλεξη 21, διαφάνειες 19–20 · ★★☆ · short-answer · `slides-lec21-length-complexity`
+- **[Α21.1](../questions/slides/slides-lec21-insert-how.md)** Προσθήκη στοιχείου σε λίστα: Διάλεξη 20, διαφάνειες 33–34 · ★☆☆ · short-answer · `slides-lec21-insert-how`
+- **[Α21.2](../questions/slides/slides-lec21-insert-output.md)** Τι τυπώνει η εισαγωγή σε λίστα;: Διάλεξη 20, διαφάνειες 35–38 · ★☆☆ · trace · `slides-lec21-insert-output`
+- **[Α21.3](../questions/slides/slides-lec21-recursive-length.md)** Αναδρομικό μήκος λίστας: Διάλεξη 20, διαφάνεια 40 · ★☆☆ · programming · `slides-lec21-recursive-length`
+- **[Α21.4](../questions/slides/slides-lec21-delete-how.md)** Αφαίρεση στοιχείου από λίστα: Διάλεξη 20, διαφάνειες 45–47 · ★★☆ · short-answer · `slides-lec21-delete-how`
+- **[Α21.5](../questions/slides/slides-lec21-find-output.md)** Τι τυπώνει η find σε λίστα;: Διάλεξη 20, διαφάνειες 43–44 · ★★☆ · trace · `slides-lec21-find-output`
+- **[Α21.6](../questions/slides/slides-lec21-length-complexity.md)** Πολυπλοκότητα του μήκους λίστας: Διάλεξη 20, διαφάνειες 41–42 · ★★☆ · short-answer · `slides-lec21-length-complexity`
 
 ### Εργαστήριο (Α21.7)
 

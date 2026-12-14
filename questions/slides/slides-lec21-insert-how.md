@@ -3,9 +3,9 @@ id: slides-lec21-insert-how
 kind: slides
 title: "Προσθήκη στοιχείου σε λίστα"
 source:
-  title: "Διάλεξη 21, διαφάνειες 11–12"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec21.pdf
-  years: [2025]
+  title: "Διάλεξη 20, διαφάνειες 33–34"
+  url: https://progintro.github.io/assets/pdf/lec20.pdf
+  years: [2025, 2026]
 chapters: [21]
 topics: [linked-lists, pointers, dynamic-memory]
 difficulty: 1

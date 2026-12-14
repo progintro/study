@@ -3,9 +3,9 @@ layout: chapter
 chapter: 21
 lecture: 21
 title: "Λίστες και Δέντρα"
-date: 2025-12-12
+date: 2026-12-14
 part: D
-slides: https://github.com/progintro/progintro.github.io/releases/download/2025/lec21.pdf
+slides: https://progintro.github.io/assets/pdf/lec20.pdf
 prev: 20-advanced-structs
 next: 22-trees
 topics: [linked-lists, trees, structs, pointers, dynamic-memory, recursion, complexity, graphs]
@@ -759,10 +759,12 @@ Tree pop_last(List * list) {  // προϋπόθεση: *list != NULL
 
 ## Διάβασμα
 
-- **Διαφάνειες:** [Διάλεξη 21](https://github.com/progintro/progintro.github.io/releases/download/2025/lec21.pdf),
-  σελ. 1–65: λίστες 5–25· πίνακες και λίστες 26· δυαδικά δέντρα και τύποι 27–37·
+- **Διαφάνειες:** [Διάλεξη 20](https://progintro.github.io/assets/pdf/lec20.pdf) (2026-27),
+  σελ. 27–48: λίστες 27–47· πίνακες και λίστες 48. Η διάλεξη ξεκινά με την αυτοαναφορά
+  και τις αυτοαναφορικές δομές (σελ. 5–26, [Κεφάλαιο 20](../20-advanced-structs/)). Τα
+  δέντρα είναι στη [Διάλεξη 21 (2025)](https://github.com/progintro/progintro.github.io/releases/download/2025/lec21.pdf): δυαδικά δέντρα και τύποι 27–37·
   λειτουργίες σε δέντρα 38–42· DFS και διασχίσεις 43–53· BFS 54–56· BST 57–59·
-  DFS ή BFS 60–63.
+  DFS ή BFS 60–63· εκεί οι λίστες είναι οι σελ. 5–26 (κατά 22 μικρότερες).
 - **Σημειώσεις:** η διάλεξη προτείνει τις σελ. 120–135 των διαφανειών του
   κ. Σταματόπουλου (K04):
   - [Κεφάλαιο 7](https://progintro.github.io/notes/chapters/07-structs/):
@@ -848,12 +850,12 @@ Tree pop_last(List * list) {  // προϋπόθεση: *list != NULL
 
 ### Ζέσταμα: από τις διαφάνειες (Α21.1–Α21.6)
 
-- <a id="a21-1"></a>**[Α21.1](../../questions/slides/slides-lec21-insert-how.md)** Προσθήκη στοιχείου σε λίστα: Διάλεξη 21, διαφάνειες 11–12 · ★☆☆ · short-answer · `slides-lec21-insert-how`
-- <a id="a21-2"></a>**[Α21.2](../../questions/slides/slides-lec21-insert-output.md)** Τι τυπώνει η εισαγωγή σε λίστα;: Διάλεξη 21, διαφάνειες 13–16 · ★☆☆ · trace · `slides-lec21-insert-output`
-- <a id="a21-3"></a>**[Α21.3](../../questions/slides/slides-lec21-recursive-length.md)** Αναδρομικό μήκος λίστας: Διάλεξη 21, διαφάνεια 18 · ★☆☆ · programming · `slides-lec21-recursive-length`
-- <a id="a21-4"></a>**[Α21.4](../../questions/slides/slides-lec21-delete-how.md)** Αφαίρεση στοιχείου από λίστα: Διάλεξη 21, διαφάνειες 23–25 · ★★☆ · short-answer · `slides-lec21-delete-how`
-- <a id="a21-5"></a>**[Α21.5](../../questions/slides/slides-lec21-find-output.md)** Τι τυπώνει η find σε λίστα;: Διάλεξη 21, διαφάνειες 21–22 · ★★☆ · trace · `slides-lec21-find-output`
-- <a id="a21-6"></a>**[Α21.6](../../questions/slides/slides-lec21-length-complexity.md)** Πολυπλοκότητα του μήκους λίστας: Διάλεξη 21, διαφάνειες 19–20 · ★★☆ · short-answer · `slides-lec21-length-complexity`
+- <a id="a21-1"></a>**[Α21.1](../../questions/slides/slides-lec21-insert-how.md)** Προσθήκη στοιχείου σε λίστα: Διάλεξη 20, διαφάνειες 33–34 · ★☆☆ · short-answer · `slides-lec21-insert-how`
+- <a id="a21-2"></a>**[Α21.2](../../questions/slides/slides-lec21-insert-output.md)** Τι τυπώνει η εισαγωγή σε λίστα;: Διάλεξη 20, διαφάνειες 35–38 · ★☆☆ · trace · `slides-lec21-insert-output`
+- <a id="a21-3"></a>**[Α21.3](../../questions/slides/slides-lec21-recursive-length.md)** Αναδρομικό μήκος λίστας: Διάλεξη 20, διαφάνεια 40 · ★☆☆ · programming · `slides-lec21-recursive-length`
+- <a id="a21-4"></a>**[Α21.4](../../questions/slides/slides-lec21-delete-how.md)** Αφαίρεση στοιχείου από λίστα: Διάλεξη 20, διαφάνειες 45–47 · ★★☆ · short-answer · `slides-lec21-delete-how`
+- <a id="a21-5"></a>**[Α21.5](../../questions/slides/slides-lec21-find-output.md)** Τι τυπώνει η find σε λίστα;: Διάλεξη 20, διαφάνειες 43–44 · ★★☆ · trace · `slides-lec21-find-output`
+- <a id="a21-6"></a>**[Α21.6](../../questions/slides/slides-lec21-length-complexity.md)** Πολυπλοκότητα του μήκους λίστας: Διάλεξη 20, διαφάνειες 41–42 · ★★☆ · short-answer · `slides-lec21-length-complexity`
 
 ### Εργαστήριο (Α21.7)
 
@@ -868,7 +870,7 @@ Tree pop_last(List * list) {  // προϋπόθεση: *list != NULL
 ### Σχετικές ασκήσεις από άλλα κεφάλαια
 
 - **[Α13.10](../../questions/exams/exam-2023-fall-ex1-q4.md)** Debugging: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #1 (Coreutils Themed), Θέμα 4 · ★★☆ · debug · `exam-2023-fall-ex1-q4`
-- **[Α20.7](../../questions/slides/slides-lec20-list-layout.md)** Η διάταξη των φακέλων: Διάλεξη 20, διαφάνεια 38 · ★☆☆ · short-answer · `slides-lec20-list-layout`
+- **[Α20.7](../../questions/slides/slides-lec20-list-layout.md)** Η διάταξη των φακέλων: Διάλεξη 20, διαφάνεια 17 · ★☆☆ · short-answer · `slides-lec20-list-layout`
 - **[Α22.18](../../questions/exams/exam-2025-jan-q4.md)** Αθροιστής Δέντρων - sumtree: Εξέταση Ιανουαρίου 2025, Θέμα 4 · ★☆☆ · programming · `exam-2025-jan-q4`
 - **[Α22.14](../../questions/labs/lab-lab09-tree.md)** Δυαδικά δένδρα: Εργαστήριο 9, Άσκηση 4 · ★★☆ · programming · `lab-lab09-tree`
 - **[Α22.1](../../questions/slides/slides-lec22-best-search.md)** Ποιος αλγόριθμος αναζήτησης είναι καλύτερος;: Διαλέξεις 21–22: Δέντρα, διαφάνεια 38 (διάλεξη 21: διαφάνεια 60) · ★☆☆ · short-answer · `slides-lec22-best-search`

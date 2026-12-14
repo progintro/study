@@ -3,9 +3,9 @@ id: slides-lec21-find-output
 kind: slides
 title: "Τι τυπώνει η find σε λίστα;"
 source:
-  title: "Διάλεξη 21, διαφάνειες 21–22"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec21.pdf
-  years: [2025]
+  title: "Διάλεξη 20, διαφάνειες 43–44"
+  url: https://progintro.github.io/assets/pdf/lec20.pdf
+  years: [2025, 2026]
 chapters: [21]
 topics: [linked-lists, pointers, complexity]
 difficulty: 2
