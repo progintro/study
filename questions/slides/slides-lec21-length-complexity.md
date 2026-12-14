@@ -3,9 +3,9 @@ id: slides-lec21-length-complexity
 kind: slides
 title: "Πολυπλοκότητα του μήκους λίστας"
 source:
-  title: "Διάλεξη 21, διαφάνειες 19–20"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec21.pdf
-  years: [2025]
+  title: "Διάλεξη 20, διαφάνειες 41–42"
+  url: https://progintro.github.io/assets/pdf/lec20.pdf
+  years: [2025, 2026]
 chapters: [21]
 topics: [complexity, linked-lists, recursion]
 difficulty: 2

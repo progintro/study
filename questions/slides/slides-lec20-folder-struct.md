@@ -3,9 +3,9 @@ id: slides-lec20-folder-struct
 kind: slides
 title: "Δομή για φάκελο"
 source:
-  title: "Διάλεξη 20, διαφάνεια 31"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec20.pdf
-  years: [2025]
+  title: "Διάλεξη 20, διαφάνεια 10"
+  url: https://progintro.github.io/assets/pdf/lec20.pdf
+  years: [2025, 2026]
 chapters: [20]
 topics: [structs, pointers]
 difficulty: 1

@@ -605,6 +605,7 @@ slides-lec20-folder-parent: {label: "Α20.5", anchor: a20-5, chapter: 20-advance
 slides-lec20-folder-struct: {label: "Α20.6", anchor: a20-6, chapter: 20-advanced-structs}
 slides-lec20-graph-map: {label: "Α20.12", anchor: a20-12, chapter: 20-advanced-structs}
 slides-lec20-list-layout: {label: "Α20.7", anchor: a20-7, chapter: 20-advanced-structs}
+slides-lec20-quine: {label: "Α20.13", anchor: a20-13, chapter: 20-advanced-structs}
 slides-lec20-union-size: {label: "Α20.11", anchor: a20-11, chapter: 20-advanced-structs}
 slides-lec21-delete-how: {label: "Α21.4", anchor: a21-4, chapter: 21-lists-trees}
 slides-lec21-find-output: {label: "Α21.5", anchor: a21-5, chapter: 21-lists-trees}

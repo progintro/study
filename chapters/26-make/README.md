@@ -3,9 +3,9 @@ layout: chapter
 chapter: 26
 lecture: 26
 title: "How to Make? (προσκεκλημένη διάλεξη)"
-date: 2025-12-19
+date: 2026-12-14
 part: X
-slides: https://github.com/progintro/progintro.github.io/releases/download/2025/make.pdf
+slides: https://progintro.github.io/assets/pdf/make.pdf
 prev: 25-problem-solving-3
 topics: [make, compilation, code-organization]
 notes: [00-intro, 01-first-programs]
@@ -673,7 +673,7 @@ cc   main.o primes.o   -o main
 
 ## Διάβασμα
 
-- **Διαφάνειες:** [How to Make?](https://github.com/progintro/progintro.github.io/releases/download/2025/make.pdf),
+- **Διαφάνειες:** [How to Make?](https://progintro.github.io/assets/pdf/make.pdf),
   σελ. 1–42. Διαδικασία μετάφρασης και `-lm`: σελ. 4–8· προβλήματα του χειροκίνητου
   build και bash: σελ. 9–21· βασικά του Make: σελ. 22–29· macros, automatic
   variables, wildcard και built-in rules: σελ. 30–40.

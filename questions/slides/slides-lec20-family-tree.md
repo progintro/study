@@ -3,9 +3,9 @@ id: slides-lec20-family-tree
 kind: slides
 title: "Γενεαλογικό δέντρο"
 source:
-  title: "Διάλεξη 20, διαφάνεια 43"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec20.pdf
-  years: [2025]
+  title: "Διάλεξη 20, διαφάνεια 22"
+  url: https://progintro.github.io/assets/pdf/lec20.pdf
+  years: [2025, 2026]
 chapters: [20,22]
 topics: [trees, structs]
 difficulty: 1
