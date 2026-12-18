@@ -218,7 +218,7 @@ rule του Makefile που ορίζει recipe για αυτό το όνομα.
 ### §26.10 Ο αλγόριθμος κατασκευής
 
 Αφού επιλεγεί το build target, το Make ακολουθεί περίπου τον εξής αναδρομικό
-αλγόριθμο (διαφάνεια 28):
+αλγόριθμο (διαφάνεια 25):
 
 ```text
 proc Make-Target(target):
@@ -246,7 +246,7 @@ flowchart TD
   PO --> PC["primes.c"]
 ```
 
-*Σχήμα: οι εξαρτήσεις του project `main` (διαφάνεια 29).*
+*Σχήμα: οι εξαρτήσεις του project `main` (διαφάνεια 26).*
 
 Αν αλλάξετε το `main.c`, μόνο το `main.o` και το `main` είναι out of date· το
 `primes.o` δεν ξαναφτιάχνεται. Αν αλλάξετε το `primes.h`, ξαναφτιάχνονται και τα δύο
@@ -518,7 +518,7 @@ Found primes: 2 3 5 7 11 13 17 19 23 29 31 37 41
 
 *Εφαρμόζει: «Το Makefile και η σύνταξη ενός rule», «Ο αλγόριθμος κατασκευής».*
 
-Το Makefile της διαφάνειας 31 γράφει το δέντρο εξαρτήσεων ως τρία rules, με το
+Το Makefile της διαφάνειας 28 γράφει το δέντρο εξαρτήσεων ως τρία rules, με το
 αρχείο επικεφαλίδας `primes.h` (όπου πηγαίνουν πλέον το `typedef` και η δήλωση της
 `n_primes`) ως prerequisite και των δύο `.o`:
 
@@ -557,7 +557,7 @@ gcc -o main main.o primes.o
 
 *Εφαρμόζει: «Macros», «Automatic variables», «Wildcard rules».*
 
-Οι διαφάνειες 32–38 περιγράφουν τα βήματα χωρίς να δείχνουν το τελικό αρχείο. Μια
+Οι διαφάνειες 29–35 περιγράφουν τα βήματα χωρίς να δείχνουν το τελικό αρχείο. Μια
 εκδοχή που τα εφαρμόζει όλα:
 
 ```make
@@ -674,9 +674,11 @@ cc   main.o primes.o   -o main
 ## Διάβασμα
 
 - **Διαφάνειες:** [How to Make?](https://progintro.github.io/assets/pdf/make.pdf),
-  σελ. 1–42. Διαδικασία μετάφρασης και `-lm`: σελ. 4–8· προβλήματα του χειροκίνητου
-  build και bash: σελ. 9–21· βασικά του Make: σελ. 22–29· macros, automatic
-  variables, wildcard και built-in rules: σελ. 30–40.
+  σελ. 1–38 (2026-27). Διαδικασία μετάφρασης και `-lm`: σελ. 4–8· προβλήματα του χειροκίνητου
+  build και bash: σελ. 9–18· βασικά του Make: σελ. 19–26· macros, automatic
+  variables, wildcard και built-in rules: σελ. 27–37. Η [έκδοση του 2025-26](https://github.com/progintro/progintro.github.io/releases/download/2025/make.pdf)
+  (42 σελ.) έχει επιπλέον το παράδειγμα της `reallocarray` (σελ. 14), το build της
+  Εργασίας 2 (σελ. 15–16) και το «κι αν ξεχάσεις να κάνεις κάτι recompile;» (σελ. 20).
 - **Σημειώσεις:** [Κεφάλαιο 0: Εισαγωγή](https://progintro.github.io/notes/chapters/00-intro/),
   ενότητες «Πώς κατασκευάζουμε εκτελέσιμο πρόγραμμα;», «Η διαδικασία της
   μεταγλώττισης και σύνδεσης», «Παραδείγματα χρήσης του gcc» (K04, σελ. 14–17)·
@@ -754,7 +756,7 @@ cc   main.o primes.o   -o main
 - <a id="a26-2"></a>**[Α26.2](../../questions/slides/slides-lecmake-forgot-recompile.md)** Script ή recompile με το χέρι;: How to Make? (προσκεκλημένη διάλεξη), διαφάνειες 17-21 · ★☆☆ · short-answer · `slides-lecmake-forgot-recompile`
 - <a id="a26-3"></a>**[Α26.3](../../questions/slides/slides-lecmake-per-file-flags.md)** Διαφορετικά flags ανά αρχείο: How to Make? (προσκεκλημένη διάλεξη), διαφάνειες 10-14 · ★☆☆ · tooling · `slides-lecmake-per-file-flags`
 - <a id="a26-4"></a>**[Α26.4](../../questions/slides/slides-lecmake-sqrt-errors.md)** Compiler error ή linking error; (math.h και libm.so): How to Make? (προσκεκλημένη διάλεξη), διαφάνειες 6-8 · ★☆☆ · debug · `slides-lecmake-sqrt-errors`
-- <a id="a26-5"></a>**[Α26.5](../../questions/slides/slides-lecmake-short-makefile.md)** Ένα Makefile 2-3 γραμμών: How to Make? (προσκεκλημένη διάλεξη), διαφάνειες 31-39 · ★★☆ · tooling · `slides-lecmake-short-makefile`
+- <a id="a26-5"></a>**[Α26.5](../../questions/slides/slides-lecmake-short-makefile.md)** Ένα Makefile 2-3 γραμμών: How to Make? (προσκεκλημένη διάλεξη), διαφάνειες 28-36 · ★★☆ · tooling · `slides-lecmake-short-makefile`
 
 ### Σχετικές ασκήσεις από άλλα κεφάλαια
 

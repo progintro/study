@@ -3,9 +3,9 @@ id: slides-lecmake-short-makefile
 kind: slides
 title: "Ένα Makefile 2-3 γραμμών"
 source:
-  title: "How to Make? (προσκεκλημένη διάλεξη), διαφάνειες 31-39"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/make.pdf
-  years: [2025]
+  title: "How to Make? (προσκεκλημένη διάλεξη), διαφάνειες 28-36"
+  url: https://progintro.github.io/assets/pdf/make.pdf
+  years: [2025, 2026]
 chapters: [26]
 topics: [make]
 difficulty: 2
