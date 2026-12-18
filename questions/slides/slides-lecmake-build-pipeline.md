@@ -4,8 +4,8 @@ kind: slides
 title: "Τα στάδια του C build process"
 source:
   title: "How to Make? (προσκεκλημένη διάλεξη), διαφάνεια 5"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/make.pdf
-  years: [2025]
+  url: https://progintro.github.io/assets/pdf/make.pdf
+  years: [2025, 2026]
 chapters: [26, 0]
 topics: [compilation]
 difficulty: 1

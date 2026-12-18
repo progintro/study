@@ -1,4 +1,6 @@
 lecture: 26
+year: 2026-27                     # 2026-27 deck (38 pages) given on 2026-12-14; pages below are 2025-26
+slides: https://progintro.github.io/assets/pdf/make.pdf
 pages: 42
 outline:
   - {pages: "1", section: "(τίτλος)"}
@@ -31,7 +33,7 @@ pointers:
   - {page: 39, text: "GNU Make manual, Catalogue of Built-In Rules: https://www.gnu.org/software/make/manual/html_node/Catalogue-of-Rules.html"}
 takeaways_slide: null   # no explicit takeaways slide; p. 40 lists real-world uses, p. 41 is a joke ('42 Slides...')
 issues:
-  - "2026-27: the guest lecture was given again on 2026-12-14, after lecture 20, with the same deck (assets/pdf/make.pdf on the course site)."
+  - "2026-27: the guest lecture was given again on 2026-12-14, after lecture 20, with a 38-page deck (assets/pdf/make.pdf on the course site, replaced on 2026-12-16). Page map 2025-26 -> 2026-27: 1-14 same, 17-19 -> 15-17, 21-40 -> 18-37 (-3), 42 -> 38. Removed: p. 15 (elevate build commands), 16 ('Βλέπετε ότι κάτι δεν πάει καλά'), 20 ('Κι αν ξεχάσεις να κάνεις κάτι recompile;'), 41 ('42 Slides...'); p. 14 drops the reallocarray example. Wording only: pp. 3, 5, 7, 12, 36-37 (2026-27). The chapter keeps the removed material and points to the 2025-26 deck for it; slides-lecmake-per-file-flags and slides-lecmake-forgot-recompile stay on that deck."
   - "Link pages (21, 34, 36, 39) confirmed with pdftohtml -xml (which also printed an xref warning); on p. 34 and 36 the links sit on the Greek terms (lazy/eager, automatic variables)."
   - "p. 10 vs p. 31: p. 10 repeats the typedef and prototype in both files, p. 31 suddenly has a primes.h prerequisite; the chapter says primes.h now holds them. Function bodies are elided on the slides ('// …'), so the chapter shows them as skeletons (skipped by check-code)."
   - "p. 13: a chat meme of escalating flag requests ending in 'και να μην έχει frame pointer' / 'Παράτα μας'; kept only the point (long commands), the frame-pointer flag is not named on the slide."

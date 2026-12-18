@@ -4,8 +4,8 @@ kind: slides
 title: "Compiler error ή linking error; (math.h και libm.so)"
 source:
   title: "How to Make? (προσκεκλημένη διάλεξη), διαφάνειες 6-8"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/make.pdf
-  years: [2025]
+  url: https://progintro.github.io/assets/pdf/make.pdf
+  years: [2025, 2026]
 chapters: [26, 3]
 topics: [compilation]
 difficulty: 1
