@@ -42,7 +42,7 @@ lectures:
   - {n: 18, slug: 18-sorting-input-2,    date: 2025-12-01, part: D, slides: lec18.pdf, title: "Ταξινόμηση και Δεδομένα Εισόδου #2",  notes: [11-sorting-searching, 09-io], labs: [lab10]}
   - {n: 19, slug: 19-structs,            date: 2026-12-04, part: D, slides: lec19.pdf, url: "https://progintro.github.io/assets/pdf/lec18.pdf", title: "Δομές",                               notes: [07-structs],                  labs: [lab09]}
   - {n: 20, slug: 20-advanced-structs,   date: 2026-12-07, part: D, slides: lec20.pdf, url: "https://progintro.github.io/assets/pdf/lec19.pdf", title: "Προχωρημένες Δομές",                  notes: [07-structs],                  labs: [lab09]}
-  - {n: 21, slug: 21-lists-trees,        date: 2026-12-14, part: D, slides: lec21.pdf, url: "https://progintro.github.io/assets/pdf/lec20.pdf", title: "Λίστες και Δέντρα",                   notes: [08-lists-trees],              labs: [lab09]}
+  - {n: 21, slug: 21-lists-trees,        date: 2026-12-18, part: D, slides: lec21.pdf, url: "https://progintro.github.io/assets/pdf/lec21.pdf", title: "Λίστες και Δέντρα",                   notes: [08-lists-trees],              labs: [lab09]}
   - {n: 22, slug: 22-trees,              date: 2025-12-15, part: D, slides: lec22.pdf, title: "Δέντρα",                              notes: [08-lists-trees],              labs: [lab09]}
   - {n: 23, slug: 23-code-organization,  date: 2025-12-19, part: E, slides: lec23.pdf, title: "Οργάνωση Κώδικα",                     notes: [10-preprocessor, 12-good-practice], labs: [lab10]}
   - {n: 24, slug: 24-advanced-topics,    date: 2025-12-22, part: E, slides: lec24.pdf, title: "Προχωρημένα Θέματα",                  notes: [12-good-practice],            labs: []}

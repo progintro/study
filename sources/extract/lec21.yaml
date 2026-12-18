@@ -1,6 +1,6 @@
 lecture: 21
-year: 2026-27                     # lists moved into the 2026-27 lecture 20 deck (50 pages) on 2026-12-14; pages below are 2025-26
-slides: https://progintro.github.io/assets/pdf/lec20.pdf
+year: 2026-27                     # same 65-page deck as 2026-27 lecture 21 on 2026-12-18; the lists were first in lecture 20
+slides: https://progintro.github.io/assets/pdf/lec21.pdf
 pages: 65
 outline:
   - {pages: "1", section: "(τίτλος)"}
@@ -35,6 +35,7 @@ pointers:
   - {page: 64, text: "Αφηρημένοι Τύποι Δεδομένων (ΑΤΔ): https://el.wikipedia.org/wiki/Αφηρημένος_τύπος_δεδομένων"}
 takeaways_slide: null   # p. 64 is a reading list, not a takeaways slide; Κύρια σημεία derived from content
 issues:
+  - "2026-27: lecture 21 «Λίστες και Δέντρα» (assets/pdf/lec21.pdf on the course site) is this deck again, page for page; only the announcements (p. 2) and the recap (p. 3) changed. The tree slide questions (filed under lecture 22) now cite these pages."
   - "2026-27: the lists (2025-26 pp. 5-26) are pp. 27-48 of the lecture 20 deck (Αυτοαναφορικές Δομές & Λίστες, assets/pdf/lec20.pdf on the course site), +22, after the self-referential structs of 2025-26 lecture 20. Only change: the `// implementation in the next slide` comment next to print(list) on pp. 36-37 now reads `// commented out for size`. The trees (pp. 27-63) are not in this deck. The reading list (p. 49) suggests notes pages 120-135 and adds Abstract Data Types. The slide questions use the 2026-27 pages; the outline and issues here use 2025-26 pages."
   - "Link texts on p. 64 were matched to URLs from pdftohtml -xml by order; the mapping is unambiguous but not verified online."
   - "p. 2: announcements (joint lecture on Mon 15/12 in A2; Εργασία #2 coming) are course logistics and were only alluded to in the chapter (Σύνοψη mentions Εργασία #2)."

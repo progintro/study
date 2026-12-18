@@ -3,9 +3,9 @@ id: slides-lec22-maze-shortest-path
 kind: slides
 title: "Συντομότερο μονοπάτι σε δέντρα-λαβύρινθους: BFS ή DFS;"
 source:
-  title: "Διαλέξεις 21–22: Δέντρα, διαφάνεια 40 (διάλεξη 21: διαφάνεια 62)"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec22.pdf
-  years: [2025]
+  title: "Διάλεξη 21, διαφάνεια 62"
+  url: https://progintro.github.io/assets/pdf/lec21.pdf
+  years: [2025, 2026]
 chapters: [22, 21]
 topics: [graphs, trees]
 difficulty: 2

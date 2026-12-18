@@ -27,6 +27,7 @@ pointers:
   - {page: 42, text: "Αφηρημένοι Τύποι Δεδομένων (ΑΤΔ): https://el.wikipedia.org/wiki/Αφηρημένος_τύπος_δεδομένων"}
 takeaways_slide: null         # p. 42 is a reading assignment, not a takeaways slide
 issues:
+  - "2026-27: pp. 5-14 and 16-41 are pp. 27-36 and 38-63 of the lecture 21 deck (assets/pdf/lec21.pdf on the course site), +22. p. 15 (N-ary trees) is p. 37 there, without the tic-tac-toe question, so slides-lec22-tictactoe-tree keeps the 2025-26 deck."
   - "p. 2: announcement 'Η εργασία #2 βγήκε την Παρασκευή - προθεσμία 10 Ιανουαρίου 23:59' (course policy, not put in the chapter)."
   - "p. 3-4: xkcd comic (Christmas tree with a heap of presents) is a joke only; not described in the chapter."
   - "The tree part of lec21.pdf (lists and trees) overlaps heavily with these slides (same is_empty/depth/traversal/BFS code); the chapter covers it fully here and chapter 21 may repeat part of it."
