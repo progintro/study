@@ -607,7 +607,9 @@ $ ./bfs
 - **Διαφάνειες:** [Διάλεξη 22](https://github.com/progintro/progintro.github.io/releases/download/2025/lec22.pdf),
   σελ. 1–43: δυαδικό δέντρο και ορολογία 5–9· είδη δέντρων 10–14· Ν-αδικά δέντρα 15·
   λειτουργίες 16–17· βάθος 18–20· DFS και διασχίσεις 21–29· `find` 30–31· BFS 32–34·
-  BST 35–37· ερωτήσεις DFS/BFS 38–41.
+  BST 35–37· ερωτήσεις DFS/BFS 38–41. Το 2026-27 τα δέντρα ήταν στις σελ. 27–63 της
+  [Διάλεξης 21 (2026-27)](https://progintro.github.io/assets/pdf/lec21.pdf), με τις ίδιες διαφάνειες (κατά 22 μεγαλύτερες) εκτός
+  από την ερώτηση για το δέντρο καταστάσεων της τρίλιζας (σελ. 15).
 - **Σημειώσεις:** η διάλεξη προτείνει τις σελ. 120–135 των σημειώσεων του κ.
   Σταματόπουλου (K04):
   - [Κεφάλαιο 7](https://progintro.github.io/notes/chapters/07-structs/):
@@ -702,19 +704,19 @@ $ ./bfs
 
 ### Ζέσταμα: από τις διαφάνειες (Α22.1–Α22.13)
 
-- <a id="a22-1"></a>**[Α22.1](../../questions/slides/slides-lec22-best-search.md)** Ποιος αλγόριθμος αναζήτησης είναι καλύτερος;: Διαλέξεις 21–22: Δέντρα, διαφάνεια 38 (διάλεξη 21: διαφάνεια 60) · ★☆☆ · short-answer · `slides-lec22-best-search`
-- <a id="a22-2"></a>**[Α22.2](../../questions/slides/slides-lec22-bst-exists.md)** Έλεγχος ύπαρξης σε δυαδικό δέντρο αναζήτησης: Διαλέξεις 21–22: Δέντρα, διαφάνειες 35–37 (διάλεξη 21: διαφάνειες 57–59) · ★☆☆ · programming · `slides-lec22-bst-exists`
-- <a id="a22-3"></a>**[Α22.3](../../questions/slides/slides-lec22-perfect-tree-nodes.md)** Κόμβοι τέλειου δυαδικού δέντρου: Διαλέξεις 21–22: Δέντρα, διαφάνεια 10 (διάλεξη 21: διαφάνεια 32) · ★☆☆ · short-answer · `slides-lec22-perfect-tree-nodes`
-- <a id="a22-4"></a>**[Α22.4](../../questions/slides/slides-lec22-traversals.md)** Διασχίσεις pre-order, in-order, post-order: Διαλέξεις 21–22: Δέντρα, διαφάνειες 22–28 (διάλεξη 21: διαφάνειες 44–50) · ★☆☆ · trace · `slides-lec22-traversals`
-- <a id="a22-5"></a>**[Α22.5](../../questions/slides/slides-lec22-tree-max.md)** Μέγιστο στοιχείο δέντρου: BFS ή DFS;: Διαλέξεις 21–22: Δέντρα, διαφάνεια 41 (διάλεξη 21: διαφάνεια 63) · ★☆☆ · short-answer · `slides-lec22-tree-max`
-- <a id="a22-6"></a>**[Α22.6](../../questions/slides/slides-lec22-depth-complexity.md)** Πολυπλοκότητα της depth: Διαλέξεις 21–22: Δέντρα, διαφάνεια 20 (διάλεξη 21: διαφάνειες 41–42) · ★★☆ · short-answer · `slides-lec22-depth-complexity`
-- <a id="a22-7"></a>**[Α22.7](../../questions/slides/slides-lec22-expression-evaluator.md)** Διάσχιση για αποτιμητή εκφράσεων: Διαλέξεις 21–22: Δέντρα, διαφάνεια 29 (διάλεξη 21: διαφάνεια 51) · ★★☆ · short-answer · `slides-lec22-expression-evaluator`
-- <a id="a22-8"></a>**[Α22.8](../../questions/slides/slides-lec22-generic-list.md)** Λίστα για το BFS και λίστες κάθε τύπου: Διαλέξεις 21–22: Δέντρα, διαφάνεια 33 (διάλεξη 21: διαφάνεια 55) · ★★☆ · short-answer · `slides-lec22-generic-list`
-- <a id="a22-9"></a>**[Α22.9](../../questions/slides/slides-lec22-maze-shortest-path.md)** Συντομότερο μονοπάτι σε δέντρα-λαβύρινθους: BFS ή DFS;: Διαλέξεις 21–22: Δέντρα, διαφάνεια 40 (διάλεξη 21: διαφάνεια 62) · ★★☆ · short-answer · `slides-lec22-maze-shortest-path`
-- <a id="a22-10"></a>**[Α22.10](../../questions/slides/slides-lec22-petabyte.md)** Αποθήκευση και αναζήτηση σε 1 PetaByte: Διαλέξεις 21–22: Δέντρα, διαφάνεια 39 (διάλεξη 21: διαφάνεια 61) · ★★☆ · short-answer · `slides-lec22-petabyte`
+- <a id="a22-1"></a>**[Α22.1](../../questions/slides/slides-lec22-best-search.md)** Ποιος αλγόριθμος αναζήτησης είναι καλύτερος;: Διάλεξη 21, διαφάνεια 60 · ★☆☆ · short-answer · `slides-lec22-best-search`
+- <a id="a22-2"></a>**[Α22.2](../../questions/slides/slides-lec22-bst-exists.md)** Έλεγχος ύπαρξης σε δυαδικό δέντρο αναζήτησης: Διάλεξη 21, διαφάνειες 57–59 · ★☆☆ · programming · `slides-lec22-bst-exists`
+- <a id="a22-3"></a>**[Α22.3](../../questions/slides/slides-lec22-perfect-tree-nodes.md)** Κόμβοι τέλειου δυαδικού δέντρου: Διάλεξη 21, διαφάνεια 32 · ★☆☆ · short-answer · `slides-lec22-perfect-tree-nodes`
+- <a id="a22-4"></a>**[Α22.4](../../questions/slides/slides-lec22-traversals.md)** Διασχίσεις pre-order, in-order, post-order: Διάλεξη 21, διαφάνειες 44–50 · ★☆☆ · trace · `slides-lec22-traversals`
+- <a id="a22-5"></a>**[Α22.5](../../questions/slides/slides-lec22-tree-max.md)** Μέγιστο στοιχείο δέντρου: BFS ή DFS;: Διάλεξη 21, διαφάνεια 63 · ★☆☆ · short-answer · `slides-lec22-tree-max`
+- <a id="a22-6"></a>**[Α22.6](../../questions/slides/slides-lec22-depth-complexity.md)** Πολυπλοκότητα της depth: Διάλεξη 21, διαφάνειες 41–42 · ★★☆ · short-answer · `slides-lec22-depth-complexity`
+- <a id="a22-7"></a>**[Α22.7](../../questions/slides/slides-lec22-expression-evaluator.md)** Διάσχιση για αποτιμητή εκφράσεων: Διάλεξη 21, διαφάνεια 51 · ★★☆ · short-answer · `slides-lec22-expression-evaluator`
+- <a id="a22-8"></a>**[Α22.8](../../questions/slides/slides-lec22-generic-list.md)** Λίστα για το BFS και λίστες κάθε τύπου: Διάλεξη 21, διαφάνεια 55 · ★★☆ · short-answer · `slides-lec22-generic-list`
+- <a id="a22-9"></a>**[Α22.9](../../questions/slides/slides-lec22-maze-shortest-path.md)** Συντομότερο μονοπάτι σε δέντρα-λαβύρινθους: BFS ή DFS;: Διάλεξη 21, διαφάνεια 62 · ★★☆ · short-answer · `slides-lec22-maze-shortest-path`
+- <a id="a22-10"></a>**[Α22.10](../../questions/slides/slides-lec22-petabyte.md)** Αποθήκευση και αναζήτηση σε 1 PetaByte: Διάλεξη 21, διαφάνεια 61 · ★★☆ · short-answer · `slides-lec22-petabyte`
 - <a id="a22-11"></a>**[Α22.11](../../questions/slides/slides-lec22-tictactoe-tree.md)** Δέντρο καταστάσεων τρίλιζας: Διάλεξη 22: Δέντρα, διαφάνεια 15 · ★★☆ · short-answer · `slides-lec22-tictactoe-tree`
-- <a id="a22-12"></a>**[Α22.12](../../questions/slides/slides-lec22-tree-insert.md)** Προσθήκη στοιχείου σε δυαδικό δέντρο: Διαλέξεις 21–22: Δέντρα, διαφάνεια 16 (διάλεξη 21: διαφάνεια 38) · ★★☆ · programming · `slides-lec22-tree-insert`
-- <a id="a22-13"></a>**[Α22.13](../../questions/slides/slides-lec22-tree-delete.md)** Αφαίρεση στοιχείου από δυαδικό δέντρο: Διαλέξεις 21–22: Δέντρα, διαφάνεια 16 (διάλεξη 21: διαφάνεια 38) · ★★★ · programming · `slides-lec22-tree-delete`
+- <a id="a22-12"></a>**[Α22.12](../../questions/slides/slides-lec22-tree-insert.md)** Προσθήκη στοιχείου σε δυαδικό δέντρο: Διάλεξη 21, διαφάνεια 38 · ★★☆ · programming · `slides-lec22-tree-insert`
+- <a id="a22-13"></a>**[Α22.13](../../questions/slides/slides-lec22-tree-delete.md)** Αφαίρεση στοιχείου από δυαδικό δέντρο: Διάλεξη 21, διαφάνεια 38 · ★★★ · programming · `slides-lec22-tree-delete`
 
 ### Εργαστήριο (Α22.14)
 

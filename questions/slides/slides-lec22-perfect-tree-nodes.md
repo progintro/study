@@ -3,9 +3,9 @@ id: slides-lec22-perfect-tree-nodes
 kind: slides
 title: "Κόμβοι τέλειου δυαδικού δέντρου"
 source:
-  title: "Διαλέξεις 21–22: Δέντρα, διαφάνεια 10 (διάλεξη 21: διαφάνεια 32)"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec22.pdf
-  years: [2025]
+  title: "Διάλεξη 21, διαφάνεια 32"
+  url: https://progintro.github.io/assets/pdf/lec21.pdf
+  years: [2025, 2026]
 chapters: [22, 21]
 topics: [trees]
 difficulty: 1

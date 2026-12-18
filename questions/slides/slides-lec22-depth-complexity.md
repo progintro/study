@@ -3,9 +3,9 @@ id: slides-lec22-depth-complexity
 kind: slides
 title: "Πολυπλοκότητα της depth"
 source:
-  title: "Διαλέξεις 21–22: Δέντρα, διαφάνεια 20 (διάλεξη 21: διαφάνειες 41–42)"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec22.pdf
-  years: [2025]
+  title: "Διάλεξη 21, διαφάνειες 41–42"
+  url: https://progintro.github.io/assets/pdf/lec21.pdf
+  years: [2025, 2026]
 chapters: [22, 21]
 topics: [trees, recursion, complexity]
 difficulty: 2
