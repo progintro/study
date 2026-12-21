@@ -803,11 +803,11 @@
 ### Ζέσταμα: από τις διαφάνειες (Α18.1–Α18.6)
 
 - **[Α18.1](../questions/slides/slides-lec18-2d-sizeof.md)** Μέγεθος δισδιάστατου πίνακα και μιας γραμμής του: Διάλεξη 18, διαφάνεια 3 · ★☆☆ · short-answer · `slides-lec18-2d-sizeof`
-- **[Α18.2](../questions/slides/slides-lec18-fopen-fail.md)** Γιατί μπορεί να αποτύχει η fopen;: Διάλεξη 18, διαφάνειες 43–44 · ★☆☆ · short-answer · `slides-lec18-fopen-fail`
-- **[Α18.3](../questions/slides/slides-lec18-hypotenuse.md)** Υποτείνουσα με scanf: Διάλεξη 18, διαφάνειες 29–30 · ★☆☆ · trace · `slides-lec18-hypotenuse`
-- **[Α18.4](../questions/slides/slides-lec18-stderr-redirect.md)** Ανακατεύθυνση της stderr: Διάλεξη 18, διαφάνεια 56 · ★☆☆ · tooling · `slides-lec18-stderr-redirect`
-- **[Α18.5](../questions/slides/slides-lec18-fread-int.md)** Ακέραιοι από αρχείο κειμένου με fread: Διάλεξη 18, διαφάνειες 50–51 · ★★☆ · trace · `slides-lec18-fread-int`
-- **[Α18.6](../questions/slides/slides-lec18-scanf-string.md)** Μια λέξη σε char[7] με scanf: Διάλεξη 18, διαφάνειες 31–35 · ★★☆ · debug · `slides-lec18-scanf-string`
+- **[Α18.2](../questions/slides/slides-lec18-fopen-fail.md)** Γιατί μπορεί να αποτύχει η fopen;: Διάλεξη 22, διαφάνειες 63–64 · ★☆☆ · short-answer · `slides-lec18-fopen-fail`
+- **[Α18.3](../questions/slides/slides-lec18-hypotenuse.md)** Υποτείνουσα με scanf: Διάλεξη 22, διαφάνειες 49–50 · ★☆☆ · trace · `slides-lec18-hypotenuse`
+- **[Α18.4](../questions/slides/slides-lec18-stderr-redirect.md)** Ανακατεύθυνση της stderr: Διάλεξη 22, διαφάνεια 76 · ★☆☆ · tooling · `slides-lec18-stderr-redirect`
+- **[Α18.5](../questions/slides/slides-lec18-fread-int.md)** Ακέραιοι από αρχείο κειμένου με fread: Διάλεξη 22, διαφάνειες 70–71 · ★★☆ · trace · `slides-lec18-fread-int`
+- **[Α18.6](../questions/slides/slides-lec18-scanf-string.md)** Μια λέξη σε char[7] με scanf: Διάλεξη 22, διαφάνειες 51–55 · ★★☆ · debug · `slides-lec18-scanf-string`
 
 ### Εργαστήριο (Α18.7–Α18.10)
 
@@ -952,7 +952,7 @@
 - **[Α22.8](../questions/slides/slides-lec22-generic-list.md)** Λίστα για το BFS και λίστες κάθε τύπου: Διάλεξη 21, διαφάνεια 55 · ★★☆ · short-answer · `slides-lec22-generic-list`
 - **[Α22.9](../questions/slides/slides-lec22-maze-shortest-path.md)** Συντομότερο μονοπάτι σε δέντρα-λαβύρινθους: BFS ή DFS;: Διάλεξη 21, διαφάνεια 62 · ★★☆ · short-answer · `slides-lec22-maze-shortest-path`
 - **[Α22.10](../questions/slides/slides-lec22-petabyte.md)** Αποθήκευση και αναζήτηση σε 1 PetaByte: Διάλεξη 21, διαφάνεια 61 · ★★☆ · short-answer · `slides-lec22-petabyte`
-- **[Α22.11](../questions/slides/slides-lec22-tictactoe-tree.md)** Δέντρο καταστάσεων τρίλιζας: Διάλεξη 22: Δέντρα, διαφάνεια 15 · ★★☆ · short-answer · `slides-lec22-tictactoe-tree`
+- **[Α22.11](../questions/slides/slides-lec22-tictactoe-tree.md)** Δέντρο καταστάσεων τρίλιζας: Διάλεξη 22, διαφάνεια 15 · ★★☆ · short-answer · `slides-lec22-tictactoe-tree`
 - **[Α22.12](../questions/slides/slides-lec22-tree-insert.md)** Προσθήκη στοιχείου σε δυαδικό δέντρο: Διάλεξη 21, διαφάνεια 38 · ★★☆ · programming · `slides-lec22-tree-insert`
 - **[Α22.13](../questions/slides/slides-lec22-tree-delete.md)** Αφαίρεση στοιχείου από δυαδικό δέντρο: Διάλεξη 21, διαφάνεια 38 · ★★★ · programming · `slides-lec22-tree-delete`
 

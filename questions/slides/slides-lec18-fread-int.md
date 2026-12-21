@@ -3,9 +3,9 @@ id: slides-lec18-fread-int
 kind: slides
 title: "Ακέραιοι από αρχείο κειμένου με fread"
 source:
-  title: "Διάλεξη 18, διαφάνειες 50–51"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec18.pdf
-  years: [2025]
+  title: "Διάλεξη 22, διαφάνειες 70–71"
+  url: https://progintro.github.io/assets/pdf/lec22.pdf
+  years: [2025, 2026]
 chapters: [18, 12]
 topics: [files, integer-representation]
 difficulty: 2

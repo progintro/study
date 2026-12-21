@@ -772,7 +772,7 @@ $ echo $?
 - **[Α4.12](../../questions/homework/hw-2025-hw0-pages.md)** Νέο URL στο GitHub (pages): Εργασία 0 (2025-26), Άσκηση 1 · ★☆☆ · tooling · `hw-2025-hw0-pages`
 - **[Α4.11](../../questions/labs/lab-lab01-info.md)** Το πρώτο σας repository: Εργαστήριο 1, Άσκηση 1 · ★☆☆ · tooling · `lab-lab01-info`
 - **[Α9.14](../../questions/labs/lab-lab04-encode-decode.md)** Κωδικοποίηση και αποκωδικοποίηση κειμένου: Εργαστήριο 4, Άσκηση 4 · ★★☆ · programming · `lab-lab04-encode-decode`
-- **[Α18.4](../../questions/slides/slides-lec18-stderr-redirect.md)** Ανακατεύθυνση της stderr: Διάλεξη 18, διαφάνεια 56 · ★☆☆ · tooling · `slides-lec18-stderr-redirect`
+- **[Α18.4](../../questions/slides/slides-lec18-stderr-redirect.md)** Ανακατεύθυνση της stderr: Διάλεξη 22, διαφάνεια 76 · ★☆☆ · tooling · `slides-lec18-stderr-redirect`
 
 <!-- /exercises -->
 

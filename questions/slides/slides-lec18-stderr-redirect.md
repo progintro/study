@@ -3,9 +3,9 @@ id: slides-lec18-stderr-redirect
 kind: slides
 title: "Ανακατεύθυνση της stderr"
 source:
-  title: "Διάλεξη 18, διαφάνεια 56"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec18.pdf
-  years: [2025]
+  title: "Διάλεξη 22, διαφάνεια 76"
+  url: https://progintro.github.io/assets/pdf/lec22.pdf
+  years: [2025, 2026]
 chapters: [18, 1]
 topics: [redirection, files]
 difficulty: 1
