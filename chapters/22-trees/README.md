@@ -3,9 +3,9 @@ layout: chapter
 chapter: 22
 lecture: 22
 title: "Δέντρα"
-date: 2025-12-15
+date: 2026-12-21
 part: D
-slides: https://github.com/progintro/progintro.github.io/releases/download/2025/lec22.pdf
+slides: https://progintro.github.io/assets/pdf/lec22.pdf
 prev: 21-lists-trees
 next: 23-code-organization
 topics: [trees, recursion, graphs, linked-lists, complexity, searching, structs]
@@ -604,10 +604,13 @@ $ ./bfs
 
 ## Διάβασμα
 
-- **Διαφάνειες:** [Διάλεξη 22](https://github.com/progintro/progintro.github.io/releases/download/2025/lec22.pdf),
-  σελ. 1–43: δυαδικό δέντρο και ορολογία 5–9· είδη δέντρων 10–14· Ν-αδικά δέντρα 15·
+- **Διαφάνειες:** [Διάλεξη 22 (2026-27)](https://progintro.github.io/assets/pdf/lec22.pdf),
+  σελ. 1–83: δυαδικό δέντρο και ορολογία 5–9· είδη δέντρων 10–14· Ν-αδικά δέντρα 15·
   λειτουργίες 16–17· βάθος 18–20· DFS και διασχίσεις 21–29· `find` 30–31· BFS 32–34·
-  BST 35–37· ερωτήσεις DFS/BFS 38–41. Το 2026-27 τα δέντρα ήταν στις σελ. 27–63 της
+  BST 35–37· ερωτήσεις DFS/BFS 38–41· δεδομένα εισόδου και αρχεία 42–81
+  ([Κεφάλαιο 18](../18-sorting-input-2/))· διάβασμα για την επόμενη φορά 82. Οι σελ. 1–41
+  είναι ίδιες με τη [Διάλεξη 22 του 2025](https://github.com/progintro/progintro.github.io/releases/download/2025/lec22.pdf).
+  Τα δέντρα πρωτοπαρουσιάστηκαν στις σελ. 27–63 της
   [Διάλεξης 21 (2026-27)](https://progintro.github.io/assets/pdf/lec21.pdf), με τις ίδιες διαφάνειες (κατά 22 μεγαλύτερες) εκτός
   από την ερώτηση για το δέντρο καταστάσεων της τρίλιζας (σελ. 15).
 - **Σημειώσεις:** η διάλεξη προτείνει τις σελ. 120–135 των σημειώσεων του κ.
@@ -714,7 +717,7 @@ $ ./bfs
 - <a id="a22-8"></a>**[Α22.8](../../questions/slides/slides-lec22-generic-list.md)** Λίστα για το BFS και λίστες κάθε τύπου: Διάλεξη 21, διαφάνεια 55 · ★★☆ · short-answer · `slides-lec22-generic-list`
 - <a id="a22-9"></a>**[Α22.9](../../questions/slides/slides-lec22-maze-shortest-path.md)** Συντομότερο μονοπάτι σε δέντρα-λαβύρινθους: BFS ή DFS;: Διάλεξη 21, διαφάνεια 62 · ★★☆ · short-answer · `slides-lec22-maze-shortest-path`
 - <a id="a22-10"></a>**[Α22.10](../../questions/slides/slides-lec22-petabyte.md)** Αποθήκευση και αναζήτηση σε 1 PetaByte: Διάλεξη 21, διαφάνεια 61 · ★★☆ · short-answer · `slides-lec22-petabyte`
-- <a id="a22-11"></a>**[Α22.11](../../questions/slides/slides-lec22-tictactoe-tree.md)** Δέντρο καταστάσεων τρίλιζας: Διάλεξη 22: Δέντρα, διαφάνεια 15 · ★★☆ · short-answer · `slides-lec22-tictactoe-tree`
+- <a id="a22-11"></a>**[Α22.11](../../questions/slides/slides-lec22-tictactoe-tree.md)** Δέντρο καταστάσεων τρίλιζας: Διάλεξη 22, διαφάνεια 15 · ★★☆ · short-answer · `slides-lec22-tictactoe-tree`
 - <a id="a22-12"></a>**[Α22.12](../../questions/slides/slides-lec22-tree-insert.md)** Προσθήκη στοιχείου σε δυαδικό δέντρο: Διάλεξη 21, διαφάνεια 38 · ★★☆ · programming · `slides-lec22-tree-insert`
 - <a id="a22-13"></a>**[Α22.13](../../questions/slides/slides-lec22-tree-delete.md)** Αφαίρεση στοιχείου από δυαδικό δέντρο: Διάλεξη 21, διαφάνεια 38 · ★★★ · programming · `slides-lec22-tree-delete`
 

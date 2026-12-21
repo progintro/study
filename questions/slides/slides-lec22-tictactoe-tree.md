@@ -3,9 +3,9 @@ id: slides-lec22-tictactoe-tree
 kind: slides
 title: "Δέντρο καταστάσεων τρίλιζας"
 source:
-  title: "Διάλεξη 22: Δέντρα, διαφάνεια 15"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec22.pdf
-  years: [2025]
+  title: "Διάλεξη 22, διαφάνεια 15"
+  url: https://progintro.github.io/assets/pdf/lec22.pdf
+  years: [2025, 2026]
 chapters: [22]
 topics: [trees, game-ai]
 difficulty: 2

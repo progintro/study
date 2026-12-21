@@ -3,9 +3,9 @@ id: slides-lec18-scanf-string
 kind: slides
 title: "Μια λέξη σε char[7] με scanf"
 source:
-  title: "Διάλεξη 18, διαφάνειες 31–35"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec18.pdf
-  years: [2025]
+  title: "Διάλεξη 22, διαφάνειες 51–55"
+  url: https://progintro.github.io/assets/pdf/lec22.pdf
+  years: [2025, 2026]
 chapters: [18, 12]
 topics: [strings, input-output, undefined-behavior]
 difficulty: 2

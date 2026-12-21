@@ -1,4 +1,6 @@
 lecture: 22
+year: 2026-27                     # 83-page deck «Δέντρα & Αρχεία» of 2026-27 lecture 22 on 2026-12-21; pp. 1-41 are the 2025-26 deck
+slides: https://progintro.github.io/assets/pdf/lec22.pdf
 pages: 43
 outline:
   - {pages: "1", section: "(τίτλος)"}
@@ -27,7 +29,8 @@ pointers:
   - {page: 42, text: "Αφηρημένοι Τύποι Δεδομένων (ΑΤΔ): https://el.wikipedia.org/wiki/Αφηρημένος_τύπος_δεδομένων"}
 takeaways_slide: null         # p. 42 is a reading assignment, not a takeaways slide
 issues:
-  - "2026-27: pp. 5-14 and 16-41 are pp. 27-36 and 38-63 of the lecture 21 deck (assets/pdf/lec21.pdf on the course site), +22. p. 15 (N-ary trees) is p. 37 there, without the tic-tac-toe question, so slides-lec22-tictactoe-tree keeps the 2025-26 deck."
+  - "2026-27: pp. 5-14 and 16-41 are pp. 27-36 and 38-63 of the lecture 21 deck (assets/pdf/lec21.pdf on the course site), +22. p. 15 (N-ary trees) is p. 37 there, without the tic-tac-toe question, so the tree slide questions cite lecture 21 except slides-lec22-tictactoe-tree."
+  - "2026-27: lecture 22 «Δέντρα & Αρχεία» (assets/pdf/lec22.pdf on the course site, 83 pages): pp. 1-41 are the 2025-26 pp. 1-41 page for page (p. 2 announcements and p. 4 «Σήμερα» changed), including p. 15 with the tic-tac-toe question, so slides-lec22-tictactoe-tree now cites 2026-27 p. 15. pp. 42-81 are the input #2 and files pages of the 2025-26 lecture 18 (pp. 22-61, +20, unchanged; see lec18.yaml); p. 82 reading list, p. 83 closing. The outline here uses the 2025-26 pages."
   - "p. 2: announcement 'Η εργασία #2 βγήκε την Παρασκευή - προθεσμία 10 Ιανουαρίου 23:59' (course policy, not put in the chapter)."
   - "p. 3-4: xkcd comic (Christmas tree with a heap of presents) is a joke only; not described in the chapter."
   - "The tree part of lec21.pdf (lists and trees) overlaps heavily with these slides (same is_empty/depth/traversal/BFS code); the chapter covers it fully here and chapter 21 may repeat part of it."

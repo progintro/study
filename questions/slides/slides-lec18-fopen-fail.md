@@ -3,9 +3,9 @@ id: slides-lec18-fopen-fail
 kind: slides
 title: "Γιατί μπορεί να αποτύχει η fopen;"
 source:
-  title: "Διάλεξη 18, διαφάνειες 43–44"
-  url: https://github.com/progintro/progintro.github.io/releases/download/2025/lec18.pdf
-  years: [2025]
+  title: "Διάλεξη 22, διαφάνειες 63–64"
+  url: https://progintro.github.io/assets/pdf/lec22.pdf
+  years: [2025, 2026]
 chapters: [18]
 topics: [files]
 difficulty: 1

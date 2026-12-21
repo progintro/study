@@ -749,7 +749,7 @@ while ((ch = getchar()) != EOF) {
 - **[Α14.19](../../questions/exams/exam-2023-fall-ex4-q2.md)** Τα Πάνω Κάτω: Online τελική εξέταση Δεκεμβρίου 2023, Εξέταση #4 (Rick Astley Themed), Θέμα 2 · ★★☆ · programming · `exam-2023-fall-ex4-q2`
 - **[Α15.7](../../questions/slides/slides-lec15-getchar-count.md)** Τι κάνει το πρόγραμμα με την getchar: Διάλεξη 15, διαφάνεια 20 · ★☆☆ · trace · `slides-lec15-getchar-count`
 - **[Α16.25](../../questions/exams/exam-2025-dec-q2.md)** Οι Αριθμοί Kaprekar - kaprekar: Κατατακτήριες Δεκεμβρίου 2025, Θέμα 2 · ★★☆ · programming · `exam-2025-dec-q2`
-- **[Α18.3](../../questions/slides/slides-lec18-hypotenuse.md)** Υποτείνουσα με scanf: Διάλεξη 18, διαφάνειες 29–30 · ★☆☆ · trace · `slides-lec18-hypotenuse`
+- **[Α18.3](../../questions/slides/slides-lec18-hypotenuse.md)** Υποτείνουσα με scanf: Διάλεξη 22, διαφάνειες 49–50 · ★☆☆ · trace · `slides-lec18-hypotenuse`
 - **[Α25.8](../../questions/exams/exam-2026-jun-q3.md)** Επενδύσεις στο Χρηματιστήριο: Εξέταση Ιουνίου 2026, Θέμα 3 · ★★☆ · programming · `exam-2026-jun-q3`
 
 <!-- /exercises -->
